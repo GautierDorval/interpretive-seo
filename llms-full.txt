@@ -43,7 +43,7 @@ Examples of the four checks
 | Received document | Compare the body returned by /definition with the archived redirect page. |
 | Source quality | Distinguish the author of a definition from the company the author founded. |
 | Correspondence | Compare the eligible territory in a paragraph and in its structured record. |
-| Observed reuse | Quote the part of one saved answer that retained or omitted an exception. |
+| Observed reuse | What did the system do in this dated response? Quote the passage that retained or omitted an exception. |
 
 ## SEO foundations
 
@@ -108,7 +108,7 @@ Exemples pour les quatre contrôles
 | Document reçu | Comparer le corps reçu à /definition avec l’ancienne page de redirection archivée. |
 | Qualité de la source | Distinguer l’auteur d’une définition de la société qu’il a fondée. |
 | Correspondance | Comparer le territoire admissible dans le paragraphe et sa fiche structurée. |
-| Réutilisation observée | Isoler le passage d’une réponse conservée qui reprend ou omet une exception. |
+| Réutilisation observée | Qu’a fait le système dans cette réponse datée ? Citer le passage qui reprend ou omet une exception. |
 
 ## Les fondations du SEO
 
@@ -154,7 +154,7 @@ Work through three cases. Follow the document a reader receives, resolve the att
 
 At source e15a569, definition.html contained an immediate HTML refresh to /definition/. The historical sitemap announced /definition without the slash. A reader that received the short HTML could miss the definition. A December 5 reading was reported later. Its raw transaction is unavailable here, so its redirect handling and any intermediary cache remain undetermined.
 
-Commit 40165f5 removed the competing HTML file. On December 6, with source c0a4d18 deployed, both /definition and /definition.html returned a 301 to /definition/. The final 200 body contained the English definition. The retained SHA-256 of that final response was 11c01ebd68f4d306e36af26ba0ec36761fdeaa3d75fe96059031d7136e40ecb0.
+Commit 40165f5 removed the competing HTML file. On December 6, with source c0a4d18 deployed, both /definition and /definition.html returned a 301 to /definition/. The final 200 body contained the English definition. The project kept the final response in its December 6 audit file at 22:03 UTC. That HTTP capture is unpublished. Its SHA-256 was 11c01ebd68f4d306e36af26ba0ec36761fdeaa3d75fe96059031d7136e40ecb0.
 
 To repeat the check, preserve each response and Location before following it, then compare the final body and language. The historical source and the December 6 HTTP transaction answer two different questions. Neither establishes how an external answer changed.
 
@@ -231,7 +231,7 @@ Trois cas pour suivre le document reçu, préciser l’attribution d’un site d
 
 Au commit e15a569, definition.html contenait un rafraîchissement HTML immédiat vers /definition/. Le sitemap historique annonçait /definition sans barre finale. Un lecteur recevant le document court pouvait manquer la définition. Une lecture du 5 décembre a été rapportée après coup. La transaction brute manque au dossier. Le traitement de la redirection et l’intervention éventuelle d’un cache restent indéterminés.
 
-Le commit 40165f5 a retiré le fichier HTML concurrent. Le 6 décembre, avec la source c0a4d18 déployée, /definition et /definition.html répondaient par une 301 vers /definition/. Le corps final en 200 contenait la définition anglaise. Son empreinte SHA-256 conservée est 11c01ebd68f4d306e36af26ba0ec36761fdeaa3d75fe96059031d7136e40ecb0.
+Le commit 40165f5 a retiré le fichier HTML concurrent. Le 6 décembre, avec la source c0a4d18 déployée, /definition et /definition.html répondaient par une 301 vers /definition/. Le corps final en 200 contenait la définition anglaise. Le dossier de recette du projet conserve cette réponse reçue le 6 décembre à 22 h 03 UTC. Cette capture HTTP est inédite. Son empreinte SHA-256 est 11c01ebd68f4d306e36af26ba0ec36761fdeaa3d75fe96059031d7136e40ecb0.
 
 Pour répéter le contrôle, conserver chaque réponse et son en-tête Location avant de suivre la redirection, puis comparer le corps final et sa langue. Le fichier historique et la transaction du 6 décembre répondent à deux questions différentes. Aucun des deux ne mesure une évolution des réponses d’IA.
 
@@ -724,7 +724,7 @@ For a term’s meaning, trace the author’s edition. For a search platform’s 
 
 Record the claim, the source entitled to speak to it and the smallest statement the evidence supports. External Authority Control identifies where an external authority must be consulted. A link to that authority does not document its approval.
 
-An operator can declare that its index excludes a search page, or show a test result against its generated sitemap. To describe indexing by an external engine, retain a dated observation of that engine. If the trace is missing, document the unanswered question.
+An operator can declare that its sitemap excludes the search page, or show a test result against its generated sitemap. To describe indexing by an external engine, retain a dated observation of that engine. If the trace is missing, document the unanswered question.
 
 [Interpretive Governance](https://interpretive-governance.org/)
 

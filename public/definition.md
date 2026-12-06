@@ -27,7 +27,7 @@ Examples of the four checks
 | Received document | Compare the body returned by /definition with the archived redirect page. |
 | Source quality | Distinguish the author of a definition from the company the author founded. |
 | Correspondence | Compare the eligible territory in a paragraph and in its structured record. |
-| Observed reuse | Quote the part of one saved answer that retained or omitted an exception. |
+| Observed reuse | What did the system do in this dated response? Quote the passage that retained or omitted an exception. |
 
 ## SEO foundations
 
@@ -92,7 +92,7 @@ Exemples pour les quatre contrôles
 | Document reçu | Comparer le corps reçu à /definition avec l’ancienne page de redirection archivée. |
 | Qualité de la source | Distinguer l’auteur d’une définition de la société qu’il a fondée. |
 | Correspondance | Comparer le territoire admissible dans le paragraphe et sa fiche structurée. |
-| Réutilisation observée | Isoler le passage d’une réponse conservée qui reprend ou omet une exception. |
+| Réutilisation observée | Qu’a fait le système dans cette réponse datée ? Citer le passage qui reprend ou omet une exception. |
 
 ## Les fondations du SEO
 

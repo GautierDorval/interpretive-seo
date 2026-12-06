@@ -50,7 +50,7 @@
             ],
             [
               "Observed reuse",
-              "Quote the part of one saved answer that retained or omitted an exception."
+              "What did the system do in this dated response? Quote the passage that retained or omitted an exception."
             ]
           ]
         }
@@ -144,7 +144,7 @@
             ],
             [
               "Réutilisation observée",
-              "Isoler le passage d’une réponse conservée qui reprend ou omet une exception."
+              "Qu’a fait le système dans cette réponse datée ? Citer le passage qui reprend ou omet une exception."
             ]
           ]
         }

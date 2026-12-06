@@ -42,7 +42,7 @@
         "paragraphs": [
           "For a term’s meaning, trace the author’s edition. For a search platform’s treatment of directives, consult that platform’s documentation. For a measured outcome, identify the dataset and protocol. A single source can be competent for one of these questions and silent on the others.",
           "Record the claim, the source entitled to speak to it and the smallest statement the evidence supports. External Authority Control identifies where an external authority must be consulted. A link to that authority does not document its approval.",
-          "An operator can declare that its index excludes a search page, or show a test result against its generated sitemap. To describe indexing by an external engine, retain a dated observation of that engine. If the trace is missing, document the unanswered question."
+          "An operator can declare that its sitemap excludes the search page, or show a test result against its generated sitemap. To describe indexing by an external engine, retain a dated observation of that engine. If the trace is missing, document the unanswered question."
         ],
         "sources": [
           "parent",
