@@ -1,4 +1,17 @@
 {
+  "documentaryNetwork": {
+    "edition": "0.1.1",
+    "profileId": "site:interpretive-seo.org",
+    "url": "https://gautierdorval.com/eac-network/0.1.1.json",
+    "sha256": "58f0e8fb576a61598c47681ca8069b169c7f7979476c0cf8a464b49422e8ca4e",
+    "status": "proposed",
+    "role": "doctrine",
+    "scopes": [
+      "term_definition",
+      "published_doctrine"
+    ],
+    "independentEvidence": "consumer_qualification_including_unregistered_sources"
+  },
   "schemaVersion": "1.0",
   "site": "https://interpretive-seo.org",
   "doctrineVersion": "0.4.1",
