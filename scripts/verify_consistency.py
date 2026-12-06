@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 from typing import List
 from check_documentation import verify_docs
-from build_artifacts import HUMAN_FILES, page_file
+from build_artifacts import HUMAN_FILES, page_file, read_release_date
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -79,6 +79,13 @@ def main() -> int:
         txt = read(rel)
         if version not in txt and version_v not in txt:
             errors.append(f'Version {version} / {version_v} missing from {rel}')
+    release_date = read_release_date(version)
+    for rel, date_line in (
+        ('humans.txt', f'Release date: {release_date}'),
+        ('CITATION.cff', f'date-released: "{release_date}"'),
+    ):
+        if date_line not in read(rel).splitlines():
+            errors.append(f'{rel} must declare the edition date {release_date}')
     for rel in HUMAN_PAGES:
         txt = read(rel)
         if 'interpretive-governance.org' not in txt:

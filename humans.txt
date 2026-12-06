@@ -9,7 +9,7 @@ Name (EN): Interpretive SEO
 Name (FR): SEO interprétatif
 Status: term definition and public application documentation
 Version: 0.5.0
-Release date: 2026-12-05
+Release date: 2026-12-06
 
 /* AUTHOR AND PROVENANCE */
 Author: Gautier Dorval
