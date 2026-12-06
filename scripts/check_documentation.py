@@ -213,6 +213,8 @@ def verify_docs():
     if (public / "catalog-example.json").exists() or "/catalog-example.json" in inventory["machineSurfaces"]:
         raise ValueError("The retired case is still published")
     redirect_rules = {tuple(line.split()) for line in (public / "_redirects").read_text().splitlines()}
+    if any(len(rule) != 3 or not rule[0].startswith("/") or rule[0].startswith("//") for rule in redirect_rules):
+        raise ValueError("Pages _redirects requires a path as its source. Configure host redirects in Bulk Redirects.")
     for lang, old in (("fr", "/fr/demonstrateur/"), ("en", "/demonstrator/")):
         for alias in (old.rstrip("/"), old):
             if (alias, PAGES["definition"][lang]["route"], "301") not in redirect_rules:

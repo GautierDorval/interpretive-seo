@@ -140,7 +140,6 @@ def export_documents(version, edition, machine):
         "The InferensLab research website documents observations within each study’s scope. A factual conflict calls for an examination of source competence.",
     )
     redirects = [
-        "https://interpretive-seo.pages.dev/* https://interpretive-seo.org/:splat 301",
         "/definition.html /definition/ 301",
         "/fr/definition.html /fr/definition/ 301",
         "/demonstrator /definition/ 301",
