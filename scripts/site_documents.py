@@ -28,6 +28,9 @@ PAGES = {
     if (doc := json.loads(file.read_text(encoding="utf-8")))
 }
 SOURCES = json.loads((ROOT / "content/sources.json").read_text(encoding="utf-8"))
+IDENTITY = json.loads((ROOT / "content/governance/links.json").read_text(encoding="utf-8"))
+AUTHOR = IDENTITY["author"]
+PAGUP = IDENTITY["professional_context"]
 EXAMPLE = json.loads(
     (ROOT / "content/catalog-example.json").read_text(encoding="utf-8")
 )
@@ -76,6 +79,15 @@ def page_link(key, lang, label=None, css="", current=False):
     if current:
         attrs += ' aria-current="page"'
     return f'<a href="{route(key, lang)}"{attrs}>{escape(label or PAGES[key][lang]["title"])}</a>'
+
+
+def profile_link(profile, lang):
+    return f'<a href="{escape(profile["about"][lang])}">{escape(profile["name"])}</a>'
+
+
+def attribution(lang):
+    author, organization = profile_link(AUTHOR, lang), profile_link(PAGUP, lang)
+    return tr(lang, f"By {author}, founder of {organization}", f"Par {author}, fondateur de {organization}")
 
 
 def anchor(text):
@@ -134,7 +146,7 @@ def search_page(lang):
 
 def paragraphs(section, lang):
     body = "".join(f"<p>{escape(p)}</p>" for p in section["paragraphs"])
-    refs = []
+    refs = [profile_link(profile, lang) for profile in (AUTHOR, PAGUP)] if section.get("biography") else []
     for key in section.get("sources", []):
         ref = SOURCES[key]
         refs.append(f'<a href="{escape(ref["url"])}">{escape(ref["title"])}</a>')
@@ -205,9 +217,9 @@ def home(lang):
     display = f'{first} <em>{last}</em>' if lang == "fr" else f'<em>{first}</em> {last}'
     doors = (
         page_link(
-            "overview",
+            "definition",
             lang,
-            tr(lang, "Understand the framework", "Comprendre le cadre"),
+            tr(lang, "Read the definition", "Lire la définition"),
             "button",
         )
         + '<a class="text-action" href="#documentation">'
@@ -216,12 +228,12 @@ def home(lang):
         + page_link(
             "applications",
             lang,
-            tr(lang, "Examine applications", "Examiner les applications"),
+            tr(lang, "Explore examples", "Parcourir les exemples"),
             "text-action",
         )
     )
     hero = (
-        f'<section class="hero"><div class="cover"><p class="byline">Gautier Dorval</p><h1>{display}</h1>'
+        f'<section class="hero"><div class="cover"><p class="byline">{attribution(lang)}</p><h1>{display}</h1>'
         f'<p class="lead">{escape(PAGES["home"][lang]["summary"])}</p><div class="actions">{doors}</div></div>'
         + annotated_excerpt(lang, EXAMPLE, route("demo", lang)) + "</section>"
     )
@@ -326,10 +338,14 @@ def render(key, lang, version, edition):
         "about": {"@id": SITE + "/interpretive-seo.jsonld#interpretive-seo"},
         "author": {
             "@type": "Person",
-            "name": "Gautier Dorval",
-            "url": "https://gautierdorval.com/",
+            "@id": AUTHOR["id"],
+            "name": AUTHOR["name"],
+            "url": AUTHOR["about"][lang],
         },
     }
+    if key in ("home", "context"):
+        graph["mentions"] = {"@type": "Organization", "@id": PAGUP["id"], "name": PAGUP["name"],
+                             "url": PAGUP["about"][lang], "founder": {"@id": AUTHOR["id"]}}
     main = home(lang) if key == "home" else document(key, lang, version)
     return f"""<!doctype html>
 <html lang="{LOCALES[lang]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -340,6 +356,6 @@ def render(key, lang, version, edition):
 <script type="application/ld+json">{json_html(graph)}</script></head>
 <body><a class="skip" href="#main">{tr(lang, "Skip to content", "Aller au contenu")}</a>{nav_head(key, lang)}
 <div class="shell">{group_nav(lang, key)}<main id="main" tabindex="-1">{main}</main></div><footer class="site-footer"><div>Gautier Dorval · {tr(lang, "Documentation edition", "Édition documentaire")} {edition}</div>
-<nav aria-label="{tr(lang, "Related references", "Références associées")}">{page_link("versions", lang)}<a href="https://interpretive-governance.org/">Interpretive Governance</a>
+<nav aria-label="{tr(lang, "Related references", "Références associées")}">{page_link("context", lang)}{page_link("versions", lang)}<a href="https://interpretive-governance.org/">Interpretive Governance</a>
 <a href="https://inferenslab.org/">InferensLab</a><a href="/doctrine-index.json">{tr(lang, "Machine index", "Index machine")}</a></nav></footer></body></html>
 """

@@ -13,9 +13,9 @@
     "summary": "Which document is competent for this particular question? Determine the entity, period and kind of claim before comparing documents.",
     "sections": [
       {
-        "heading": "A conflict between an offer and an article",
+        "heading": "An inventory and an earlier article disagree",
         "paragraphs": [
-          "For the current offer, start with the dated specification. For past availability, consult the edition in force then. For a claimed certification, find the certifier’s record. A company’s description documents what it publishes. Independent evidence may contradict a factual assertion."
+          "For a current catalogue count, consult the dated inventory. To establish what an earlier author could see, consult the edition available at the time. A claim about the language of a manuscript needs evidence about the manuscript itself. Record which document answers each question."
         ]
       },
       {
@@ -29,7 +29,7 @@
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   },
   "fr": {
     "route": "/fr/precedence-des-sources/",
@@ -37,9 +37,9 @@
     "summary": "Quel document est compétent pour cette question précise ? Identifiez l’entité, la période et le type d’affirmation avant de comparer deux documents.",
     "sections": [
       {
-        "heading": "Un conflit entre une offre et un article",
+        "heading": "Un inventaire et un article antérieur divergent",
         "paragraphs": [
-          "Pour l’offre courante, partez de la fiche de service datée. Pour sa disponibilité passée, consultez l’édition alors en vigueur. Pour une certification alléguée, recherchez la pièce de l’organisme certificateur. L’entreprise atteste ce qu’elle déclare. Des pièces indépendantes peuvent contredire une assertion factuelle."
+          "Pour compter les notices actuelles, consultez l’inventaire daté. Pour savoir ce qu’un auteur antérieur pouvait lire, consultez l’édition disponible à l’époque. Une affirmation sur la langue d’un manuscrit demande une pièce qui renseigne le manuscrit lui-même. Indiquez quel document répond à chaque question."
         ]
       },
       {
@@ -53,6 +53,6 @@
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   }
 }

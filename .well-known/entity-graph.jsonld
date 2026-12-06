@@ -21,9 +21,15 @@
         },
         {
           "@id": "https://gautierdorval.com/distributed-authority-map.json#distributed-authority-map"
+        },
+        {
+          "@id": "https://pagup.com#organization"
         }
       ],
-      "description": "Bilingual term reference and application documentation."
+      "description": "Non-commercial bilingual reference explaining Interpretive SEO.",
+      "author": {
+        "@id": "https://gautierdorval.com/#person"
+      }
     },
     {
       "@type": "DefinedTerm",
@@ -76,6 +82,21 @@
       "name": "Distributed authority map",
       "url": "https://gautierdorval.com/distributed-authority-map.json",
       "description": "Cross-site authority allocation map used for multisite role arbitration, hierarchy clarification, and conflict resolution across the public doctrinal ecosystem."
+    },
+    {
+      "@type": "Person",
+      "@id": "https://gautierdorval.com/#person",
+      "name": "Gautier Dorval",
+      "url": "https://gautierdorval.com/entite/"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pagup.com#organization",
+      "name": "Pagup",
+      "url": "https://pagup.com/",
+      "founder": {
+        "@id": "https://gautierdorval.com/#person"
+      }
     }
   ]
 }

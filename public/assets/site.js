@@ -29,36 +29,6 @@
     excerpt.querySelector(".fragment-hint").hidden = false;
   }
 
-  const request = document.getElementById("request-controls");
-  if (request) {
-    const pages = request.querySelector("#request-pages");
-    const action = request.querySelector("#request-action");
-    const result = request.querySelector("output");
-    const limit = Number(request.dataset.limit);
-    function evaluateRequest() {
-      const reasons = [];
-      if (!pages.validity.valid || !Number.isSafeInteger(pages.valueAsNumber)) {
-        result.dataset.state = "empty";
-        result.textContent = label("Enter a positive whole number of pages.", "Saisissez un nombre entier de pages supérieur à zéro.");
-        return;
-      }
-      if (pages.valueAsNumber > limit)
-        reasons.push(label(`The limit is ${limit} pages.`, `Le plafond est de ${limit} pages.`));
-      if (request.dataset.report !== "true")
-        reasons.push(label("A report is outside the offer.", "Le rapport dépasse la portée de l’offre."));
-      if (action.value === "production" && request.dataset.production !== "true")
-        reasons.push(label("Deployment is excluded.", "Le déploiement est exclu."));
-      result.dataset.state = reasons.length ? "outside" : "within";
-      result.textContent = reasons.length
-        ? label("Outside the stated scope. ", "Hors du périmètre déclaré. ") + reasons.join(" ")
-        : label("The request meets both conditions tested here.", "La demande respecte les deux conditions testées ici.");
-    }
-    pages.addEventListener("input", evaluateRequest);
-    action.addEventListener("change", evaluateRequest);
-    evaluateRequest();
-    request.hidden = false;
-  }
-
   const toc = document.querySelector(".toc");
   if (toc && window.matchMedia("(min-width: 65.01rem)").matches)
     toc.open = true;
@@ -136,14 +106,13 @@
         };
         const labels = {
           fr: label("French", "Français"),
-          report: label("Report", "Rapport"),
-          "correction-map": label("Correction map", "Carte des corrections"),
+          record: label("Record", "Notice"),
+          "field-notebooks": label("Field notebooks", "Carnets de terrain"),
         };
         function visibleValue(value, status) {
           if (value === null) return states[status];
           if (typeof value === "boolean")
-            return value ? label("Required", "Requis") : label("Excluded", "Exclu");
-          if (Array.isArray(value)) return value.map((key) => labels[key]).join(", ");
+            return value ? label("Yes", "Oui") : label("No", "Non");
           return labels[value] ?? String(value);
         }
         function matchesRow(row) {
@@ -154,22 +123,24 @@
             cell.nextElementSibling?.textContent === states[row.status] &&
             JSON.stringify(JSON.parse(cell.dataset.value)) === JSON.stringify(row.value);
         }
-        const offer = JSON.parse(document.querySelector("#offer-example").textContent);
-        const cap = record.assertions.find((row) => row.id === "offer.scope.pages");
-        const service = offer.itemOffered;
+        const inventory = JSON.parse(document.querySelector("#inventory-example").textContent);
+        const fields = new Map(record.assertions.map((row) => [row.id, row]));
+        const count = fields.get("inventory.records");
         const match = record.fictional === true &&
           ids.size > 0 && ids.size === record.assertions.length &&
           cells.length === ids.size && byId.size === ids.size &&
           record.assertions.every(matchesRow) &&
-          offer["@type"] === "Offer" && offer["@id"] === record.id &&
-          offer.seller?.["@id"] === record.organization &&
-          service?.["@type"] === "Service" && service.provider?.["@id"] === record.organization &&
-          cap?.unit === "pages" && cap.qualifier === "maximum" &&
-          service.termsOfService === label("Maximum of " + cap.value + " pages", "Maximum de " + cap.value + " pages");
+          inventory["@type"] === "Dataset" && inventory["@id"] === record.id &&
+          inventory.about?.["@type"] === "Collection" && inventory.about["@id"] === record.collection &&
+          inventory.version === record.version && inventory.version === fields.get("inventory.edition")?.value &&
+          inventory.inLanguage === fields.get("inventory.language")?.value &&
+          inventory.mainEntity?.["@type"] === "ItemList" && Number.isInteger(count?.value) &&
+          count.unit === "records" && count.qualifier === "exact" &&
+          inventory.mainEntity.numberOfItems === count.value;
         result.textContent = match
           ? label(
-              "Executed locally. Matching assertions and Offer fields. Assertions: ",
-              "Exécuté localement. Concordance du tableau et des champs de l’offre. Affirmations : ",
+              "Executed locally. Matching inventory fields: ",
+              "Exécuté localement. Champs concordants : ",
             ) +
             ids.size +
             "/" +

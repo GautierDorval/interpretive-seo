@@ -50,6 +50,7 @@ async function main() {
   try {
     browser = await chromium.launch({
       headless: true,
+      chromiumSandbox: true,
       executablePath:
         process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined,
     });
@@ -97,6 +98,13 @@ async function main() {
           title: await page.title(),
         });
       }
+      for (const [route, about] of [
+        ["/fr/", "a-propos/"], ["/fr/context/", "a-propos/"], ["/", "en/about/"], ["/context/", "en/about/"],
+      ]) {
+        await page.goto(origin + route);
+        for (const host of ["gautierdorval.com", "pagup.com"])
+          assert.equal(await page.locator('main a[href="https://' + host + '/' + about + '"]').isVisible(), true);
+      }
       await page.goto(origin + "/fr/");
       await page.keyboard.press("Tab");
       assert.equal(await page.locator(":focus").getAttribute("href"), "#main");
@@ -125,22 +133,18 @@ async function main() {
       assert.equal(await page.locator("#results li:visible").count(), 0);
       assert.equal(await page.locator("#empty-results").isVisible(), true);
       await page.goto(origin + "/fr/demonstrateur/");
-      const result = page.locator(".request-result");
-      assert.equal(await result.getAttribute("data-state"), "within");
-      await page.locator("#request-pages").fill("31");
-      assert.match(await result.textContent(), /30 pages/);
-      await page.locator("#request-action").selectOption("production");
-      assert.match(await result.textContent(), /30 pages.*déploiement est exclu/);
-      await page.locator("#atelier").evaluate((section) => section.scrollIntoView());
-      await page.screenshot({ path: path.join(destination, device + "-fr-demande.png") });
-      await page.locator("#request-pages").fill("1");
-      assert.equal(await result.getAttribute("data-state"), "outside");
-      await page.locator("#request-action").selectOption("report");
-      assert.equal(await result.getAttribute("data-state"), "within");
-      for (const invalid of ["0", "-1", "1.5", ""]) {
-        await page.locator("#request-pages").fill(invalid);
-        assert.equal(await result.getAttribute("data-state"), "empty");
+      const readings = page.locator("#atelier details");
+      assert.equal(await readings.count(), 3);
+      const outcomes = ["Affirmation étayée", "Affirmation contredite", "Information manquante"];
+      for (const [index, reading] of (await readings.all()).entries()) {
+        await reading.locator("summary").focus();
+        await page.keyboard.press("Enter");
+        assert.equal(await reading.locator("strong").innerText(), outcomes[index]);
+        const field = await reading.getAttribute("data-reading");
+        assert.equal(await reading.locator("a").first().getAttribute("href"), "#claim-" + field);
       }
+      await page.locator("#atelier").evaluate((section) => section.scrollIntoView());
+      await page.screenshot({ path: path.join(destination, device + "-fr-exercice.png") });
       await page.locator("#view-dual-web summary").focus();
       await page.keyboard.press("Enter");
       assert.equal(
@@ -151,7 +155,7 @@ async function main() {
       await page.keyboard.press("Enter");
       assert.equal(
         new URL(page.url()).hash,
-        "#claim-offer.includes.production",
+        "#claim-inventory.records",
       );
       await page.locator("#check-case").focus();
       await page.keyboard.press("Enter");
@@ -163,7 +167,7 @@ async function main() {
         path: path.join(destination, device + "-fr-controle.png"),
       });
       await page
-        .locator('[data-assertion="offer.scope.pages"]')
+        .locator('[data-assertion="inventory.records"]')
         .evaluate((cell) => {
           cell.dataset.value = "31";
         });
@@ -174,20 +178,22 @@ async function main() {
           .textContent.includes("divergent"),
       );
       await page.goto(origin + "/demonstrator/");
-      await page.locator("#request-action").selectOption("production");
-      assert.match(await page.locator(".request-result").textContent(), /Deployment is excluded/);
+      const englishReadings = page.locator("#workshop details");
+      assert.equal(await englishReadings.count(), 3);
+      await englishReadings.last().locator("summary").click();
+      assert.equal(await englishReadings.last().locator("strong").innerText(), "Undocumented");
       await page.locator("#check-case").focus();
       await page.keyboard.press("Enter");
       await page.waitForFunction(() => document.querySelector("#check-result").textContent.includes("10/10"));
-      const cap = page.locator('[data-assertion="offer.scope.pages"]');
-      await cap.evaluate((cell) => { cell.textContent = "31"; });
+      const recordCount = page.locator('[data-assertion="inventory.records"]');
+      await recordCount.evaluate((cell) => { cell.textContent = "31"; });
       await page.locator("#check-case").click();
       await page.waitForFunction(() => document.querySelector("#check-result").textContent.includes("disagree"));
-      await cap.evaluate((cell) => { cell.textContent = "30"; });
-      await page.locator("#offer-example").evaluate((code) => {
-        const offer = JSON.parse(code.textContent);
-        offer.seller["@id"] = "https://changed.example.test/";
-        code.textContent = JSON.stringify(offer);
+      await recordCount.evaluate((cell) => { cell.textContent = "30"; });
+      await page.locator("#inventory-example").evaluate((code) => {
+        const inventory = JSON.parse(code.textContent);
+        inventory.about["@id"] = "https://changed.example.test/";
+        code.textContent = JSON.stringify(inventory);
       });
       await page.locator("#check-case").click();
       await page.waitForFunction(() => document.querySelector("#check-result").textContent.includes("disagree"));
@@ -213,8 +219,10 @@ async function main() {
     assert.equal(await page.locator(".scope-note:visible").count(), 3);
     await page.locator(".excerpt a").nth(1).click();
     assert.equal(new URL(page.url()).pathname, "/fr/demonstrateur/");
-    assert.equal(new URL(page.url()).hash, "#claim-offer.scope.language");
-    assert.equal(await page.locator("#request-controls").isVisible(), false);
+    assert.equal(new URL(page.url()).hash, "#claim-inventory.language");
+    const reading = page.locator("#atelier details").first();
+    await reading.locator("summary").click();
+    assert.equal(await reading.locator("strong").innerText(), "Affirmation étayée");
     await page.goto(origin + "/demonstrator/");
     assert.equal(await page.locator("[data-assertion]").count(), 10);
     assert.equal(await page.locator("#check-case").isVisible(), false);
@@ -248,7 +256,8 @@ async function main() {
             "keyboard skip",
             "three keyboard annotations and direct source links without JavaScript",
             "mobile contents and keyboard search shortcut",
-            "request scope, boundary, invalid input and combined exclusions",
+            "three source-linked archival readings with and without JavaScript",
+            "localized author and founder biographies",
             "search success and empty",
             "case disclosure and claim link",
             "local check match, mismatch and unavailable",

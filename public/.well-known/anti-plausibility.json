@@ -5,7 +5,7 @@
   "prohibited": [
     "entity substitution by resemblance",
     "fluent completion of missing facts",
-    "service reconstruction from generic SEO patterns",
+    "inferring undocumented properties of original material from its description",
     "inventing implementation details or outcomes absent from a documented application",
     "institutional over-claiming from association links"
   ],

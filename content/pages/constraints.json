@@ -15,7 +15,7 @@
       {
         "heading": "A short answer with a condition",
         "paragraphs": [
-          "For the fictional offer, an excerpt can say “review of up to 30 French pages, with access to the current catalog”. A response promising production changes conflicts with the offer. Preserve the cap, language and exclusion where they affect the question."
+          "A short summary can say that the inventory contains thirty records written in French. Calling it a collection of thirty French-language notebooks changes both the unit and the object of the language claim. A faithful summary retains what was counted and what the language describes."
         ]
       },
       {
@@ -25,7 +25,7 @@
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   },
   "fr": {
     "route": "/fr/contraintes-de-sortie/",
@@ -35,7 +35,7 @@
       {
         "heading": "Une réponse courte avec ses conditions",
         "paragraphs": [
-          "Pour l’offre fictive, un extrait peut annoncer « examen de 30 pages françaises au maximum, sous réserve d’accès au catalogue en vigueur ». Une réponse qui promet une modification en production contredit l’offre. Conservez le plafond, la langue et les exclusions lorsqu’ils touchent à la demande."
+          "Un résumé peut préciser que l’inventaire comprend trente notices rédigées en français. Parler de trente carnets francophones change à la fois l’unité comptée et l’objet auquel la langue est attribuée. Un résumé fidèle conserve ces deux précisions."
         ]
       },
       {
@@ -45,6 +45,6 @@
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   }
 }

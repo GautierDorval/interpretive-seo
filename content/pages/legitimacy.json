@@ -13,9 +13,9 @@
     "summary": "What part of a question can the available source support? Tie the answer to an object, scope, competent source and applicable conditions.",
     "sections": [
       {
-        "heading": "Separate questions inside a request",
+        "heading": "Separate the two questions",
         "paragraphs": [
-          "“Can you review and translate my catalog?” contains two requests. The fictional offer supports a review in French, subject to access and the page cap. It explicitly excludes translation. Address each clause and ask about the page count if it is missing."
+          "“Is the inventory in French, and are the notebooks in French too?” asks about two objects. The fictional record identifies the language of the descriptions. It gives no language for the originals. Answer the first question and identify the evidence needed for the second."
         ]
       },
       {
@@ -29,7 +29,7 @@
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   },
   "fr": {
     "route": "/fr/legitimite-de-reponse/",
@@ -37,9 +37,9 @@
     "summary": "Quelle partie d’une demande les sources permettent-elles de traiter ? Rattachez la réponse à un objet, à une portée, à une source compétente et aux conditions applicables.",
     "sections": [
       {
-        "heading": "Décomposer une demande",
+        "heading": "Distinguer les deux questions",
         "paragraphs": [
-          "« Pouvez-vous examiner et traduire mon catalogue ? » contient deux demandes. L’offre fictive permet un examen en français sous réserve d’accès et du maximum de pages. Elle exclut expressément la traduction. Traitez les deux volets et demandez le nombre de pages s’il manque."
+          "« L’inventaire est-il en français, et les carnets aussi ? » porte sur deux objets. La notice fictive précise la langue des descriptions. Elle laisse la langue des originaux inconnue. Répondez à la première question et indiquez la pièce qui permettrait de trancher la seconde."
         ]
       },
       {
@@ -53,6 +53,6 @@
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   }
 }

@@ -10,18 +10,18 @@
   "en": {
     "route": "/overview/",
     "title": "Understanding the framework",
-    "summary": "A search result can lead to the right business while the accompanying answer assigns it the wrong service. Start by identifying the claim a reader should be able to make.",
+    "summary": "A search result can point to the right inventory and still assign its language to the wrong document. Begin with the claim the reader should be able to verify.",
     "sections": [
       {
         "heading": "Read the site as a set of claims",
         "paragraphs": [
-          "Imagine a catalog specialist who reviews descriptions in French. An introduction says the team “supports multilingual catalogs”. A service page promises a French review. A reader can reasonably ask whether translation is included. The useful first step is to identify the ambiguity and locate the document entitled to resolve it."
+          "An archive describes a notebook in French. A summary calls it a French-language notebook. Both texts refer to the same item, yet the second makes a claim about the original. Look for the field that identifies what the language applies to."
         ]
       },
       {
         "heading": "How the responsibilities connect",
         "paragraphs": [
-          "Crawling and usable HTML put documents within reach. Entity descriptions connect an offer to its provider. A structured representation carries its conditions into another interface. Source governance tells the publisher which version to maintain and a reader how to handle a conflict. These relationships can work in either direction during an investigation."
+          "Crawling and readable HTML make the record accessible. Distinct identifiers connect the description to the notebook. A structured representation can retain that relationship in another interface. The source policy identifies the edition to consult when two summaries disagree."
         ]
       },
       {
@@ -36,23 +36,23 @@
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   },
   "fr": {
     "route": "/fr/comprendre/",
     "title": "Comprendre le cadre",
-    "summary": "Un résultat de recherche peut conduire à la bonne entreprise et lui attribuer le mauvais service. Commencez par énoncer ce que le lecteur devrait pouvoir affirmer à partir de la page.",
+    "summary": "Un résultat de recherche peut mener au bon inventaire, puis attribuer sa langue au mauvais document. Partez de l’affirmation que le lecteur devrait pouvoir vérifier.",
     "sections": [
       {
         "heading": "Lire le site comme un ensemble d’affirmations",
         "paragraphs": [
-          "Imaginez une spécialiste qui examine les descriptions françaises d’un catalogue. Sa présentation mentionne un accompagnement des catalogues multilingues. Sa fiche de service prévoit une révision en français. La traduction est-elle incluse ? La première intervention consiste à repérer l’ambiguïté et à identifier le document compétent pour la résoudre."
+          "Des archives décrivent un carnet dans une notice en français. Un résumé le présente comme un carnet rédigé en français. Les deux textes renvoient au même objet, mais le second affirme quelque chose sur l’original. Cherchez le champ qui précise à quoi s’applique la langue."
         ]
       },
       {
         "heading": "Relier les responsabilités",
         "paragraphs": [
-          "L’exploration et un HTML utilisable donnent accès aux documents. Les descriptions d’entités relient la prestation à son fournisseur. Une représentation structurée transporte les conditions vers une autre interface. La gouvernance désigne la version à entretenir et donne un traitement aux conflits. Une enquête peut emprunter ces relations dans les deux sens."
+          "L’exploration et le HTML rendent la notice accessible. Des identifiants distincts relient la description au carnet. Une représentation structurée peut préserver cette relation dans une autre interface. La politique des sources désigne l’édition à consulter si deux résumés divergent."
         ]
       },
       {
@@ -67,6 +67,6 @@
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   }
 }

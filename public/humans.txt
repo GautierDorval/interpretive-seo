@@ -1,6 +1,6 @@
 /* SITE */
 Name: interpretive-seo.org
-Type: Bilingual term reference and practitioner documentation
+Type: Non-commercial bilingual reference and explanatory guides
 Languages: English (en), French (fr-CA)
 Web: https://interpretive-seo.org/
 
@@ -13,7 +13,9 @@ Release date: 2026-12-05
 
 /* AUTHOR AND PROVENANCE */
 Author: Gautier Dorval
-Role: Interpretive governance, entity disambiguation, semantic stabilization
+Role: Author of Interpretive SEO
+Author biography: https://gautierdorval.com/a-propos/ | https://gautierdorval.com/en/about/
+Professional context: Gautier Dorval founded Pagup. https://pagup.com/a-propos/ | https://pagup.com/en/about/
 Canonical identity (human): https://gautierdorval.com/
 Canonical identity (repo): https://github.com/GautierDorval/gautierdorval-identity
 

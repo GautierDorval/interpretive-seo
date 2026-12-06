@@ -15,7 +15,7 @@
       {
         "heading": "Start with the type of claim",
         "paragraphs": [
-          "An organization defines the boundaries of its offer. A platform documents its own requirements. An independent test can challenge a performance claim. For a historical claim, select the edition in force at the time. Applying those distinctions to source design helps editors notice when a statement lacks evidence."
+          "An archive can identify the edition of an inventory it publishes. A manuscript or a dated record may support a claim about authorship. Platform documentation covers the platform’s own requirements. Matching each question to the relevant evidence helps an editor see where a source is silent."
         ],
         "sources": [
           "parent"
@@ -24,7 +24,7 @@
       {
         "heading": "When the question exceeds the source",
         "paragraphs": [
-          "A service document can confirm that a report is included and leave certification unknown. An editor can publish both facts. A local interface can return a clarification when asked to certify. An outside system’s answer remains an open observation until it has been collected with its context."
+          "A record can state the language of a description and leave the language of the original undocumented. An editor can publish both facts. A local check can verify the corresponding fields. Describing an outside system’s answer requires a copy of that answer and its context."
         ]
       },
       {
@@ -38,7 +38,7 @@
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   },
   "fr": {
     "route": "/fr/gouvernance-interpretative/",
@@ -48,7 +48,7 @@
       {
         "heading": "Partir du type d’affirmation",
         "paragraphs": [
-          "Une organisation définit la portée de son offre. Une plateforme documente ses propres exigences. Un essai indépendant peut contester un résultat allégué. Pour une affirmation historique, choisissez l’édition en vigueur à la période visée. Ces distinctions révèlent dès la conception les affirmations privées de preuve."
+          "Un centre d’archives peut identifier l’édition de l’inventaire qu’il publie. Un manuscrit ou une pièce datée peut étayer une attribution d’auteur. Une plateforme documente ses propres exigences. Associer chaque question à la pièce pertinente permet de repérer les silences d’une source."
         ],
         "sources": [
           "parent"
@@ -57,7 +57,7 @@
       {
         "heading": "Quand la demande dépasse la source",
         "paragraphs": [
-          "Une fiche peut établir qu’un rapport est inclus et laisser inconnue une certification. La rédaction peut publier ces deux statuts. Une interface locale peut demander une précision au sujet de la certification. Celui qui veut décrire la réponse d’un système tiers doit conserver cette réponse avec son contexte."
+          "Une notice peut préciser la langue de la description et laisser inconnue celle de l’original. La rédaction peut publier ces deux informations. Un contrôle local peut en vérifier les champs. Pour décrire la réponse d’un système tiers, il faut conserver cette réponse avec son contexte."
         ]
       },
       {
@@ -71,6 +71,6 @@
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   }
 }

@@ -9,16 +9,16 @@
   ],
   "en": {
     "route": "/demonstrator/",
-    "title": "Inside a catalog review",
-    "summary": "Teaching case. The company and offer are fictional. The declared rules, locally executed checks and observed responses are identified separately.",
+    "title": "Reading an archival inventory",
+    "summary": "A fictional inventory describes a collection of field notebooks. Follow three passages back to the record, then compare what the source says with what a reader might infer.",
     "sections": [],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   },
   "fr": {
     "route": "/fr/demonstrateur/",
-    "title": "Anatomie d’un diagnostic de catalogue",
-    "summary": "Cas construit à des fins pédagogiques. L’entreprise et l’offre sont fictives. Les contrôles locaux sont identifiés séparément des règles déclarées et des réponses réellement observées.",
+    "title": "Lire un inventaire d’archives",
+    "summary": "Un inventaire fictif décrit un fonds de carnets de terrain. Remontez de trois passages à leur source, puis comparez ce que la notice établit avec ce qu’un lecteur pourrait en déduire.",
     "sections": [],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   }
 }

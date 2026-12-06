@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree as ET
 
-from site_documents import EXAMPLE, LOCALES, PAGES, ROOT, SITE
+from site_documents import AUTHOR, PAGUP, EXAMPLE, LOCALES, PAGES, ROOT, SITE
 
 
 class Page(HTMLParser):
@@ -67,6 +67,14 @@ def verify_docs():
     assertions = {item["id"]: item["value"] for item in EXAMPLE["assertions"]}
     if len(assertions) != len(EXAMPLE["assertions"]) or not EXAMPLE["fictional"]:
         raise ValueError("Fictional case contract")
+    for claim in EXAMPLE["assertions"]:
+        if (claim["source"] != EXAMPLE["id"] or claim["version"] != EXAMPLE["version"] or
+                claim["subject"] not in {EXAMPLE["id"], EXAMPLE["collection"]} or
+                claim["control"] not in EXAMPLE["controls"]):
+            raise ValueError(f"Missing provenance for {claim['id']}")
+    for lang in LOCALES:
+        if EXAMPLE["readAt"][lang] != PAGES["demo"][lang]["route"] + "#inventory":
+            raise ValueError("Archival excerpt and public record differ")
     for key, doc in PAGES.items():
         # Translations share the document structure and evidence bindings. Wording is reviewed bilingually.
         def evidence(loc):
@@ -87,8 +95,22 @@ def verify_docs():
                 raise ValueError(f"Language, title, canonical, alternate or refresh mismatch on {path}")
             if len(page.graphs) != 1 or page.graphs[0]["url"] != SITE+path or page.graphs[0]["description"] != loc["summary"]:
                 raise ValueError(f"Structured description differs from the page source at {path}")
+            if page.graphs[0]["author"].get("@id") != AUTHOR["id"]:
+                raise ValueError(f"Author identity missing at {path}")
+            if key in {"home", "context"}:
+                organization = page.graphs[0].get("mentions", {})
+                if (organization.get("@id") != PAGUP["id"] or organization.get("founder") != {"@id": AUTHOR["id"]} or
+                        not {profile["about"][lang] for profile in (AUTHOR, PAGUP)} <= set(page.links)):
+                    raise ValueError(f"Localized author and founder attribution missing at {path}")
+            if page.ids & {"offer", "offer-example", "request-controls"} or 'itemOffered' in html:
+                raise ValueError(f"Commercial example on an explanatory page at {path}")
             if key == "demo" and (page.assertions != assertions or page.graphs[0]["@type"] != "WebPage"):
                 raise ValueError(f"Fictional assertion or page type mismatch at {path}")
+    graph = json.loads((public / "entity-graph.jsonld").read_text(encoding="utf8"))
+    entities = {node["@id"]: node for node in graph["@graph"]}
+    if (entities[SITE + "/#website"].get("author") != {"@id": AUTHOR["id"]} or
+            entities[AUTHOR["id"]]["@type"] != "Person" or entities[PAGUP["id"]].get("founder") != {"@id": AUTHOR["id"]}):
+        raise ValueError("Machine graph differs from authorship and biographical attribution")
     for path, page in pages.items():
         for href in page.links:
             url = urlsplit(href)

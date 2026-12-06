@@ -35,7 +35,12 @@
       "https://www.linkedin.com/in/gautier-dorval/",
       "https://github.com/GautierDorval",
       "https://github.com/GautierDorval/gautierdorval-identity"
-    ]
+    ],
+    "id": "https://gautierdorval.com/#person",
+    "about": {
+      "fr": "https://gautierdorval.com/a-propos/",
+      "en": "https://gautierdorval.com/en/about/"
+    }
   },
   "dependencies": {
     "parent_standard": "https://interpretive-governance.org/",
@@ -92,6 +97,17 @@
     "jsonldDefinedTerm": "https://interpretive-seo.org/interpretive-seo.jsonld",
     "entityGraph": "https://interpretive-seo.org/entity-graph.jsonld",
     "datasetDeclaration": "https://interpretive-seo.org/datasets.jsonld"
+  },
+  "professional_context": {
+    "name": "Pagup",
+    "id": "https://pagup.com#organization",
+    "url": "https://pagup.com/",
+    "about": {
+      "fr": "https://pagup.com/a-propos/",
+      "en": "https://pagup.com/en/about/"
+    },
+    "founder": "https://gautierdorval.com/#person",
+    "role": "Biographical context for the author of this non-commercial reference."
   },
   "version": "0.5.0",
   "date": "2026-12-05"

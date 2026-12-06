@@ -10,7 +10,7 @@
   "en": {
     "route": "/seo-foundations/",
     "title": "SEO foundations",
-    "summary": "Can a reader reach the current source and read the condition that qualifies an offer? Check the response, rendered content, links and page quality before drawing conclusions about its use.",
+    "summary": "Can a reader reach the current edition and tell which collection a record describes? Check the HTTP response, rendered content and links before drawing conclusions about how that page is used.",
     "sections": [
       {
         "heading": "Access, crawling and indexing",
@@ -27,13 +27,13 @@
       {
         "heading": "Architecture and internal links",
         "paragraphs": [
-          "A product-family page can lead to individual models, eligibility conditions and service evidence. Name each destination for the reader’s question. Follow the same path from a search landing page. A PDF or table that only an editor can find is a weak place to keep a critical exclusion."
+          "An archive index can link to collection descriptions, individual records and a revision history. Name each link for the question it answers. Test the path from a search result directly into a record. A qualification hidden in a PDF that only the editors can find is unlikely to travel with a quotation."
         ]
       },
       {
         "heading": "Quality, accessibility and maintenance",
         "paragraphs": [
-          "Put dates and limitations beside material claims. Where a selector reveals an exception, make the same information available in initial HTML and check it with a keyboard and at a narrow width. Verify that a slow or failed enhancement leaves a usable document. A faster page still needs an accurate offer."
+          "Place dates and limitations beside the claims they qualify. If a control reveals an exception, keep the same information readable in the initial HTML, on a narrow screen and with a keyboard. Test page speed separately from the accuracy of the description."
         ],
         "sources": [
           "helpful",
@@ -41,12 +41,12 @@
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   },
   "fr": {
     "route": "/fr/fondations-seo/",
     "title": "Les fondations du SEO",
-    "summary": "Le lecteur peut-il atteindre la source en vigueur et lire la condition qui délimite une offre ? Examinez la réponse HTTP, le contenu rendu, les liens et la qualité de la page avant d’en interpréter l’usage.",
+    "summary": "Le lecteur peut-il atteindre l’édition en vigueur et reconnaître le fonds que décrit une notice ? Examinez la réponse HTTP, le contenu rendu et les liens avant de tirer une conclusion sur l’usage de la page.",
     "sections": [
       {
         "heading": "Accès, exploration et indexation",
@@ -63,13 +63,13 @@
       {
         "heading": "Architecture et maillage",
         "paragraphs": [
-          "La page d’une gamme peut mener aux modèles, aux conditions d’admissibilité et aux preuves à l’appui du service. Nommez chaque destination selon la question du lecteur. Reprenez le parcours depuis une page d’atterrissage. Une exclusion décisive consignée dans un PDF que seule la rédaction sait retrouver demeure difficile à consulter."
+          "Un index d’archives peut mener aux descriptions des fonds, aux notices et à l’historique des révisions. Nommez chaque lien selon la question à laquelle il répond. Essayez le parcours depuis un résultat de recherche qui mène directement à une notice. Une réserve enfouie dans un PDF que seule la rédaction sait retrouver risque de disparaître d’une citation."
         ]
       },
       {
         "heading": "Qualité, accessibilité et entretien",
         "paragraphs": [
-          "Placez les dates et les limites près des affirmations qu’elles qualifient. Si un sélecteur révèle une exception, rendez-la aussi disponible dans le HTML initial. Vérifiez la lecture au clavier, sur écran étroit et en cas d’échec du script. La rapidité d’affichage et l’exactitude de l’offre demandent des contrôles différents."
+          "Placez les dates et les limites près des affirmations qu’elles qualifient. Si un contrôle révèle une exception, rendez-la aussi lisible dans le HTML initial, sur écran étroit et au clavier. Vérifiez séparément la vitesse d’affichage et l’exactitude de la description."
         ],
         "sources": [
           "helpful",
@@ -77,6 +77,6 @@
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   }
 }

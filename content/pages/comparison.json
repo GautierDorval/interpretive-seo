@@ -13,9 +13,9 @@
     "summary": "The same page can answer several professional questions. Compare approaches by the object changed, the reference used and the outcome actually evaluated.",
     "sections": [
       {
-        "heading": "Different questions about one offer",
+        "heading": "Different questions about one record",
         "paragraphs": [
-          "Traditional SEO can identify a broken crawl path. Entity SEO can disambiguate a provider from its product. Answer engine optimization (AEO) can make an answer to a specific question easier to extract. Generative engine optimization (GEO) studies how sources are represented in generated results. Interpretive SEO asks how the source, its representations and governing conditions support a particular interpretation. These activities can overlap."
+          "Technical SEO can identify a broken crawl path. Entity SEO can distinguish a collection from the archive that holds it. Answer engine optimization (AEO) can make a specific answer easier to extract. Generative engine optimization (GEO) studies how sources appear in generated results. Interpretive SEO examines how a source and its representations support a particular interpretation. These questions can overlap."
         ],
         "sources": [
           "geo",
@@ -44,7 +44,7 @@
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   },
   "fr": {
     "route": "/fr/seo-geo-aeo/",
@@ -52,9 +52,9 @@
     "summary": "Une même page soulève plusieurs questions professionnelles. Comparez les approches selon l’objet modifié, la référence retenue et le résultat effectivement évalué.",
     "sections": [
       {
-        "heading": "Plusieurs questions sur une offre",
+        "heading": "Plusieurs questions sur une même notice",
         "paragraphs": [
-          "Le SEO technique peut relever une rupture d’exploration. Le SEO des entités peut distinguer le fournisseur de son produit. L’optimisation pour les moteurs de réponse (AEO) peut faciliter l’extraction d’une réponse ciblée. Le GEO étudie la représentation des sources dans des résultats générés. Le SEO interprétatif examine comment la source, ses représentations et ses conditions soutiennent une interprétation précise. Ces activités peuvent se recouper."
+          "Le SEO technique peut repérer une rupture d’exploration. Le SEO des entités peut distinguer un fonds de l’institution qui le conserve. L’optimisation pour les moteurs de réponse (AEO) peut faciliter l’extraction d’une réponse ciblée. Le GEO étudie la représentation des sources dans les résultats générés. Le SEO interprétatif examine comment une source et ses représentations soutiennent une interprétation précise. Ces questions peuvent se recouper."
         ],
         "sources": [
           "geo",
@@ -83,6 +83,6 @@
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   }
 }

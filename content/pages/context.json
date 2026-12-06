@@ -10,8 +10,15 @@
   "en": {
     "route": "/context/",
     "title": "Author and provenance",
-    "summary": "Gautier Dorval maintains the specialized definition and its application documentation. Use the author’s site for the wider corpus and this publication for the precise edition of Interpretive SEO.",
+    "summary": "Gautier Dorval is the author of Interpretive SEO and the founder of Pagup. This non-commercial reference publishes the bilingual definition, explanatory guides and reading exercises.",
     "sections": [
+      {
+        "heading": "The author and Pagup",
+        "paragraphs": [
+          "Gautier Dorval publishes his wider body of work on his personal site. He founded Pagup, where he carries out his professional work. The definition of Interpretive SEO and the teaching examples on this site belong to his authored reference."
+        ],
+        "biography": true
+      },
       {
         "heading": "Roles in the ecosystem",
         "paragraphs": [
@@ -34,13 +41,20 @@
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   },
   "fr": {
     "route": "/fr/context/",
     "title": "Auteur et provenance",
-    "summary": "Gautier Dorval maintient la définition spécialisée et sa documentation d’application. Le corpus d’auteur situe l’ensemble des travaux. Cette publication identifie l’édition précise du SEO interprétatif.",
+    "summary": "Gautier Dorval est l’auteur du SEO interprétatif et le fondateur de Pagup. Ce site explicatif non commercial réunit la définition bilingue, des guides et des exercices de lecture.",
     "sections": [
+      {
+        "heading": "L’auteur et Pagup",
+        "paragraphs": [
+          "Gautier Dorval publie ses travaux et ses analyses sur son site personnel. Il a fondé Pagup, où il exerce son activité professionnelle. La définition du SEO interprétatif et les exemples pédagogiques de ce site relèvent de son travail d’auteur."
+        ],
+        "biography": true
+      },
       {
         "heading": "Rôles dans l’écosystème",
         "paragraphs": [
@@ -63,6 +77,6 @@
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   }
 }

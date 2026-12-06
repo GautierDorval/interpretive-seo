@@ -266,7 +266,7 @@ button:hover {
   font-size: 0.94rem;
   font-weight: 600;
 }
-.offer {
+.inventory {
   background: var(--tint);
   border: 1px solid var(--line);
   border-left: 5px solid var(--accent);
@@ -493,33 +493,21 @@ button.fragment:hover {
   border-top: 2px solid var(--rust);
   padding: 0.75rem clamp(1rem, 2vw, 1.6rem) 1rem;
 }
-.request-fields {
-  display: grid;
-  grid-template-columns: minmax(6rem, 0.7fr) minmax(10rem, 1.3fr);
-  gap: 0.8rem;
+.workshop details {
+  border-top: 1px solid var(--line);
+  margin: 0;
+  padding: 0.65rem 0;
 }
-.request-fields select {
-  width: 100%;
-  min-height: 2.8rem;
-  padding: 0.5rem;
-  font: inherit;
-  color: var(--ink);
-  border: 1px solid var(--muted);
-  background: white;
+.workshop summary {
+  font-weight: 650;
+  line-height: 1.5;
 }
-.request-result {
-  display: block;
-  margin: 1rem 0;
-  border-left: 3px solid var(--accent);
-  padding-left: 0.7rem;
-  font-weight: 600;
+.workshop details p {
+  margin: 0.6rem 0 0.25rem;
 }
-.request-result[data-state="outside"] {
-  border-color: var(--rust);
-}
-.workshop-sources {
-  font-size: 0.85rem;
-  margin-bottom: 0.15rem;
+.inventory blockquote {
+  margin-inline: 0;
+  font: 1.2rem/1.5 Georgia, serif;
 }
 .next li {
   padding: 0.17rem 0;
@@ -544,25 +532,15 @@ summary {
 details {
   margin: 0.7rem 0;
 }
-.view,
-.offer details {
+.view {
   border-bottom: 1px solid var(--line);
   padding: 0.6rem 0;
 }
-.view summary,
-.offer summary {
+.view summary {
   font-weight: 650;
 }
 .view[open] summary {
   margin-bottom: 0.6rem;
-}
-.offer dl {
-  display: grid;
-  grid-template-columns: minmax(7rem, 0.8fr) 1fr;
-  gap: 0.3rem 0.75rem;
-}
-.offer dd {
-  margin: 0;
 }
 .layout table {
   border-collapse: collapse;
@@ -712,7 +690,7 @@ label {
     display: grid;
     gap: 0.3rem;
   }
-  .offer {
+  .inventory {
     padding: 1rem;
   }
   .layout table {
@@ -727,11 +705,6 @@ label {
   }
   .next {
     margin-bottom: 1rem;
-  }
-}
-@media (max-width: 30rem) {
-  .request-fields {
-    grid-template-columns: minmax(0, 1fr);
   }
 }
 @media (prefers-reduced-motion: reduce) {

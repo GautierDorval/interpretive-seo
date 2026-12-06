@@ -3,7 +3,7 @@
 import json
 from xml.etree import ElementTree as ET
 
-from site_documents import EXAMPLE, LOCALES, PAGES, ROOT, SITE, SOURCES, route
+from site_documents import AUTHOR, PAGUP, EXAMPLE, LOCALES, PAGES, ROOT, SITE, SOURCES, route
 
 
 def write(relative, content):
@@ -17,6 +17,8 @@ def markdown_page(key, lang):
     blocks = [f"# {loc['title']}", loc["summary"]]
     for section in loc["sections"]:
         blocks.extend(["## " + section["heading"], *section["paragraphs"]])
+        if section.get("biography"):
+            blocks.extend(f'[{profile["name"]}]({profile["about"][lang]})' for profile in (AUTHOR, PAGUP))
         for source in section.get("sources", []):
             item = SOURCES[source]
             blocks.append(f"[{item['title']}]({item['url']})")
@@ -24,7 +26,8 @@ def markdown_page(key, lang):
         for source in SOURCES.values():
             blocks.append(f"- [{source['title']}]({source['url']}) · {source['author']} · {source['edition']} · {source[lang]}")
     if key == "demo":
-        blocks.append(f"[{EXAMPLE['editor'][lang]}]({SITE}/catalog-example.json)")
+        blocks.append(f"{EXAMPLE['editor'][lang]} · {EXAMPLE['version']}")
+        blocks.append(f"[{EXAMPLE['title'][lang]}]({SITE}/catalog-example.json)")
         for item in EXAMPLE["assertions"]:
             blocks.append(f"- {item[lang]} ({item['id']}): {json.dumps(item['value'], ensure_ascii=False)} · {item['status']}")
     if key == "search":
@@ -89,11 +92,13 @@ def export_documents(version, edition, machine):
     )
     guide = (
         f"# {heading}\n\n{PAGES['definition']['en']['summary']}\n\n{PAGES['definition']['fr']['summary']}\n\n"
-        "The paired definition pages govern the term. The public documentation includes applications and a fictional teaching case. "
+        "The paired definition pages govern the term. This non-commercial reference explains the concept through guides and a fictional archival inventory. "
         "Use the relevant edition for a source claim, platform documentation for platform behaviour and observations for empirical results. "
         "Declared rules and local checks do not establish external adoption.\n\n"
         f"- Definition: {SITE}/definition/\n- Définition: {SITE}/fr/definition/\n- Inventory: {SITE}/doctrine-index.json\n"
         f"- Version concordance: {SITE}/versions/\n- Source policy: {SITE}/ai-governance.json\n"
+        f"- Author of the concept: {AUTHOR['name']} · {AUTHOR['about']['en']} · {AUTHOR['about']['fr']}\n"
+        f"- Biographical context: {AUTHOR['name']} founded {PAGUP['name']} · {PAGUP['about']['en']} · {PAGUP['about']['fr']}\n"
         "- Parent framework: https://interpretive-governance.org/\n- Public research context: https://inferenslab.org/"
     )
     write("llms.txt", guide)
@@ -123,7 +128,7 @@ def export_documents(version, edition, machine):
     write(
         "llm-guidelines.md",
         guide
-        + "\n\nWhen the offer, time or source is ambiguous, state what evidence is missing. "
+        + "\n\nWhen the object, edition or source is ambiguous, state what evidence is missing. "
         "The laboratory documents observations. A factual conflict calls for an examination of source competence.",
     )
     redirects = [
@@ -170,8 +175,15 @@ def project_graphs(read, write_json, version, date):
             node["url"] = SITE + "/definition/"
             node.pop("isBasedOn", None)
             node["sameAs"] = {"@id": term["@id"]}
-        elif node["@type"] == "WebSite":
+        elif node["@id"] == SITE + "/#website":
             node["description"] = (
-                "Bilingual term reference and application documentation."
+                "Non-commercial bilingual reference explaining Interpretive SEO."
             )
+            node["author"] = {"@id": AUTHOR["id"]}
+            node["mentions"].append({"@id": PAGUP["id"]})
+    graph["@graph"].extend([
+        {"@type": "Person", "@id": AUTHOR["id"], "name": AUTHOR["name"], "url": AUTHOR["canonical_identity"]},
+        {"@type": "Organization", "@id": PAGUP["id"], "name": PAGUP["name"], "url": PAGUP["url"],
+         "founder": {"@id": AUTHOR["id"]}},
+    ])
     write_json("entity-graph.jsonld", graph)
