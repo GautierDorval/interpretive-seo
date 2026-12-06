@@ -2,6 +2,8 @@
 
 ## v0.5.0 — 2026-12-05
 
+- Machine contracts identify InferensLab as a public research laboratory. Current SSA-E + A2 and Q-Layer links point to the immutable v1.4.0 source. The role and edition field names replace their older institutional and v1.2.0 labels.
+
 - Expanded the definition to include technical and documentary SEO foundations, Dual Web and governance from source design through evaluation. Public applications, teaching examples and local checks are now within editorial scope.
 - Added a bilingual documentation collection, search, a fictional catalog review and a version concordance. Canonical routes, governance projections and the sitemap share a registry.
 - The March v0.4.1 label persisted through the November 20 reconstruction-fidelity addition and the November 29 monograph link. The previous edition is identified by source e15a569, without a retroactive tag.

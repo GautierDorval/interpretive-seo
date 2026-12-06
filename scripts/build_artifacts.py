@@ -162,6 +162,14 @@ def main() -> None:
             data.update({"version": version, date_key: generated})
         elif rel != "datasets.jsonld":
             data.update({"doctrineVersion": version, "generatedAt": generated})
+        if rel == "ai-governance.json":
+            human_rank = next(row for row in data["sourcePrecedence"] if row["rank"] == 2)
+            human_rank["surfaces"] = [SITE + path for path in HUMAN_FILES]
+        if rel == "ai-manifest.json":
+            definition_urls = [SITE + PAGES["definition"][lang]["route"] for lang in LOCALES]
+            separation = data["normativeSeparation"]
+            separation["definitionRoutes"] = definition_urls
+            separation["nonNormativePages"] = [SITE + path for path in HUMAN_FILES if SITE + path not in definition_urls]
         write_json(rel, data)
     project_graphs(contract, write_json, version, generated)
     for key, doc in PAGES.items():

@@ -52,24 +52,7 @@ async function main() {
       executablePath:
         process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined,
     });
-    const paths = [
-      "/",
-      "/fr/",
-      "/definition/",
-      "/fr/definition/",
-      "/seo-foundations/",
-      "/fr/fondations-seo/",
-      "/observations/",
-      "/fr/observations/",
-      "/search/",
-      "/fr/recherche/",
-      "/demonstrator/",
-      "/fr/demonstrateur/",
-      "/references/",
-      "/fr/references/",
-      "/versions/",
-      "/fr/versions/",
-    ];
+    const paths = JSON.parse(fs.readFileSync(path.join(root, "doctrine-index.json"), "utf8")).humanSurfaces;
     for (const [device, width, height] of [
       ["mobile", 390, 844],
       ["desktop", 1440, 1000],
@@ -92,6 +75,7 @@ async function main() {
       for (const route of paths) {
         const response = await page.goto(origin + route);
         assert.equal(response.status(), 200, route);
+        assert.equal(await page.evaluate(() => innerWidth), width, route);
         const overflow = await page.evaluate(
           () => document.documentElement.scrollWidth > innerWidth,
         );
@@ -158,6 +142,23 @@ async function main() {
           .querySelector("#check-result")
           .textContent.includes("divergent"),
       );
+      await page.goto(origin + "/demonstrator/");
+      await page.locator("#check-case").focus();
+      await page.keyboard.press("Enter");
+      await page.waitForFunction(() => document.querySelector("#check-result").textContent.includes("10/10"));
+      const cap = page.locator('[data-assertion="offer.scope.pages"]');
+      await cap.evaluate((cell) => { cell.textContent = "31"; });
+      await page.locator("#check-case").click();
+      await page.waitForFunction(() => document.querySelector("#check-result").textContent.includes("disagree"));
+      await cap.evaluate((cell) => { cell.textContent = "30"; });
+      await page.locator("#offer-example").evaluate((code) => {
+        const offer = JSON.parse(code.textContent);
+        offer.seller["@id"] = "https://changed.example.test/";
+        code.textContent = JSON.stringify(offer);
+      });
+      await page.locator("#check-case").click();
+      await page.waitForFunction(() => document.querySelector("#check-result").textContent.includes("disagree"));
+      await page.goto(origin + "/fr/demonstrateur/");
       await page.route("**/catalog-example.json", (route) =>
         route.fulfill({ status: 503, body: "Unavailable" }),
       );

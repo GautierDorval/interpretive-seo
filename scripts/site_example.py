@@ -104,6 +104,11 @@ def demonstration(lang, case):
         "@id": case["id"],
         "name": offer_name,
         "seller": {"@type": "Organization", "@id": case["organization"]},
+        "itemOffered": {
+            "@type": "Service",
+            "provider": {"@id": case["organization"]},
+            "termsOfService": t(f"Maximum of {limit} pages", f"Maximum de {limit} pages"),
+        },
         "description": t(
             f"Fictional review of up to {limit} pages in French. Production changes excluded.",
             f"Diagnostic fictif de {limit} pages au maximum en français. Modifications en production exclues.",
@@ -116,7 +121,7 @@ def demonstration(lang, case):
     )
     check = (
         f"<section><h2>{t('Local correspondence check', 'Contrôle local de correspondance')}</h2>"
-        f"<p>{t('The browser compares the typed values in this HTML table with the same IDs in the case JSON. It checks these published fields only.', 'Le navigateur compare les valeurs typées de ce tableau HTML aux mêmes identifiants dans le JSON du cas. Le contrôle porte sur ces champs publiés.')}</p>"
+        f"<p>{t('The browser checks the table labels, visible values, statuses and typed attributes against the case record. It also compares the offer and provider identifiers and the page limit in the displayed markup.', 'Le navigateur vérifie les libellés, les valeurs affichées, les statuts et les attributs typés du tableau à partir du registre. Il compare aussi les identifiants de l’offre et du fournisseur et la limite de pages dans le balisage affiché.')}</p>"
         f'<button type="button" hidden id="check-case">{t("Run the local check", "Exécuter le contrôle local")}</button>'
         f'<p role="status" id="check-result">{t("Not yet executed.", "Contrôle non exécuté.")}</p>'
         f'<a href="/catalog-example.json">{t("Fictional case record (JSON)", "Registre du cas fictif (JSON)")}</a> · '
@@ -127,6 +132,6 @@ def demonstration(lang, case):
     )
     code = (
         f"<details><summary>{t('Fictional Offer markup, shown as code', 'Balisage de l’offre fictive, présenté comme exemple de code')}</summary>"
-        f"<pre><code>{escape(json.dumps(sample, ensure_ascii=False, indent=2))}</code></pre></details>"
+        f"<pre><code id='offer-example'>{escape(json.dumps(sample, ensure_ascii=False, indent=2))}</code></pre></details>"
     )
     return sheet + views + table + code + check

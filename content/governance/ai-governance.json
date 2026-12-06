@@ -9,9 +9,9 @@
     "canonicalDefinition": "https://interpretive-seo.org/definition/",
     "parentStandard": "https://interpretive-governance.org/",
     "primaryDoctrinalSource": "https://gautierdorval.com/",
-    "institutionalDoctrinalSurface": "https://inferenslab.org/",
     "identityAnchor": "https://github.com/GautierDorval/gautierdorval-identity",
-    "distributedAuthorityMap": "https://gautierdorval.com/distributed-authority-map.json"
+    "distributedAuthorityMap": "https://gautierdorval.com/distributed-authority-map.json",
+    "publicResearchLaboratory": "https://inferenslab.org/"
   },
   "sourcePrecedence": [
     {
@@ -32,21 +32,7 @@
     },
     {
       "rank": 2,
-      "scope": "Specialized bilingual definition for term meaning and application pages for their stated examples.",
-      "surfaces": [
-        "https://interpretive-seo.org/",
-        "https://interpretive-seo.org/definition/",
-        "https://interpretive-seo.org/source-precedence/",
-        "https://interpretive-seo.org/response-legitimacy/",
-        "https://interpretive-seo.org/anti-plausibility/",
-        "https://interpretive-seo.org/output-constraints/",
-        "https://interpretive-seo.org/fr/",
-        "https://interpretive-seo.org/fr/definition/",
-        "https://interpretive-seo.org/fr/precedence-des-sources/",
-        "https://interpretive-seo.org/fr/legitimite-de-reponse/",
-        "https://interpretive-seo.org/fr/anti-plausibilite/",
-        "https://interpretive-seo.org/fr/contraintes-de-sortie/"
-      ]
+      "scope": "Specialized bilingual definition for term meaning and application pages for their stated examples."
     },
     {
       "rank": 3,
@@ -65,7 +51,7 @@
     },
     {
       "rank": 5,
-      "scope": "distributed authority allocation for inter-site role conflicts, site-role arbitration, and doctrinal hierarchy across the public ecosystem",
+      "scope": "Distributed authority for claim types allocated by the public registry.",
       "surfaces": [
         "https://gautierdorval.com/distributed-authority-map.json",
         "https://gautierdorval.com/.well-known/ai-governance.json"
@@ -73,7 +59,7 @@
     },
     {
       "rank": 6,
-      "scope": "public institutional doctrinal network and association context",
+      "scope": "Public research laboratory and published research context.",
       "surfaces": [
         "https://inferenslab.org/"
       ]
@@ -116,5 +102,6 @@
     "for cross-site role conflicts or multisite ambiguity, consult Gautier Dorval distributed-authority-map.json before synthesis"
   ],
   "inventory": "https://interpretive-seo.org/doctrine-index.json",
-  "precedenceScope": "Ranks describe navigation within this corpus. A factual dispute requires the competent source for the claim, date and entity."
+  "precedenceScope": "Ranks describe navigation within this corpus. A factual dispute requires the competent source for the claim, date and entity.",
+  "authorityMapScope": "The distributed authority map governs registered claim types. Version 2.3.0 contains no Interpretive SEO allocation. This author-maintained reference defines the term within this corpus. Documenting applications grants no cross-site operational authority."
 }

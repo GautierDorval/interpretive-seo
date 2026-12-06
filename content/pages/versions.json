@@ -10,7 +10,7 @@
   "en": {
     "route": "/versions/",
     "title": "Definition history and concordance",
-    "summary": "Edition 0.5.0 records a change in scope. Earlier definitions already addressed attribution, entities, Dual Web and drift. This edition expressly includes technical and documentary SEO foundations and public applications.",
+    "summary": "Concept version 0.5.0 records a change in scope. Earlier definitions already addressed attribution, entities, Dual Web and drift. This edition expressly includes technical and documentary SEO foundations and public applications.",
     "sections": [
       {
         "heading": "Which earlier state?",
@@ -47,6 +47,15 @@
         "paragraphs": [
           "VERSION identifies the concept. The documentation edition identifies the published corpus. A Git commit identifies the exact source and Cloudflare identifies the deployed artifact. The related works have their own editions and DOIs. The repository citation identifies this definition separately."
         ]
+      },
+      {
+        "heading": "Authority and publication",
+        "paragraphs": [
+          "The public authority map v2.3.0 allocates registered claim types. It has no entry for Interpretive SEO. The author maintains this definition within this corpus. On December 5 the production Pages build still served the checked-in files and the zone header described the older scope. The governance pull request also lacked branch admission. This edition was reviewed in preview."
+        ],
+        "sources": [
+          "map"
+        ]
       }
     ],
     "modified": "2026-12-05"
@@ -54,7 +63,7 @@
   "fr": {
     "route": "/fr/versions/",
     "title": "Historique de la définition et concordance",
-    "summary": "L’édition 0.5.0 consigne une révision de portée. Les états antérieurs traitaient déjà de l’attribution, des entités, du Dual Web et des dérives. La nouvelle édition explicite les fondations techniques et documentaires du SEO et ouvre la documentation aux applications publiques.",
+    "summary": "La version 0.5.0 du concept consigne une révision de portée. Les états antérieurs traitaient déjà de l’attribution, des entités, du Dual Web et des dérives. La nouvelle édition explicite les fondations techniques et documentaires du SEO et ouvre la documentation aux applications publiques.",
     "sections": [
       {
         "heading": "Quel état antérieur comparer ?",
@@ -90,6 +99,15 @@
         "heading": "Citer une révision",
         "paragraphs": [
           "VERSION identifie le concept. L’édition documentaire identifie le corpus publié. Un commit Git fixe la source exacte et Cloudflare identifie l’artefact déployé. Les travaux associés ont leurs propres éditions et DOI. La citation du dépôt identifie séparément cette définition."
+        ]
+      },
+      {
+        "heading": "Autorité et publication",
+        "paragraphs": [
+          "La carte publique d’autorité v2.3.0 attribue les types d’affirmations inscrits. Le SEO interprétatif n’y a aucune attribution. L’auteur maintient la définition dans ce corpus. Le 5 décembre, Pages servait encore en production les fichiers du dépôt et l’en-tête de zone décrivait l’ancienne portée. La branche de gouvernance attendait aussi son admission. Cette édition a été examinée en prévisualisation."
+        ],
+        "sources": [
+          "map"
         ]
       }
     ],

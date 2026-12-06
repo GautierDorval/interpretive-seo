@@ -34,27 +34,62 @@
     "repo": "https://github.com/GautierDorval/interpretive-seo",
     "interpretiveGovernance": "https://interpretive-governance.org/",
     "inferenslab": "https://inferenslab.org/",
-    "ssaEA2Doctrine": "https://github.com/GautierDorval/ssa-e-a2-doctrine/tree/v1.2.0",
-    "qLayer": "https://github.com/GautierDorval/ssa-e-a2-doctrine/blob/v1.2.0/layers/q-layer.md",
+    "ssaEA2Doctrine": "https://github.com/GautierDorval/ssa-e-a2-doctrine/tree/944608145eebdfa8ca5e6f1c6aa7a3c0be777886",
+    "qLayer": "https://github.com/GautierDorval/ssa-e-a2-doctrine/blob/944608145eebdfa8ca5e6f1c6aa7a3c0be777886/layers/q-layer.md",
     "distributedAuthorityMap": "https://gautierdorval.com/distributed-authority-map.json"
   },
   "provenance": {
     "authorName": "Gautier Dorval",
     "authorUrl": "https://gautierdorval.com/",
     "canonicalIdentityRepo": "https://github.com/GautierDorval/gautierdorval-identity",
-    "doctrinalInstitutionalSurface": "https://inferenslab.org/"
+    "publicResearchLaboratory": "https://inferenslab.org/"
   },
   "normativeSeparation": {
-    "nonNormativePages": [
-      "https://interpretive-seo.org/context/",
-      "https://interpretive-seo.org/fr/context/"
-    ],
     "notPortfolioSurface": true,
     "notCommercialSurface": true,
     "multisiteConflictResolution": "https://gautierdorval.com/distributed-authority-map.json",
+    "authorityMapScope": "The distributed authority map governs registered claim types. Version 2.3.0 contains no Interpretive SEO allocation. This author-maintained reference defines the term within this corpus. Documenting applications grants no cross-site operational authority.",
     "definitionRoutes": [
       "https://interpretive-seo.org/definition/",
       "https://interpretive-seo.org/fr/definition/"
+    ],
+    "nonNormativePages": [
+      "https://interpretive-seo.org/applications/",
+      "https://interpretive-seo.org/fr/applications/",
+      "https://interpretive-seo.org/seo-geo-aeo/",
+      "https://interpretive-seo.org/fr/seo-geo-aeo/",
+      "https://interpretive-seo.org/output-constraints/",
+      "https://interpretive-seo.org/fr/contraintes-de-sortie/",
+      "https://interpretive-seo.org/context/",
+      "https://interpretive-seo.org/fr/context/",
+      "https://interpretive-seo.org/demonstrator/",
+      "https://interpretive-seo.org/fr/demonstrateur/",
+      "https://interpretive-seo.org/dual-web/",
+      "https://interpretive-seo.org/fr/dual-web/",
+      "https://interpretive-seo.org/content-and-entities/",
+      "https://interpretive-seo.org/fr/contenus-et-entites/",
+      "https://interpretive-seo.org/seo-foundations/",
+      "https://interpretive-seo.org/fr/fondations-seo/",
+      "https://interpretive-seo.org/interpretive-governance/",
+      "https://interpretive-seo.org/fr/gouvernance-interpretative/",
+      "https://interpretive-seo.org/",
+      "https://interpretive-seo.org/fr/",
+      "https://interpretive-seo.org/response-legitimacy/",
+      "https://interpretive-seo.org/fr/legitimite-de-reponse/",
+      "https://interpretive-seo.org/observations/",
+      "https://interpretive-seo.org/fr/observations/",
+      "https://interpretive-seo.org/overview/",
+      "https://interpretive-seo.org/fr/comprendre/",
+      "https://interpretive-seo.org/anti-plausibility/",
+      "https://interpretive-seo.org/fr/anti-plausibilite/",
+      "https://interpretive-seo.org/source-precedence/",
+      "https://interpretive-seo.org/fr/precedence-des-sources/",
+      "https://interpretive-seo.org/references/",
+      "https://interpretive-seo.org/fr/references/",
+      "https://interpretive-seo.org/search/",
+      "https://interpretive-seo.org/fr/recherche/",
+      "https://interpretive-seo.org/versions/",
+      "https://interpretive-seo.org/fr/versions/"
     ]
   },
   "machineReferences": {

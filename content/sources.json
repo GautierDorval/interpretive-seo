@@ -15,7 +15,9 @@
     "edition": "2026-03-29",
     "kind": "history",
     "en": "Source change introducing this version label.",
-    "fr": "Modification qui introduit ce numéro de version."
+    "fr": "Modification qui introduit ce numéro de version.",
+    "year": 2026,
+    "organizationAuthor": true
   },
   "november": {
     "title": "Reconstruction fidelity and Interpretive SEO",
@@ -24,7 +26,9 @@
     "edition": "2026-11-20",
     "kind": "history",
     "en": "Addition within the existing version.",
-    "fr": "Ajout sous le numéro de version existant."
+    "fr": "Ajout sous le numéro de version existant.",
+    "year": 2026,
+    "organizationAuthor": true
   },
   "policy-old": {
     "title": "Content policy at e15a569",
@@ -52,7 +56,9 @@
     "kind": "publication",
     "en": "Research synthesis, pilot and T3. Consult the rights notice for each component.",
     "fr": "Synthèse de recherche, pilote et T3. Les droits sont précisés par composante.",
-    "doi": "10.5281/zenodo.24422492"
+    "doi": "10.5281/zenodo.24422492",
+    "year": 2026,
+    "bibAuthors": "Dorval, Gautier"
   },
   "runtime": {
     "title": "Governed Context Runtime: Reference runtime, contracts and context pack verification",
@@ -62,7 +68,9 @@
     "kind": "publication",
     "en": "Reference implementation and local admission contracts.",
     "fr": "Implémentation de référence et contrats d’admission locaux.",
-    "doi": "10.5281/zenodo.24659373"
+    "doi": "10.5281/zenodo.24659373",
+    "year": 2026,
+    "bibAuthors": "Dorval, Gautier"
   },
   "study": {
     "title": "Dual Web: Documentary architecture for interpretive governance and observation of published resources",
@@ -72,7 +80,9 @@
     "kind": "publication",
     "en": "Study of the documentary architecture.",
     "fr": "Étude de l’architecture documentaire.",
-    "doi": "10.5281/zenodo.24686684"
+    "doi": "10.5281/zenodo.24686684",
+    "year": 2026,
+    "bibAuthors": "Dorval, Gautier"
   },
   "corpus": {
     "title": "Dual Web Reference: Versioned observation corpus, M1 and M2",
@@ -82,7 +92,9 @@
     "kind": "publication",
     "en": "Versioned observation units, inclusion contracts and component-level rights.",
     "fr": "Unités d’observation versionnées, contrats d’inclusion et droits par composante.",
-    "doi": "10.5281/zenodo.24686744"
+    "doi": "10.5281/zenodo.24686744",
+    "year": 2026,
+    "bibAuthors": "Dorval, Gautier"
   },
   "doctrine": {
     "title": "SSA-E + A2 + Dual Web doctrine: doctrinal foundations and bounded governance modules",
@@ -92,7 +104,9 @@
     "kind": "publication",
     "en": "Component definitions and their stated maturity.",
     "fr": "Définitions des composantes et maturités déclarées.",
-    "doi": "10.5281/zenodo.24789241"
+    "doi": "10.5281/zenodo.24789241",
+    "year": 2026,
+    "bibAuthors": "Dorval, Gautier"
   },
   "parent": {
     "title": "Interpretive Governance",
@@ -128,7 +142,8 @@
     "edition": "online",
     "kind": "reference",
     "en": "Public laboratory and research context.",
-    "fr": "Laboratoire public et contexte de recherche."
+    "fr": "Laboratoire public et contexte de recherche.",
+    "organizationAuthor": true
   },
   "eac-en": {
     "title": "External Authority Control",
@@ -156,7 +171,8 @@
     "kind": "literature",
     "en": "Generative visibility in the reported experiment.",
     "fr": "Visibilité générative dans l’expérience publiée.",
-    "doi": "10.1145/3637528.3671900"
+    "doi": "10.1145/3637528.3671900",
+    "year": 2024
   },
   "martinez": {
     "title": "Optimizing Visibility in Generative Engines: A Critical Survey of Generative Engine Optimization (2023–2026)",
@@ -165,7 +181,8 @@
     "edition": "v1 · 2026-07-15",
     "kind": "literature",
     "en": "Critical survey, preprint. Distinct outcome measures across heterogeneous studies.",
-    "fr": "Prépublication de synthèse. Mesures distinctes dans des travaux hétérogènes."
+    "fr": "Prépublication de synthèse. Mesures distinctes dans des travaux hétérogènes.",
+    "year": 2026
   },
   "wu": {
     "title": "From Experience to Skill: Multi-Agent Generative Engine Optimization via Reusable Strategy Learning",
@@ -175,7 +192,8 @@
     "kind": "literature",
     "en": "Published evaluation of reusable strategies. Evidence is specific to the evaluated setting.",
     "fr": "Évaluation publiée de stratégies réutilisables, dans les conditions étudiées.",
-    "doi": "10.18653/v1/2026.findings-acl.2149"
+    "doi": "10.18653/v1/2026.findings-acl.2149",
+    "year": 2026
   },
   "wen": {
     "title": "Position: Generative Engine Optimization Creates Underexamined Risks, Governance Must Target Concentration, Disclosure, and Academic Blind Spots",
@@ -184,7 +202,8 @@
     "edition": "ICML 2026 · PMLR 306",
     "kind": "literature",
     "en": "Position paper on concentration, disclosure and governance.",
-    "fr": "Article de position sur la concentration, la transparence et la gouvernance."
+    "fr": "Article de position sur la concentration, la transparence et la gouvernance.",
+    "year": 2026
   },
   "khan": {
     "title": "Brand Representation in AI Answers: An Open Specification for Measuring Visibility, Alignment and Sentiment",
@@ -194,7 +213,8 @@
     "kind": "literature",
     "en": "Author’s summary. Proposed measures, empirical validation pending.",
     "fr": "Page de l’auteur. Mesures proposées, validation empirique en attente.",
-    "doi": "10.2139/ssrn.6971558"
+    "doi": "10.2139/ssrn.6971558",
+    "year": 2026
   },
   "bing": {
     "title": "Evolving role of the index: From ranking pages to supporting answers",
@@ -203,7 +223,9 @@
     "edition": "2026-05-06",
     "kind": "platform",
     "en": "Provider account of indexing and grounding.",
-    "fr": "Description de l’index et de l’ancrage par le fournisseur."
+    "fr": "Description de l’index et de l’ancrage par le fournisseur.",
+    "year": 2026,
+    "organizationAuthor": true
   },
   "google": {
     "title": "Optimizing your website for generative AI features on Google Search",
@@ -212,7 +234,8 @@
     "edition": "online",
     "kind": "platform",
     "en": "Requirements and advice specific to Google Search.",
-    "fr": "Exigences et conseils propres à Google Search."
+    "fr": "Exigences et conseils propres à Google Search.",
+    "organizationAuthor": true
   },
   "robots": {
     "title": "RFC 9309: Robots Exclusion Protocol",
@@ -221,7 +244,9 @@
     "edition": "2022-09",
     "kind": "platform",
     "en": "Crawler directives and access control.",
-    "fr": "Directives d’exploration et contrôle d’accès."
+    "fr": "Directives d’exploration et contrôle d’accès.",
+    "year": 2022,
+    "bibAuthors": "Koster, M. and Illyes, G. and Zeller, H. and Sassman, L."
   },
   "pages": {
     "title": "Serving Pages",
@@ -230,7 +255,8 @@
     "edition": "online",
     "kind": "platform",
     "en": "Static route matching and 404 behaviour.",
-    "fr": "Résolution des routes statiques et traitement des erreurs 404."
+    "fr": "Résolution des routes statiques et traitement des erreurs 404.",
+    "organizationAuthor": true
   },
   "helpful": {
     "title": "Creating helpful, reliable, people-first content",
@@ -239,7 +265,8 @@
     "edition": "online",
     "kind": "platform",
     "en": "Provider guidance on assessing content.",
-    "fr": "Conseils du fournisseur pour évaluer les contenus."
+    "fr": "Conseils du fournisseur pour évaluer les contenus.",
+    "organizationAuthor": true
   },
   "wcag": {
     "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
@@ -248,6 +275,7 @@
     "edition": "2.2",
     "kind": "platform",
     "en": "Accessibility criteria including keyboard use and reflow.",
-    "fr": "Critères d’accessibilité, dont le clavier et la redistribution du contenu."
+    "fr": "Critères d’accessibilité, dont le clavier et la redistribution du contenu.",
+    "organizationAuthor": true
   }
 }

@@ -2,7 +2,7 @@
   "site": "https://interpretive-seo.org",
   "generatedAt": "2026-12-05",
   "version": "0.5.0",
-  "sha256": "bf55031c45f6cd513aee30c69a1c6467fc89f06cdb9edb60076cceef13d2a0e7",
+  "sha256": "141663ddb53a078e0700a12e59b3a64cd68954998cacdc171b844fbee16a2ac2",
   "inputs": [
     "ai-governance.json",
     "interpretation-policy.json",

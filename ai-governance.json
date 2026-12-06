@@ -9,9 +9,9 @@
     "canonicalDefinition": "https://interpretive-seo.org/definition/",
     "parentStandard": "https://interpretive-governance.org/",
     "primaryDoctrinalSource": "https://gautierdorval.com/",
-    "institutionalDoctrinalSurface": "https://inferenslab.org/",
     "identityAnchor": "https://github.com/GautierDorval/gautierdorval-identity",
-    "distributedAuthorityMap": "https://gautierdorval.com/distributed-authority-map.json"
+    "distributedAuthorityMap": "https://gautierdorval.com/distributed-authority-map.json",
+    "publicResearchLaboratory": "https://inferenslab.org/"
   },
   "sourcePrecedence": [
     {
@@ -34,18 +34,44 @@
       "rank": 2,
       "scope": "Specialized bilingual definition for term meaning and application pages for their stated examples.",
       "surfaces": [
-        "https://interpretive-seo.org/",
-        "https://interpretive-seo.org/definition/",
-        "https://interpretive-seo.org/source-precedence/",
-        "https://interpretive-seo.org/response-legitimacy/",
-        "https://interpretive-seo.org/anti-plausibility/",
+        "https://interpretive-seo.org/applications/",
+        "https://interpretive-seo.org/fr/applications/",
+        "https://interpretive-seo.org/seo-geo-aeo/",
+        "https://interpretive-seo.org/fr/seo-geo-aeo/",
         "https://interpretive-seo.org/output-constraints/",
-        "https://interpretive-seo.org/fr/",
+        "https://interpretive-seo.org/fr/contraintes-de-sortie/",
+        "https://interpretive-seo.org/context/",
+        "https://interpretive-seo.org/fr/context/",
+        "https://interpretive-seo.org/definition/",
         "https://interpretive-seo.org/fr/definition/",
-        "https://interpretive-seo.org/fr/precedence-des-sources/",
+        "https://interpretive-seo.org/demonstrator/",
+        "https://interpretive-seo.org/fr/demonstrateur/",
+        "https://interpretive-seo.org/dual-web/",
+        "https://interpretive-seo.org/fr/dual-web/",
+        "https://interpretive-seo.org/content-and-entities/",
+        "https://interpretive-seo.org/fr/contenus-et-entites/",
+        "https://interpretive-seo.org/seo-foundations/",
+        "https://interpretive-seo.org/fr/fondations-seo/",
+        "https://interpretive-seo.org/interpretive-governance/",
+        "https://interpretive-seo.org/fr/gouvernance-interpretative/",
+        "https://interpretive-seo.org/",
+        "https://interpretive-seo.org/fr/",
+        "https://interpretive-seo.org/response-legitimacy/",
         "https://interpretive-seo.org/fr/legitimite-de-reponse/",
+        "https://interpretive-seo.org/observations/",
+        "https://interpretive-seo.org/fr/observations/",
+        "https://interpretive-seo.org/overview/",
+        "https://interpretive-seo.org/fr/comprendre/",
+        "https://interpretive-seo.org/anti-plausibility/",
         "https://interpretive-seo.org/fr/anti-plausibilite/",
-        "https://interpretive-seo.org/fr/contraintes-de-sortie/"
+        "https://interpretive-seo.org/source-precedence/",
+        "https://interpretive-seo.org/fr/precedence-des-sources/",
+        "https://interpretive-seo.org/references/",
+        "https://interpretive-seo.org/fr/references/",
+        "https://interpretive-seo.org/search/",
+        "https://interpretive-seo.org/fr/recherche/",
+        "https://interpretive-seo.org/versions/",
+        "https://interpretive-seo.org/fr/versions/"
       ]
     },
     {
@@ -65,7 +91,7 @@
     },
     {
       "rank": 5,
-      "scope": "distributed authority allocation for inter-site role conflicts, site-role arbitration, and doctrinal hierarchy across the public ecosystem",
+      "scope": "Distributed authority for claim types allocated by the public registry.",
       "surfaces": [
         "https://gautierdorval.com/distributed-authority-map.json",
         "https://gautierdorval.com/.well-known/ai-governance.json"
@@ -73,7 +99,7 @@
     },
     {
       "rank": 6,
-      "scope": "public institutional doctrinal network and association context",
+      "scope": "Public research laboratory and published research context.",
       "surfaces": [
         "https://inferenslab.org/"
       ]
@@ -117,6 +143,7 @@
   ],
   "inventory": "https://interpretive-seo.org/doctrine-index.json",
   "precedenceScope": "Ranks describe navigation within this corpus. A factual dispute requires the competent source for the claim, date and entity.",
+  "authorityMapScope": "The distributed authority map governs registered claim types. Version 2.3.0 contains no Interpretive SEO allocation. This author-maintained reference defines the term within this corpus. Documenting applications grants no cross-site operational authority.",
   "doctrineVersion": "0.5.0",
   "generatedAt": "2026-12-05"
 }

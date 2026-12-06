@@ -58,28 +58,50 @@
         if (!response.ok) throw new Error(String(response.status));
         const record = await response.json();
         const cells = Array.from(document.querySelectorAll("[data-assertion]"));
-        const values = new Map(
-          cells.map((cell) => [
-            cell.dataset.assertion,
-            JSON.parse(cell.dataset.value),
-          ]),
-        );
+        const byId = new Map(cells.map((cell) => [cell.dataset.assertion, cell]));
         const ids = new Set(record.assertions.map((row) => row.id));
-        const match =
-          record.fictional === true &&
-          ids.size > 0 &&
-          ids.size === record.assertions.length &&
-          cells.length === ids.size &&
-          values.size === ids.size &&
-          record.assertions.every(
-            ({ id, value }) =>
-              values.has(id) &&
-              JSON.stringify(values.get(id)) === JSON.stringify(value),
-          );
+        const states = {
+          supported: label("Supported", "Étayé"),
+          contradicted: label("Contradicted", "Contredit"),
+          unknown: label("Unknown", "Inconnu"),
+          "not-applicable": label("Not applicable", "Sans objet"),
+        };
+        const labels = {
+          fr: label("French", "Français"),
+          report: label("Report", "Rapport"),
+          "correction-map": label("Correction map", "Carte des corrections"),
+        };
+        function visibleValue(value, status) {
+          if (value === null) return states[status];
+          if (typeof value === "boolean")
+            return value ? label("Required", "Requis") : label("Excluded", "Exclu");
+          if (Array.isArray(value)) return value.map((key) => labels[key]).join(", ");
+          return labels[value] ?? String(value);
+        }
+        function matchesRow(row) {
+          const cell = byId.get(row.id);
+          return cell &&
+            cell.previousElementSibling?.textContent === row[french ? "fr" : "en"] &&
+            cell.textContent === visibleValue(row.value, row.status) &&
+            cell.nextElementSibling?.textContent === states[row.status] &&
+            JSON.stringify(JSON.parse(cell.dataset.value)) === JSON.stringify(row.value);
+        }
+        const offer = JSON.parse(document.querySelector("#offer-example").textContent);
+        const cap = record.assertions.find((row) => row.id === "offer.scope.pages");
+        const service = offer.itemOffered;
+        const match = record.fictional === true &&
+          ids.size > 0 && ids.size === record.assertions.length &&
+          cells.length === ids.size && byId.size === ids.size &&
+          record.assertions.every(matchesRow) &&
+          offer["@type"] === "Offer" && offer["@id"] === record.id &&
+          offer.seller?.["@id"] === record.organization &&
+          service?.["@type"] === "Service" && service.provider?.["@id"] === record.organization &&
+          cap?.unit === "pages" && cap.qualifier === "maximum" &&
+          service.termsOfService === label("Maximum of " + cap.value + " pages", "Maximum de " + cap.value + " pages");
         result.textContent = match
           ? label(
-              "Executed locally. Matching typed fields: ",
-              "Exécuté localement. Champs typés concordants : ",
+              "Executed locally. Matching assertions and Offer fields. Assertions: ",
+              "Exécuté localement. Concordance du tableau et des champs de l’offre. Affirmations : ",
             ) +
             ids.size +
             "/" +

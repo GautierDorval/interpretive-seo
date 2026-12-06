@@ -34,28 +34,21 @@
     "repo": "https://github.com/GautierDorval/interpretive-seo",
     "interpretiveGovernance": "https://interpretive-governance.org/",
     "inferenslab": "https://inferenslab.org/",
-    "ssaEA2Doctrine": "https://github.com/GautierDorval/ssa-e-a2-doctrine/tree/v1.2.0",
-    "qLayer": "https://github.com/GautierDorval/ssa-e-a2-doctrine/blob/v1.2.0/layers/q-layer.md",
+    "ssaEA2Doctrine": "https://github.com/GautierDorval/ssa-e-a2-doctrine/tree/944608145eebdfa8ca5e6f1c6aa7a3c0be777886",
+    "qLayer": "https://github.com/GautierDorval/ssa-e-a2-doctrine/blob/944608145eebdfa8ca5e6f1c6aa7a3c0be777886/layers/q-layer.md",
     "distributedAuthorityMap": "https://gautierdorval.com/distributed-authority-map.json"
   },
   "provenance": {
     "authorName": "Gautier Dorval",
     "authorUrl": "https://gautierdorval.com/",
     "canonicalIdentityRepo": "https://github.com/GautierDorval/gautierdorval-identity",
-    "doctrinalInstitutionalSurface": "https://inferenslab.org/"
+    "publicResearchLaboratory": "https://inferenslab.org/"
   },
   "normativeSeparation": {
-    "nonNormativePages": [
-      "https://interpretive-seo.org/context/",
-      "https://interpretive-seo.org/fr/context/"
-    ],
     "notPortfolioSurface": true,
     "notCommercialSurface": true,
     "multisiteConflictResolution": "https://gautierdorval.com/distributed-authority-map.json",
-    "definitionRoutes": [
-      "https://interpretive-seo.org/definition/",
-      "https://interpretive-seo.org/fr/definition/"
-    ]
+    "authorityMapScope": "The distributed authority map governs registered claim types. Version 2.3.0 contains no Interpretive SEO allocation. This author-maintained reference defines the term within this corpus. Documenting applications grants no cross-site operational authority."
   },
   "machineReferences": {
     "jsonldDefinedTerm": "https://interpretive-seo.org/interpretive-seo.jsonld",

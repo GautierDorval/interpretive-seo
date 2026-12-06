@@ -34,7 +34,7 @@ Le SEO interprétatif désigne une évolution du référencement qui articule se
 
 L’intervention peut porter sur tout un système d’information. Une page présente une offre, une fiche en délimite la portée et un historique indique les conditions en vigueur. Le travail comprend l’accès à ces documents et l’entretien de leurs relations lorsque l’offre évolue.
 
-Le sens, la provenance et la portée d’une affirmation accompagnent ses conditions d’applicabilité. La qualité tient aussi à la possibilité de remonter à la source compétente. La définition fixe le sens du terme dans le corpus de l’auteur.
+Le sens, la provenance et la portée d’une affirmation accompagnent ses conditions d’applicabilité. La qualité tient aussi à la possibilité de remonter à la source compétente. La définition fixe le sens du terme dans ce corpus.
 
 ## Quatre responsabilités qui se recoupent
 

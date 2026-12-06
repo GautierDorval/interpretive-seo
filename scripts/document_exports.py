@@ -1,9 +1,9 @@
 """Generate publication formats from the same page, source and route registries."""
 
-from html import escape
+import json
 from xml.etree import ElementTree as ET
 
-from site_documents import EXAMPLE, GROUPS, LOCALES, PAGES, ROOT, SITE, SOURCES, route
+from site_documents import EXAMPLE, LOCALES, PAGES, ROOT, SITE, SOURCES, route
 
 
 def write(relative, content):
@@ -20,6 +20,15 @@ def markdown_page(key, lang):
         for source in section.get("sources", []):
             item = SOURCES[source]
             blocks.append(f"[{item['title']}]({item['url']})")
+    if key == "references":
+        for source in SOURCES.values():
+            blocks.append(f"- [{source['title']}]({source['url']}) · {source['author']} · {source['edition']} · {source[lang]}")
+    if key == "demo":
+        blocks.append(f"[{EXAMPLE['editor'][lang]}]({SITE}/catalog-example.json)")
+        for item in EXAMPLE["assertions"]:
+            blocks.append(f"- {item[lang]} ({item['id']}): {json.dumps(item['value'], ensure_ascii=False)} · {item['status']}")
+    if key == "search":
+        blocks.extend(f"- [{doc[lang]['title']}]({SITE}{doc[lang]['route']})" for doc in PAGES.values())
     return "\n\n".join(blocks)
 
 
@@ -53,10 +62,12 @@ def bibliography():
     for key, src in SOURCES.items():
         fields = {
             "title": src["title"],
-            "howpublished": src["author"],
+            "author": ("{" + src["author"] + "}") if src.get("organizationAuthor") else src.get("bibAuthors", src["author"].replace(" et al.", " and others")),
             "url": src["url"],
             "note": src["edition"],
         }
+        if src.get("year"):
+            fields["year"] = str(src["year"])
         if src.get("doi"):
             fields["doi"] = src["doi"]
         body = ",\n".join(
@@ -92,7 +103,7 @@ def export_documents(version, edition, machine):
         + "\n\n"
         + "\n\n".join(
             markdown_page(key, lang)
-            for key in ("definition", *GROUPS)
+            for key in PAGES
             for lang in LOCALES
         ),
     )

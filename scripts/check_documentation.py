@@ -68,6 +68,11 @@ def verify_docs():
     if len(assertions) != len(EXAMPLE["assertions"]) or not EXAMPLE["fictional"]:
         raise ValueError("Fictional case contract")
     for key, doc in PAGES.items():
+        # Translations share the document structure and evidence bindings. Wording is reviewed bilingually.
+        def evidence(loc):
+            return [sorted("eac" if key in {"eac-fr", "eac-en"} else key for key in section.get("sources", [])) for section in loc["sections"]]
+        if evidence(doc["en"]) != evidence(doc["fr"]):
+            raise ValueError(f"Translation section or source mismatch in {key}")
         translations = {code:SITE+doc[l]["route"] for l,code in LOCALES.items()}
         for lang, code in LOCALES.items():
             loc = doc[lang]
@@ -103,6 +108,13 @@ def verify_docs():
     policy = json.loads((public/"ai-governance.json").read_text(encoding="utf8"))
     if policy["inventory"] != SITE+"/doctrine-index.json" or set(inventory["humanSurfaces"]) != set(pages):
         raise ValueError("Policy, inventory and page coverage differ")
+    manifest = json.loads((public / "ai-manifest.json").read_text(encoding="utf8"))
+    normative = manifest["normativeSeparation"]
+    definitions = {SITE + PAGES["definition"][lang]["route"] for lang in LOCALES}
+    url_set = {SITE + path for path in pages}
+    human_rank = next(row for row in policy["sourcePrecedence"] if row["rank"] == 2)
+    if set(human_rank["surfaces"]) != url_set or set(normative["definitionRoutes"]) != definitions or set(normative["nonNormativePages"]) != url_set - definitions:
+        raise ValueError("The scope of the machine contracts differs from the bilingual inventory")
     expected_machine = {"/"+p.name for p in (ROOT/"content/governance").iterdir()}
     if not expected_machine <= set(inventory["machineSurfaces"]):
         raise ValueError("A governance source is not reachable through the published inventory")

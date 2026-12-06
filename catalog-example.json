@@ -12,12 +12,14 @@
       "id": "offer.scope.pages",
       "value": 30,
       "status": "supported",
-      "en": "Maximum reviewed",
-      "fr": "Maximum examiné",
+      "en": "Maximum pages reviewed",
+      "fr": "Maximum de pages examinées",
       "condition": "access",
       "exclusion": "",
       "type": "descriptive",
-      "control": "typed-correspondence"
+      "control": "typed-correspondence",
+      "unit": "pages",
+      "qualifier": "maximum"
     },
     {
       "id": "offer.scope.language",
@@ -127,8 +129,8 @@
   "controls": {
     "typed-correspondence": {
       "implementation": "/assets/site.js",
-      "input": "JSON values and matching data-assertion cells",
-      "limit": "typed field correspondence on the local document"
+      "input": "Case JSON, visible table labels and values, typed attributes, and the displayed Offer identifiers and page limit",
+      "limit": "Correspondence of the listed fields on the local document"
     }
   }
 }
