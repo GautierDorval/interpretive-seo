@@ -2,5 +2,6 @@
   "conceptVersion": "0.5.0",
   "documentationEdition": "2026.12",
   "editionDate": "2026-12-05",
-  "editorialSha256": "aec03b06b587be52371075b1549fd267fda208b32a55f5a06598f31c6d119181"
+  "editorialSha256": "aec03b06b587be52371075b1549fd267fda208b32a55f5a06598f31c6d119181",
+  "sourceCommit": "80db290922b20751c77c22f96c24f06ed9eb8c13"
 }
