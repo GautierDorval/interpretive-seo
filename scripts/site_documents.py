@@ -115,7 +115,7 @@ def search_page(lang):
         doc = PAGES[key]
         loc = doc[lang]
         group = doc["group"]
-        label = GROUP_LABELS[lang][GROUPS.index(group)] if group else ""
+        label = GROUP_LABELS[lang][GROUPS.index(group)] if group else tr(lang, *KINDS[doc["kind"]])
         haystack = text_for_search(key, lang) + " " + doc[other]["title"]
         entries.append(
             f'<li data-search="{escape(haystack, quote=True)}"><small>{escape(label)} · {LOCALES[lang]}</small>'
@@ -202,7 +202,7 @@ def group_nav(lang, key):
         + "</nav>"
     )
     return (
-        f'<aside class="rail"><div class="desktop-nav"><p class="rail-title">{contents}</p>{nav}</div>'
+        f'<aside class="rail" aria-label="{contents}"><div class="desktop-nav"><p class="rail-title">{contents}</p>{nav}</div>'
         f'<details class="mobile-nav"><summary>{contents}</summary>{nav}</details></aside>'
     )
 
@@ -250,8 +250,8 @@ def nav_head(key, lang):
         f'<a class="search-link" href="{route("search", lang)}"'
         + (' aria-current="page"' if key == "search" else '')
         + f'>{tr(lang, "Search", "Recherche")}</a>'
-        + f'<a lang="{other}" hreflang="{LOCALES[other]}" href="{route(key, other)}" aria-label="{switch}">'
-        f'<span class="lang-name">{switch}</span><span class="lang-short" aria-hidden="true">{other.upper()}</span></a></nav></div></header>'
+        + f'<a lang="{other}" hreflang="{LOCALES[other]}" href="{route(key, other)}" title="{switch}">'
+        f'<span class="lang-name">{switch}</span><span class="lang-short">{other.upper()}</span></a></nav></div></header>'
     )
 
 
@@ -285,7 +285,7 @@ def document(key, lang, version):
             doc["group"], lang, GROUP_LABELS[lang][GROUPS.index(doc["group"])]
         )
     return (
-        f'<div class="layout"><aside class="toc-col">{toc}</aside><article>'
+        f'<div class="layout"><div class="toc-col">{toc}</div><article>'
         f'<nav class="crumb" aria-label="{tr(lang, "Breadcrumb", "Fil d’Ariane")}">{trail}</nav>'
         f'<p class="byline">{kind} · {version}</p><h1>{escape(loc["title"])}</h1><p class="lead">{escape(loc["summary"])}</p>'
         f'{body}<footer class="next"><h2>{tr(lang, "Continue reading", "Poursuivre la lecture")}</h2><ul>{related}</ul></footer></article></div>'

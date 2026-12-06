@@ -91,7 +91,7 @@ def export_documents(version, edition, machine):
         f"# {heading}\n\n{PAGES['definition']['en']['summary']}\n\n{PAGES['definition']['fr']['summary']}\n\n"
         "The paired definition pages govern the term. This non-commercial reference explains the concept through its SEO foundations, Dual Web, Interpretive Governance and versioned sources. "
         "Use the relevant edition for a source claim, platform documentation for platform behaviour and observations for empirical results. "
-        "Declared rules and local checks do not establish external adoption.\n\n"
+        "Claims of external adoption require evidence from the system concerned.\n\n"
         f"- Definition: {SITE}/definition/\n- Définition: {SITE}/fr/definition/\n- Inventory: {SITE}/doctrine-index.json\n"
         f"- Version concordance: {SITE}/versions/\n- Source policy: {SITE}/ai-governance.json\n"
         f"- Author of the concept: {AUTHOR['name']} · {AUTHOR['about']['en']} · {AUTHOR['about']['fr']}\n"

@@ -1,4 +1,4 @@
-Interpretive SEO · v0.5.0 · 2026-12-05
+Interpretive SEO · v0.5.0 · 2026-12-06
 
 # Definition of Interpretive SEO
 

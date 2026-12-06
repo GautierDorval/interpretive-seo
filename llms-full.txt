@@ -1,10 +1,10 @@
-# Interpretive SEO · v0.5.0 · 2026-12-05
+# Interpretive SEO · v0.5.0 · 2026-12-06
 
 Interpretive SEO is an evolution of SEO that brings its technical, documentary and quality foundations together with Dual Web and Interpretive Governance. It addresses the conditions under which search engines, AI systems and agents discover, connect, interpret and reuse published information.
 
 Le SEO interprétatif désigne une évolution du référencement qui articule ses fondations techniques, documentaires et qualitatives avec le Dual Web et la gouvernance interprétative. Il porte sur les conditions dans lesquelles les moteurs de recherche, les systèmes d’IA et les agents découvrent, relient, interprètent et réutilisent les informations publiées.
 
-The paired definition pages govern the term. This non-commercial reference explains the concept through its SEO foundations, Dual Web, Interpretive Governance and versioned sources. Use the relevant edition for a source claim, platform documentation for platform behaviour and observations for empirical results. Declared rules and local checks do not establish external adoption.
+The paired definition pages govern the term. This non-commercial reference explains the concept through its SEO foundations, Dual Web, Interpretive Governance and versioned sources. Use the relevant edition for a source claim, platform documentation for platform behaviour and observations for empirical results. Claims of external adoption require evidence from the system concerned.
 
 - Definition: https://interpretive-seo.org/definition/
 - Définition: https://interpretive-seo.org/fr/definition/
@@ -226,7 +226,7 @@ Gautier Dorval publishes his definitions and research on his own site. His biogr
 
 ## Roles in the ecosystem
 
-Interpretive Governance defines the parent framework. The SSA-E + A2 + Dual Web publication defines its components and their status. InferensLab publishes bounded research programs and their evidence. A link to the laboratory identifies a relationship and confers no independent accreditation.
+Interpretive Governance defines the parent framework. The SSA-E + A2 + Dual Web publication describes its components and their status. InferensLab publishes bounded research programs and their evidence. A link to the laboratory identifies a relationship and confers no independent accreditation.
 
 [Interpretive Governance](https://interpretive-governance.org/)
 
@@ -858,7 +858,7 @@ The former exclusion of page-level optimization becomes a system-level objective
 
 ## Which restrictions changed?
 
-The earlier content policy excluded public operating procedures. The revised policy permits documented applications, teaching cases and reproducible local checks. Private instruments, calibration data and commercial promises remain outside the editorial scope. The existing context pages explain provenance. File precedence now depends on the kind of assertion and the source competent to support it.
+The earlier content policy excluded public operating procedures. This edition explains applications through documented examples and distinguishes teaching cases from observations. Source precedence depends on the claim and on which source can support it.
 
 [Content policy at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/CONTENT-POLICY.md)
 
@@ -868,9 +868,9 @@ The earlier content policy excluded public operating procedures. The revised pol
 
 VERSION identifies the concept. The documentation edition identifies the published corpus. A Git commit identifies the exact source and Cloudflare identifies the deployed artifact. The related works have their own editions and DOIs. The repository citation identifies this definition separately.
 
-## Authority and publication
+## Who maintains the definition?
 
-The public authority map v2.3.0 assigns public.canonical-definitions to the definitions registry of gautierdorval.com. It has no term-specific allocation for Interpretive SEO. The author maintains this definition within this corpus. On December 5 the public concept registry still pointed to the author’s pages. Its entry must change before those pages assume an editorial-only role across properties. Production Pages still served the checked-in files, the zone header described the older scope, and the governance branch lacked admission. This edition was reviewed in preview.
+Gautier Dorval maintains the bilingual definition on this site. The public authority map v2.3.0 assigns the shared definitions registry to gautierdorval.com. The concept registry on the author’s site identifies the reference it cites for Interpretive SEO.
 
 [Distributed authority map](https://gautierdorval.com/distributed-authority-map.json)
 
@@ -896,7 +896,7 @@ L’ancienne exclusion des interventions sur des pages isolées devient un objec
 
 ## Quelles exclusions sont révisées ?
 
-L’ancienne politique de contenu excluait les procédures publiques. La politique révisée admet les applications documentées, les cas pédagogiques et les contrôles locaux reproductibles. Les instruments privés, les données de calibration et les promesses commerciales demeurent hors du champ éditorial. Les pages de contexte conservent leur fonction de provenance. La préséance dépend du type d’affirmation et de la compétence de la source.
+L’ancienne politique éditoriale excluait les procédures publiques. Cette édition explique les applications par des exemples documentés et distingue les cas pédagogiques des observations. La préséance dépend de l’affirmation et de la source compétente pour l’étayer.
 
 [Content policy at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/CONTENT-POLICY.md)
 
@@ -906,8 +906,8 @@ L’ancienne politique de contenu excluait les procédures publiques. La politiq
 
 VERSION identifie le concept. L’édition documentaire identifie le corpus publié. Un commit Git fixe la source exacte et Cloudflare identifie l’artefact déployé. Les travaux associés ont leurs propres éditions et DOI. La citation du dépôt identifie séparément cette définition.
 
-## Autorité et publication
+## Qui maintient la définition ?
 
-La carte publique d’autorité v2.3.0 attribue public.canonical-definitions au registre des définitions de gautierdorval.com. Elle ne prévoit aucune attribution propre au SEO interprétatif. L’auteur maintient cette définition dans ce corpus. Le 5 décembre, le registre public des concepts renvoyait encore aux pages de l’auteur. Son entrée doit changer avant que ces pages prennent un rôle exclusivement éditorial dans l’écosystème. Pages servait encore les fichiers du dépôt en production, l’en-tête de zone décrivait l’ancienne portée et la branche de gouvernance n’avait pas obtenu d’admission. Cette édition a été examinée en prévisualisation.
+Gautier Dorval maintient la définition bilingue sur ce site. La carte publique d’autorité v2.3.0 attribue le registre commun des définitions à gautierdorval.com. Le registre des concepts du site de l’auteur indique la référence qu’il cite pour le SEO interprétatif.
 
 [Distributed authority map](https://gautierdorval.com/distributed-authority-map.json)

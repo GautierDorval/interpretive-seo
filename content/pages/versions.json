@@ -35,7 +35,7 @@
       {
         "heading": "Which restrictions changed?",
         "paragraphs": [
-          "The earlier content policy excluded public operating procedures. The revised policy permits documented applications, teaching cases and reproducible local checks. Private instruments, calibration data and commercial promises remain outside the editorial scope. The existing context pages explain provenance. File precedence now depends on the kind of assertion and the source competent to support it."
+          "The earlier content policy excluded public operating procedures. This edition explains applications through documented examples and distinguishes teaching cases from observations. Source precedence depends on the claim and on which source can support it."
         ],
         "sources": [
           "policy-old",
@@ -49,16 +49,16 @@
         ]
       },
       {
-        "heading": "Authority and publication",
+        "heading": "Who maintains the definition?",
         "paragraphs": [
-          "The public authority map v2.3.0 assigns public.canonical-definitions to the definitions registry of gautierdorval.com. It has no term-specific allocation for Interpretive SEO. The author maintains this definition within this corpus. On December 5 the public concept registry still pointed to the author’s pages. Its entry must change before those pages assume an editorial-only role across properties. Production Pages still served the checked-in files, the zone header described the older scope, and the governance branch lacked admission. This edition was reviewed in preview."
+          "Gautier Dorval maintains the bilingual definition on this site. The public authority map v2.3.0 assigns the shared definitions registry to gautierdorval.com. The concept registry on the author’s site identifies the reference it cites for Interpretive SEO."
         ],
         "sources": [
           "map"
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   },
   "fr": {
     "route": "/fr/versions/",
@@ -88,7 +88,7 @@
       {
         "heading": "Quelles exclusions sont révisées ?",
         "paragraphs": [
-          "L’ancienne politique de contenu excluait les procédures publiques. La politique révisée admet les applications documentées, les cas pédagogiques et les contrôles locaux reproductibles. Les instruments privés, les données de calibration et les promesses commerciales demeurent hors du champ éditorial. Les pages de contexte conservent leur fonction de provenance. La préséance dépend du type d’affirmation et de la compétence de la source."
+          "L’ancienne politique éditoriale excluait les procédures publiques. Cette édition explique les applications par des exemples documentés et distingue les cas pédagogiques des observations. La préséance dépend de l’affirmation et de la source compétente pour l’étayer."
         ],
         "sources": [
           "policy-old",
@@ -102,15 +102,15 @@
         ]
       },
       {
-        "heading": "Autorité et publication",
+        "heading": "Qui maintient la définition ?",
         "paragraphs": [
-          "La carte publique d’autorité v2.3.0 attribue public.canonical-definitions au registre des définitions de gautierdorval.com. Elle ne prévoit aucune attribution propre au SEO interprétatif. L’auteur maintient cette définition dans ce corpus. Le 5 décembre, le registre public des concepts renvoyait encore aux pages de l’auteur. Son entrée doit changer avant que ces pages prennent un rôle exclusivement éditorial dans l’écosystème. Pages servait encore les fichiers du dépôt en production, l’en-tête de zone décrivait l’ancienne portée et la branche de gouvernance n’avait pas obtenu d’admission. Cette édition a été examinée en prévisualisation."
+          "Gautier Dorval maintient la définition bilingue sur ce site. La carte publique d’autorité v2.3.0 attribue le registre commun des définitions à gautierdorval.com. Le registre des concepts du site de l’auteur indique la référence qu’il cite pour le SEO interprétatif."
         ],
         "sources": [
           "map"
         ]
       }
     ],
-    "modified": "2026-12-05"
+    "modified": "2026-12-06"
   }
 }

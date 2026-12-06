@@ -1,7 +1,7 @@
 {
   "id": "definition",
   "kind": "definition",
-  "group": "overview",
+  "group": null,
   "related": [
     "overview",
     "versions",

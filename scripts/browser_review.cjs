@@ -142,7 +142,12 @@ async function main() {
           assert.equal(await heading.count(), 1);
           assert.equal(await heading.evaluate(el => el.tagName), "H2");
         }
-        await page.locator('.mast a[hreflang]').click();
+        const [code, name] = home === "/fr/" ? ["EN", "English"] : ["FR", "Français"];
+        const visibleName = device === "mobile" ? code : name;
+        const languageLink = page.locator("#primary-nav").getByRole("link", { name: visibleName, exact: true });
+        assert.equal(await languageLink.innerText(), visibleName);
+        assert.equal(await languageLink.getAttribute("title"), name);
+        await languageLink.click();
         assert.equal(new URL(page.url()).pathname, definition.startsWith("/fr/") ? "/definition/" : "/fr/definition/");
       }
       assert.deepEqual(errors, []);

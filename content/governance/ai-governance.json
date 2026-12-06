@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "site": "https://interpretive-seo.org",
   "siteRole": "specialized_term_reference_and_public_application_documentation",
-  "operability": "documented public applications and local teaching controls",
+  "operability": "versioned definition, explanatory guides and documented examples",
   "scope": "Technical and documentary SEO foundations, content quality, Dual Web and Interpretive Governance, including source design, publication, interpretation and evaluation.",
   "canonicalAnchors": {
     "canonicalRoot": "https://interpretive-seo.org/",
@@ -32,7 +32,7 @@
     },
     {
       "rank": 2,
-      "scope": "Specialized bilingual definition for term meaning and application pages for their stated examples."
+      "scope": "Only the paired definition pages define the term. The remaining pages explain the concept, cite sources or document examples. The ai-manifest.json file lists the two definition routes separately."
     },
     {
       "rank": 3,
@@ -75,8 +75,7 @@
       "declared refusal conditions",
       "public application guides",
       "explanations of the definition and its scope",
-      "bounded observations",
-      "deterministic local checks"
+      "bounded observations"
     ],
     "forbiddenPublicOutputs": [
       "commercial service packaging",
