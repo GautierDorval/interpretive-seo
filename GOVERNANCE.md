@@ -10,6 +10,6 @@ The [version concordance](https://interpretive-seo.org/versions/) records the De
 
 ## Scope of the December 2026 preview
 
-The distributed authority map governs registered claim types. Version 2.3.0 contains no Interpretive SEO allocation. This author-maintained reference defines the term within this corpus. Documenting applications grants no cross-site operational authority.
+The distributed authority map v2.3.0 assigns `public.canonical-definitions` to the definitions registry of gautierdorval.com. It has no separate allocation for Interpretive SEO. The author maintains the specialized definition within this corpus. Cross-property attribution follows the `seo-interpretatif` entry in the [published concept registry](https://gautierdorval.com/concept-registry.json). As of the December 5 review, that entry pointed to the author’s pages. The proposed registry change must reach production before those pages can take on the editorial-only role across properties. Documenting applications grants no cross-site operational authority.
 
 At the December 5 review, production Pages served the checked-in public tree using `exit 0`. The active zone rule still described the older definition-only scope. A separate governance pull request failed the branch-admission checks. The preview documents a candidate edition. Changes to production and admission decisions require their respective owners.

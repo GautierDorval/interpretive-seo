@@ -51,7 +51,7 @@
       {
         "heading": "Authority and publication",
         "paragraphs": [
-          "The public authority map v2.3.0 allocates registered claim types. It has no entry for Interpretive SEO. The author maintains this definition within this corpus. On December 5 the production Pages build still served the checked-in files and the zone header described the older scope. The governance pull request also lacked branch admission. This edition was reviewed in preview."
+          "The public authority map v2.3.0 assigns public.canonical-definitions to the definitions registry of gautierdorval.com. It has no term-specific allocation for Interpretive SEO. The author maintains this definition within this corpus. On December 5 the public concept registry still pointed to the author’s pages. Its entry must change before those pages assume an editorial-only role across properties. Production Pages still served the checked-in files, the zone header described the older scope, and the governance branch lacked admission. This edition was reviewed in preview."
         ],
         "sources": [
           "map"
@@ -104,7 +104,7 @@
       {
         "heading": "Autorité et publication",
         "paragraphs": [
-          "La carte publique d’autorité v2.3.0 attribue les types d’affirmations inscrits. Le SEO interprétatif n’y a aucune attribution. L’auteur maintient la définition dans ce corpus. Le 5 décembre, Pages servait encore en production les fichiers du dépôt et l’en-tête de zone décrivait l’ancienne portée. La branche de gouvernance attendait aussi son admission. Cette édition a été examinée en prévisualisation."
+          "La carte publique d’autorité v2.3.0 attribue public.canonical-definitions au registre des définitions de gautierdorval.com. Elle ne prévoit aucune attribution propre au SEO interprétatif. L’auteur maintient cette définition dans ce corpus. Le 5 décembre, le registre public des concepts renvoyait encore aux pages de l’auteur. Son entrée doit changer avant que ces pages prennent un rôle exclusivement éditorial dans l’écosystème. Pages servait encore les fichiers du dépôt en production, l’en-tête de zone décrivait l’ancienne portée et la branche de gouvernance n’avait pas obtenu d’admission. Cette édition a été examinée en prévisualisation."
         ],
         "sources": [
           "map"

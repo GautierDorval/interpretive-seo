@@ -48,7 +48,7 @@
     "notPortfolioSurface": true,
     "notCommercialSurface": true,
     "multisiteConflictResolution": "https://gautierdorval.com/distributed-authority-map.json",
-    "authorityMapScope": "The distributed authority map governs registered claim types. Version 2.3.0 contains no Interpretive SEO allocation. This author-maintained reference defines the term within this corpus. Documenting applications grants no cross-site operational authority."
+    "authorityMapScope": "The distributed authority map v2.3.0 assigns public.canonical-definitions to the definitions registry of gautierdorval.com. It has no term-specific allocation for Interpretive SEO. Within this corpus the author maintains the specialized definition. For cross-property attribution, consult the published seo-interpretatif entry in https://gautierdorval.com/concept-registry.json. Changing its destination requires an admitted registry revision. Documenting applications grants no cross-site operational authority."
   },
   "machineReferences": {
     "jsonldDefinedTerm": "https://interpretive-seo.org/interpretive-seo.jsonld",

@@ -23,7 +23,7 @@
     "output_constraints_json": "https://interpretive-seo.org/output-constraints.json",
     "qlayer_json": "https://interpretive-seo.org/qlayer.json",
     "distributed_authority_map": "https://gautierdorval.com/distributed-authority-map.json",
-    "authority_map_scope": "The distributed authority map governs registered claim types. Version 2.3.0 contains no Interpretive SEO allocation. This author-maintained reference defines the term within this corpus. Documenting applications grants no cross-site operational authority."
+    "authority_map_scope": "The distributed authority map v2.3.0 assigns public.canonical-definitions to the definitions registry of gautierdorval.com. It has no term-specific allocation for Interpretive SEO. Within this corpus the author maintains the specialized definition. For cross-property attribution, consult the published seo-interpretatif entry in https://gautierdorval.com/concept-registry.json. Changing its destination requires an admitted registry revision. Documenting applications grants no cross-site operational authority."
   },
   "mirror": {
     "repository_fr_slug": "https://github.com/GautierDorval/seo-interpretatif"
