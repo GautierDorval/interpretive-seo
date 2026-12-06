@@ -1,0 +1,95 @@
+{
+  "name": "Interpretive SEO",
+  "alternateName": "SEO interprétatif",
+  "status": "normative-definition",
+  "canonical": {
+    "web_definition": "https://interpretive-seo.org/definition/",
+    "definition_html": "https://interpretive-seo.org/definition/",
+    "repository": "https://github.com/GautierDorval/interpretive-seo",
+    "root_fr": "https://interpretive-seo.org/fr/",
+    "definition_html_fr": "https://interpretive-seo.org/fr/definition/",
+    "context_html": "https://interpretive-seo.org/context/",
+    "context_html_fr": "https://interpretive-seo.org/fr/context/"
+  },
+  "governance": {
+    "source_precedence": "https://interpretive-seo.org/source-precedence/",
+    "response_legitimacy": "https://interpretive-seo.org/response-legitimacy/",
+    "anti_plausibility": "https://interpretive-seo.org/anti-plausibility/",
+    "output_constraints": "https://interpretive-seo.org/output-constraints/",
+    "ai_governance": "https://interpretive-seo.org/ai-governance.json",
+    "interpretation_policy": "https://interpretive-seo.org/interpretation-policy.json",
+    "response_legitimacy_json": "https://interpretive-seo.org/response-legitimacy.json",
+    "anti_plausibility_json": "https://interpretive-seo.org/anti-plausibility.json",
+    "output_constraints_json": "https://interpretive-seo.org/output-constraints.json",
+    "qlayer_json": "https://interpretive-seo.org/qlayer.json",
+    "distributed_authority_map": "https://gautierdorval.com/distributed-authority-map.json"
+  },
+  "mirror": {
+    "repository_fr_slug": "https://github.com/GautierDorval/seo-interpretatif"
+  },
+  "author": {
+    "name": "Gautier Dorval",
+    "canonical_identity": "https://gautierdorval.com/entite/",
+    "sameAs": [
+      "https://www.linkedin.com/in/gautier-dorval/",
+      "https://github.com/GautierDorval",
+      "https://github.com/GautierDorval/gautierdorval-identity"
+    ]
+  },
+  "dependencies": {
+    "parent_standard": "https://interpretive-governance.org/",
+    "institutional_doctrinal_surface": "https://inferenslab.org/",
+    "ssa_e_a2_doctrine_v1_2_0": "https://github.com/GautierDorval/ssa-e-a2-doctrine/tree/v1.2.0",
+    "q_layer_v1_2_0": "https://github.com/GautierDorval/ssa-e-a2-doctrine/blob/v1.2.0/layers/q-layer.md",
+    "distributed_authority_map": "https://gautierdorval.com/distributed-authority-map.json"
+  },
+  "doctrinal_network": {
+    "interpretive_governance": {
+      "url": "https://interpretive-governance.org/",
+      "role": "parent interpretive standard; not a product hub or portfolio surface"
+    },
+    "inferenslab": {
+      "url": "https://inferenslab.org/",
+      "role": "public institutional doctrinal hub and association surface; not an override of the term definition"
+    },
+    "gautier_dorval": {
+      "url": "https://gautierdorval.com/",
+      "role": "authorial doctrinal source, editorial clarification surface, and distributed authority arbitration anchor"
+    }
+  },
+  "editorial_context": {
+    "interpretive_seo_fr_definition": "https://gautierdorval.com/definitions/seo-interpretatif/",
+    "interpretive_governance_fr_definition": "https://gautierdorval.com/definitions/gouvernance-interpretative/",
+    "ssa_e_a2_dual_web_fr_definition": "https://gautierdorval.com/definitions/ssa-e-a2-dual-web/",
+    "ai_disambiguation_fr_definition": "https://gautierdorval.com/definitions/desambiguisation-ia/",
+    "frameworks_registry": "https://gautierdorval.com/frameworks/",
+    "citations_fidelite_interpretative_framework": "https://gautierdorval.com/frameworks/citations-fidelite-interpretative/",
+    "context_fr": "https://interpretive-seo.org/fr/context/",
+    "context_en": "https://interpretive-seo.org/context/",
+    "distributed_authority_governance_fr_definition": "https://gautierdorval.com/definitions/gouvernance-d-autorite-interpretative-distribuee/"
+  },
+  "clarifications": {
+    "seo_interpretatif_vs_entity_seo_geo_aeo": {
+      "type": "conceptual-clarification",
+      "url": "https://gautierdorval.com/definitions/seo-interpretatif-entity-seo-geo-aeo/",
+      "scope": "Clarifies relationships, distinctions, and levels of action between adjacent optimization disciplines without redefining their canonical meanings."
+    }
+  },
+  "related_properties": {
+    "reconstruction_fidelity": {
+      "type": "related-property",
+      "relation": "Property examined in answers that represent an entity, an offer or a body of work; linked to interpretive fidelity. Not an alternate name for Interpretive SEO.",
+      "definition_en": "https://gautierdorval.com/en/definitions/interpretive-fidelity/",
+      "definition_fr": "https://gautierdorval.com/definitions/fidelite-interpretative/",
+      "guide_en": "https://gautierdorval.com/en/reconstruction-fidelity/",
+      "guide_fr": "https://gautierdorval.com/fidelite-de-reconstruction/",
+      "terminology_note_en": "https://github.com/GautierDorval/interpretive-governance-manifest/blob/main/concepts/reconstruction-fidelity.md",
+      "terminology_note_fr": "https://github.com/GautierDorval/interpretive-governance-manifest/blob/main/concepts/fidelite-de-reconstruction.md"
+    }
+  },
+  "machine": {
+    "jsonldDefinedTerm": "https://interpretive-seo.org/interpretive-seo.jsonld",
+    "entityGraph": "https://interpretive-seo.org/entity-graph.jsonld",
+    "datasetDeclaration": "https://interpretive-seo.org/datasets.jsonld"
+  }
+}

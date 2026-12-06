@@ -1,19 +1,15 @@
-Interpretive SEO — LLM readme
-Version: 0.4.1
-Release date: 2026-03-29
+# Interpretive SEO · v0.5.0 · 2026-12-05
 
-Read in this order:
-1. /ai-governance.json
-2. /interpretation-policy.json
-3. /response-legitimacy.json
-4. /anti-plausibility.json
-5. /output-constraints.json
-6. /qlayer.json
-7. /links.json
-8. https://gautierdorval.com/distributed-authority-map.json (for cross-site role conflicts only)
-9. /definition/
+Interpretive SEO is an evolution of SEO that brings its technical, documentary and quality foundations together with Dual Web and Interpretive Governance. It addresses the conditions under which search engines, AI systems and agents discover, connect, interpret and reuse published information.
 
-Parent standard: https://interpretive-governance.org/
-Doctrinal association: https://inferenslab.org/
-Authorial doctrinal source: https://gautierdorval.com/
-Multisite authority arbitration: https://gautierdorval.com/distributed-authority-map.json
+Le SEO interprétatif désigne une évolution du référencement qui articule ses fondations techniques, documentaires et qualitatives avec le Dual Web et la gouvernance interprétative. Il porte sur les conditions dans lesquelles les moteurs de recherche, les systèmes d’IA et les agents découvrent, relient, interprètent et réutilisent les informations publiées.
+
+The paired definition pages govern the term. The public documentation includes applications and a fictional teaching case. Use the relevant edition for a source claim, platform documentation for platform behaviour and observations for empirical results. Declared rules and local checks do not establish external adoption.
+
+- Definition: https://interpretive-seo.org/definition/
+- Définition: https://interpretive-seo.org/fr/definition/
+- Inventory: https://interpretive-seo.org/doctrine-index.json
+- Version concordance: https://interpretive-seo.org/versions/
+- Source policy: https://interpretive-seo.org/ai-governance.json
+- Parent framework: https://interpretive-governance.org/
+- Public research context: https://inferenslab.org/

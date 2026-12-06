@@ -1,0 +1,68 @@
+{
+  "id": "context",
+  "kind": "context",
+  "group": "references",
+  "related": [
+    "versions",
+    "definition",
+    "references"
+  ],
+  "en": {
+    "route": "/context/",
+    "title": "Author and provenance",
+    "summary": "Gautier Dorval maintains the specialized definition and its application documentation. Use the author’s site for the wider corpus and this publication for the precise edition of Interpretive SEO.",
+    "sections": [
+      {
+        "heading": "Roles in the ecosystem",
+        "paragraphs": [
+          "Interpretive Governance defines the parent framework. The SSA-E + A2 + Dual Web publication defines its components and their status. InferensLab publishes bounded research programs and their evidence. A link to the laboratory identifies a relationship and confers no independent accreditation."
+        ],
+        "sources": [
+          "parent",
+          "doctrine",
+          "lab"
+        ]
+      },
+      {
+        "heading": "Choosing a citation",
+        "paragraphs": [
+          "For an authorial term cite its versioned definition. For a result cite the relevant archive and unit. For the research synthesis cite the monograph. The public authority map describes allocations across properties."
+        ],
+        "sources": [
+          "map",
+          "monograph"
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  },
+  "fr": {
+    "route": "/fr/context/",
+    "title": "Auteur et provenance",
+    "summary": "Gautier Dorval maintient la définition spécialisée et sa documentation d’application. Le corpus d’auteur situe l’ensemble des travaux. Cette publication identifie l’édition précise du SEO interprétatif.",
+    "sections": [
+      {
+        "heading": "Rôles dans l’écosystème",
+        "paragraphs": [
+          "La gouvernance interprétative définit le cadre parent. La publication SSA-E + A2 + Dual Web décrit ses composantes et leur statut. InferensLab publie des programmes de recherche délimités et leurs éléments probants. Un renvoi au laboratoire documente une relation et ne vaut pas accréditation indépendante."
+        ],
+        "sources": [
+          "parent",
+          "doctrine",
+          "lab"
+        ]
+      },
+      {
+        "heading": "Choisir une citation",
+        "paragraphs": [
+          "Pour un terme d’auteur, citez la définition versionnée. Pour un résultat, citez l’archive et l’unité examinée. Pour la synthèse de recherche, utilisez le DOI de la monographie. La carte publique d’autorité décrit la répartition des compétences entre propriétés."
+        ],
+        "sources": [
+          "map",
+          "monograph"
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  }
+}

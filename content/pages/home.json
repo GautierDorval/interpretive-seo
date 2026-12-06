@@ -1,0 +1,24 @@
+{
+  "id": "home",
+  "kind": "home",
+  "group": null,
+  "related": [
+    "overview",
+    "foundations",
+    "applications"
+  ],
+  "en": {
+    "route": "/",
+    "title": "Interpretive SEO",
+    "summary": "How can people and machines find an offer, understand its scope and preserve its conditions when they describe it? Interpretive SEO brings the technical and documentary foundations of search together with Dual Web and Interpretive Governance.",
+    "sections": [],
+    "modified": "2026-12-05"
+  },
+  "fr": {
+    "route": "/fr/",
+    "title": "Le SEO interprétatif",
+    "summary": "Comment permettre aux personnes et aux machines de trouver une offre, d’en comprendre la portée et d’en restituer les conditions ? Le SEO interprétatif articule les fondations techniques et documentaires du référencement avec le Dual Web et la gouvernance interprétative.",
+    "sections": [],
+    "modified": "2026-12-05"
+  }
+}

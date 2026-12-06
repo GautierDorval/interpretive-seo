@@ -26,27 +26,30 @@
       "@language": "fr-CA"
     }
   ],
+  "inDefinedTermSet": "https://interpretive-governance.org/",
   "description": [
     {
-      "@value": "A normative, versioned definition of the concept Interpretive SEO, aligned with the Interpretive Governance standard and publicly associated with the InferensLab doctrinal network.",
-      "@language": "en"
+      "@language": "en",
+      "@value": "Interpretive SEO is an evolution of SEO that brings its technical, documentary and quality foundations together with Dual Web and Interpretive Governance. It addresses the conditions under which search engines, AI systems and agents discover, connect, interpret and reuse published information."
     },
     {
-      "@value": "Définition normative et versionnée du concept « SEO interprétatif », alignée sur le standard Interpretive Governance et associée publiquement au réseau doctrinal d’InferensLab.",
-      "@language": "fr-CA"
+      "@language": "fr-CA",
+      "@value": "Le SEO interprétatif désigne une évolution du référencement qui articule ses fondations techniques, documentaires et qualitatives avec le Dual Web et la gouvernance interprétative. Il porte sur les conditions dans lesquelles les moteurs de recherche, les systèmes d’IA et les agents découvrent, relient, interprètent et réutilisent les informations publiées."
     }
   ],
-  "inDefinedTermSet": "https://interpretive-governance.org/",
-  "url": "https://interpretive-seo.org/",
-  "sameAs": [
-    "https://github.com/GautierDorval/interpretive-seo",
-    "https://interpretive-seo.org/definition/"
-  ],
-  "isBasedOn": "https://github.com/GautierDorval/interpretive-seo",
-  "datePublished": "2026-03-29",
-  "version": "0.4.1",
-  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "url": "https://interpretive-seo.org/definition/",
   "subjectOf": [
-    "https://gautierdorval.com/distributed-authority-map.json"
+    {
+      "@type": "WebPage",
+      "url": "https://interpretive-seo.org/definition/",
+      "inLanguage": "en",
+      "version": "0.5.0"
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://interpretive-seo.org/fr/definition/",
+      "inLanguage": "fr-CA",
+      "version": "0.5.0"
+    }
   ]
 }

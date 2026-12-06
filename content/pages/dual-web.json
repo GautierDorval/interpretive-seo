@@ -1,0 +1,76 @@
+{
+  "id": "dual-web",
+  "kind": "guide",
+  "group": "dual-web",
+  "related": [
+    "demo",
+    "entities",
+    "observations"
+  ],
+  "en": {
+    "route": "/dual-web/",
+    "title": "Dual Web in site design",
+    "summary": "When a service changes, which representations must change with it? Start with the statement in HTML and trace the same subject, value and conditions into any other representation.",
+    "sections": [
+      {
+        "heading": "Choose the representation for the reader",
+        "paragraphs": [
+          "Semantic HTML already exposes headings, links, tables and text to software. A JSON-LD graph can identify the entity and its relationship to a page. A versioned assertion file can support a local comparison. Publish another format when you can name its reader, purpose and owner."
+        ],
+        "sources": [
+          "study",
+          "google"
+        ]
+      },
+      {
+        "heading": "Keep a single editorial source",
+        "paragraphs": [
+          "Store the maximum as a number, associate it with a unit and retain the qualifier “up to”. Generate both the visible sentence and the machine record from that source. A stable identifier lets a test compare the intended fields after a change. A hash can establish byte identity for a mirror. Different formats still require a check on meaning."
+        ]
+      },
+      {
+        "heading": "Handle a disagreement",
+        "paragraphs": [
+          "If a page says “French” and its extract says “all languages”, record the conflict against the same assertion. Ask the responsible editor which scope is current, repair the source and regenerate its dependents. A request log can establish that a URI was fetched. It does not identify how a response was composed."
+        ],
+        "sources": [
+          "corpus"
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  },
+  "fr": {
+    "route": "/fr/dual-web/",
+    "title": "Le Dual Web dans la conception d’un site",
+    "summary": "Quand une prestation change, quelles représentations doivent changer avec elle ? Partez de l’énoncé dans le HTML et suivez le même sujet, la même valeur et les mêmes conditions dans chaque autre représentation.",
+    "sections": [
+      {
+        "heading": "Choisir le format selon son usage",
+        "paragraphs": [
+          "Le HTML sémantique expose déjà titres, liens, tableaux et textes aux logiciels. Un graphe JSON-LD peut identifier l’entité et son lien avec la page. Un registre d’affirmations versionné peut alimenter une comparaison locale. Chaque format supplémentaire doit avoir un lecteur visé, une fonction et un responsable."
+        ],
+        "sources": [
+          "study",
+          "google"
+        ]
+      },
+      {
+        "heading": "Entretenir une source éditoriale commune",
+        "paragraphs": [
+          "Conservez le maximum sous forme de nombre avec son unité et le qualificatif « jusqu’à ». Produisez la phrase visible et l’enregistrement machine à partir de cette source. Un identifiant stable permet de comparer les champs concernés après modification. Une empreinte contrôle les octets d’un miroir. La correspondance de sens entre deux formats exige son propre examen."
+        ]
+      },
+      {
+        "heading": "Résoudre une divergence",
+        "paragraphs": [
+          "Si la page indique « français » et l’extrait « toutes les langues », rattachez le conflit à l’affirmation concernée. Faites confirmer la portée actuelle par le responsable, corrigez la source et régénérez les représentations. Un journal d’accès peut établir la récupération d’une ressource. Le processus de composition d’une réponse demande d’autres pièces."
+        ],
+        "sources": [
+          "corpus"
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  }
+}

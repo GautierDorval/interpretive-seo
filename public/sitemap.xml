@@ -1,21 +1,231 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://interpretive-seo.org/</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://interpretive-seo.org/applications/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/applications/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/applications/" />
   </url>
   <url>
-    <loc>https://interpretive-seo.org/definition</loc>
-    <lastmod>2026-03-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://interpretive-seo.org/fr/applications/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/applications/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/applications/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/seo-geo-aeo/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/seo-geo-aeo/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/seo-geo-aeo/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/seo-geo-aeo/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/seo-geo-aeo/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/seo-geo-aeo/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/output-constraints/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/output-constraints/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/contraintes-de-sortie/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/contraintes-de-sortie/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/output-constraints/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/contraintes-de-sortie/" />
   </url>
   <url>
     <loc>https://interpretive-seo.org/context/</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/context/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/context/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/context/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/context/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/context/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/definition/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/definition/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/definition/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/definition/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/definition/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/definition/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/demonstrator/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/demonstrator/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/demonstrateur/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/demonstrateur/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/demonstrator/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/demonstrateur/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/dual-web/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/dual-web/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/dual-web/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/dual-web/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/dual-web/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/dual-web/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/content-and-entities/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/content-and-entities/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/contenus-et-entites/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/contenus-et-entites/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/content-and-entities/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/contenus-et-entites/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/seo-foundations/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/seo-foundations/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/fondations-seo/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/fondations-seo/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/seo-foundations/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/fondations-seo/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/interpretive-governance/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/interpretive-governance/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/gouvernance-interpretative/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/gouvernance-interpretative/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/interpretive-governance/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/gouvernance-interpretative/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/response-legitimacy/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/response-legitimacy/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/legitimite-de-reponse/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/legitimite-de-reponse/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/response-legitimacy/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/legitimite-de-reponse/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/observations/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/observations/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/observations/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/observations/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/observations/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/observations/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/overview/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/overview/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/comprendre/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/comprendre/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/overview/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/comprendre/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/anti-plausibility/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/anti-plausibility/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/anti-plausibilite/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/anti-plausibilite/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/anti-plausibility/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/anti-plausibilite/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/source-precedence/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/source-precedence/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/precedence-des-sources/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/precedence-des-sources/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/source-precedence/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/precedence-des-sources/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/references/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/references/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/references/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/references/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/references/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/references/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/search/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/search/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/recherche/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/recherche/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/search/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/recherche/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/versions/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/versions/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/versions/" />
+  </url>
+  <url>
+    <loc>https://interpretive-seo.org/fr/versions/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://interpretive-seo.org/versions/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://interpretive-seo.org/fr/versions/" />
   </url>
 </urlset>

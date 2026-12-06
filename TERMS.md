@@ -1,20 +1,7 @@
-# Terminology policy — Interpretive SEO
+# Terminology
 
-Version: v0.4.1
+**Interpretive SEO / SEO interprétatif** names a discipline. The [English](https://interpretive-seo.org/definition/) and [French](https://interpretive-seo.org/fr/definition/) definitions delimit its scope. A method documents a particular application with inputs and limits. The definition permits multiple methods.
 
-## Canonical term
-- English: Interpretive SEO
-- French: SEO interprétatif
+**Reconstruction fidelity** is a property of a representation relative to a source. Factual truth depends on evidence for the claim. A citation identifies a reference. An HTTP request establishes an access. External adoption and causal effects require observations designed for those questions.
 
-## Canonical adjacent references
-- Parent standard: Interpretive Governance — https://interpretive-governance.org/
-- Related public research laboratory: InferensLab — https://inferenslab.org/
-- Authorial doctrine: https://gautierdorval.com/
-- Multisite authority arbitration: https://gautierdorval.com/distributed-authority-map.json
-
-## Misuse to avoid
-- treating the term as a product or service label
-- treating the term as a methodology or audit protocol
-- treating association links as override authority
-- treating this site as a portfolio hub, product surface, or commercial front
-- treating plausible completions as supportable facts
+**Dual Web** concerns correspondence among representations. **Interpretive Governance** applies to source design, publication, interpretation and reuse. Use the relevant parent reference for its components, maturity and requirements.

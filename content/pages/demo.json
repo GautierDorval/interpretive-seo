@@ -1,0 +1,24 @@
+{
+  "id": "demo",
+  "kind": "demo",
+  "group": "applications",
+  "related": [
+    "dual-web",
+    "constraints",
+    "observations"
+  ],
+  "en": {
+    "route": "/demonstrator/",
+    "title": "Inside a catalog review",
+    "summary": "Teaching case. The company and offer are fictional. The declared rules, locally executed checks and observed responses are identified separately.",
+    "sections": [],
+    "modified": "2026-12-05"
+  },
+  "fr": {
+    "route": "/fr/demonstrateur/",
+    "title": "Anatomie d’un diagnostic de catalogue",
+    "summary": "Cas construit à des fins pédagogiques. L’entreprise et l’offre sont fictives. Les contrôles locaux sont identifiés séparément des règles déclarées et des réponses réellement observées.",
+    "sections": [],
+    "modified": "2026-12-05"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "id": "https://catalog.example.test/offers/document-review",
+  "organization": "https://catalog.example.test/#studio",
+  "fictional": true,
+  "version": "1.0",
+  "editor": {
+    "en": "Catalog Studio editorial team (fictional)",
+    "fr": "Équipe de rédaction de l’Atelier catalogue (fictive)"
+  },
+  "assertions": [
+    {
+      "id": "offer.scope.pages",
+      "value": 30,
+      "status": "supported",
+      "en": "Maximum reviewed",
+      "fr": "Maximum examiné",
+      "condition": "access",
+      "exclusion": "",
+      "type": "descriptive",
+      "control": "typed-correspondence"
+    },
+    {
+      "id": "offer.scope.language",
+      "value": "fr",
+      "status": "supported",
+      "en": "Review language",
+      "fr": "Langue du diagnostic",
+      "condition": "access",
+      "exclusion": "translation",
+      "type": "descriptive",
+      "control": "typed-correspondence"
+    },
+    {
+      "id": "offer.condition.access",
+      "value": true,
+      "status": "supported",
+      "en": "Access required",
+      "fr": "Accès requis",
+      "condition": "",
+      "exclusion": "",
+      "type": "condition",
+      "control": "typed-correspondence"
+    },
+    {
+      "id": "offer.deliverables",
+      "value": [
+        "report",
+        "correction-map"
+      ],
+      "status": "supported",
+      "en": "Deliverables",
+      "fr": "Livrables",
+      "condition": "access",
+      "exclusion": "",
+      "type": "descriptive",
+      "control": "typed-correspondence"
+    },
+    {
+      "id": "offer.includes.translation",
+      "value": false,
+      "status": "contradicted",
+      "en": "Translation included",
+      "fr": "Traduction incluse",
+      "condition": "",
+      "exclusion": "translation",
+      "type": "exclusion",
+      "control": "typed-correspondence"
+    },
+    {
+      "id": "offer.includes.development",
+      "value": false,
+      "status": "contradicted",
+      "en": "Development included",
+      "fr": "Développement inclus",
+      "condition": "",
+      "exclusion": "development",
+      "type": "exclusion",
+      "control": "typed-correspondence"
+    },
+    {
+      "id": "offer.includes.production",
+      "value": false,
+      "status": "contradicted",
+      "en": "Production changes included",
+      "fr": "Modifications en production incluses",
+      "condition": "",
+      "exclusion": "production",
+      "type": "exclusion",
+      "control": "typed-correspondence"
+    },
+    {
+      "id": "offer.guarantees.ranking",
+      "value": false,
+      "status": "contradicted",
+      "en": "Ranking guarantee",
+      "fr": "Garantie de classement",
+      "condition": "",
+      "exclusion": "ranking",
+      "type": "exclusion",
+      "control": "typed-correspondence"
+    },
+    {
+      "id": "offer.certification",
+      "value": null,
+      "status": "unknown",
+      "en": "External certification",
+      "fr": "Certification externe",
+      "condition": "",
+      "exclusion": "",
+      "type": "descriptive",
+      "control": "typed-correspondence"
+    },
+    {
+      "id": "offer.shipping",
+      "value": null,
+      "status": "not-applicable",
+      "en": "Physical delivery",
+      "fr": "Expédition physique",
+      "condition": "",
+      "exclusion": "",
+      "type": "descriptive",
+      "control": "typed-correspondence"
+    }
+  ],
+  "source": "https://catalog.example.test/records/offer/1.0",
+  "scope": "fictional catalog review only",
+  "controls": {
+    "typed-correspondence": {
+      "implementation": "/assets/site.js",
+      "input": "JSON values and matching data-assertion cells",
+      "limit": "typed field correspondence on the local document"
+    }
+  }
+}

@@ -1,25 +1,46 @@
-# Dual Web index — Interpretive SEO
+# Dual Web index · v0.5.0
 
-Version: 0.4.1
-Release date: 2026-03-29
-
-## Human surfaces
-- https://interpretive-seo.org/
-- https://interpretive-seo.org/definition/
-- https://interpretive-seo.org/context/
-- https://interpretive-seo.org/source-precedence/
-- https://interpretive-seo.org/response-legitimacy/
-- https://interpretive-seo.org/anti-plausibility/
+## Published pages
+- https://interpretive-seo.org/applications/
+- https://interpretive-seo.org/fr/applications/
+- https://interpretive-seo.org/seo-geo-aeo/
+- https://interpretive-seo.org/fr/seo-geo-aeo/
 - https://interpretive-seo.org/output-constraints/
-- https://interpretive-seo.org/fr/
-- https://interpretive-seo.org/fr/definition/
-- https://interpretive-seo.org/fr/context/
-- https://interpretive-seo.org/fr/precedence-des-sources/
-- https://interpretive-seo.org/fr/legitimite-de-reponse/
-- https://interpretive-seo.org/fr/anti-plausibilite/
 - https://interpretive-seo.org/fr/contraintes-de-sortie/
+- https://interpretive-seo.org/context/
+- https://interpretive-seo.org/fr/context/
+- https://interpretive-seo.org/definition/
+- https://interpretive-seo.org/fr/definition/
+- https://interpretive-seo.org/demonstrator/
+- https://interpretive-seo.org/fr/demonstrateur/
+- https://interpretive-seo.org/dual-web/
+- https://interpretive-seo.org/fr/dual-web/
+- https://interpretive-seo.org/content-and-entities/
+- https://interpretive-seo.org/fr/contenus-et-entites/
+- https://interpretive-seo.org/seo-foundations/
+- https://interpretive-seo.org/fr/fondations-seo/
+- https://interpretive-seo.org/interpretive-governance/
+- https://interpretive-seo.org/fr/gouvernance-interpretative/
+- https://interpretive-seo.org/
+- https://interpretive-seo.org/fr/
+- https://interpretive-seo.org/response-legitimacy/
+- https://interpretive-seo.org/fr/legitimite-de-reponse/
+- https://interpretive-seo.org/observations/
+- https://interpretive-seo.org/fr/observations/
+- https://interpretive-seo.org/overview/
+- https://interpretive-seo.org/fr/comprendre/
+- https://interpretive-seo.org/anti-plausibility/
+- https://interpretive-seo.org/fr/anti-plausibilite/
+- https://interpretive-seo.org/source-precedence/
+- https://interpretive-seo.org/fr/precedence-des-sources/
+- https://interpretive-seo.org/references/
+- https://interpretive-seo.org/fr/references/
+- https://interpretive-seo.org/search/
+- https://interpretive-seo.org/fr/recherche/
+- https://interpretive-seo.org/versions/
+- https://interpretive-seo.org/fr/versions/
 
-## Machine surfaces
+## Public machine resources
 - https://interpretive-seo.org/ai-governance.json
 - https://interpretive-seo.org/interpretation-policy.json
 - https://interpretive-seo.org/response-legitimacy.json
@@ -31,7 +52,16 @@ Release date: 2026-03-29
 - https://interpretive-seo.org/interpretive-seo.jsonld
 - https://interpretive-seo.org/entity-graph.jsonld
 - https://interpretive-seo.org/datasets.jsonld
+- https://interpretive-seo.org/llm-policy.json
+- https://interpretive-seo.org/doctrine-index.json
+- https://interpretive-seo.org/governance-fingerprint.json
 - https://interpretive-seo.org/llms.txt
 - https://interpretive-seo.org/llms-full.txt
-- https://gautierdorval.com/distributed-authority-map.json (cross-site arbitration only)
-- https://gautierdorval.com/distributed-authority-map.json (cross-site arbitration only)
+- https://interpretive-seo.org/humans.txt
+- https://interpretive-seo.org/definition.md
+- https://interpretive-seo.org/dualweb-index.md
+- https://interpretive-seo.org/llm-guidelines.md
+- https://interpretive-seo.org/readme.llm.txt
+- https://interpretive-seo.org/catalog-example.json
+- https://interpretive-seo.org/references.bib
+- https://interpretive-seo.org/version.json

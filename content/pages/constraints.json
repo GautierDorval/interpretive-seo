@@ -1,0 +1,50 @@
+{
+  "id": "constraints",
+  "kind": "guide",
+  "group": "governance",
+  "related": [
+    "demo",
+    "precedence",
+    "legitimacy"
+  ],
+  "en": {
+    "route": "/output-constraints/",
+    "title": "Output constraints",
+    "summary": "Which qualification must survive a shorter answer? Identify the boundary that would materially alter a reader’s decision if omitted.",
+    "sections": [
+      {
+        "heading": "A short answer with a condition",
+        "paragraphs": [
+          "An excerpt can say “review of up to 30 French pages, with access to the current catalog”. A response promising production changes conflicts with the offer. Preserve the cap, language and exclusion where they affect the question."
+        ]
+      },
+      {
+        "heading": "Control the output you publish",
+        "paragraphs": [
+          "Check the fields you generate, label teaching illustrations and keep private calibration material out of public examples. Retain any observed external answer separately with its provenance. Enforcing a rule requires a system within the operator’s control."
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  },
+  "fr": {
+    "route": "/fr/contraintes-de-sortie/",
+    "title": "Contraintes de sortie",
+    "summary": "Quelle réserve doit survivre à une réponse courte ? Repérez la condition dont l’omission changerait matériellement la décision du lecteur.",
+    "sections": [
+      {
+        "heading": "Une réponse courte avec ses conditions",
+        "paragraphs": [
+          "Un extrait peut annoncer « examen de 30 pages françaises au maximum, sous réserve d’accès au catalogue en vigueur ». Une réponse qui promet une modification en production contredit l’offre. Conservez le plafond, la langue et les exclusions lorsqu’ils touchent à la demande."
+        ]
+      },
+      {
+        "heading": "Contrôler sa propre publication",
+        "paragraphs": [
+          "Vérifiez les champs que vous produisez, identifiez les illustrations pédagogiques et gardez la calibration privée hors des exemples. Si vous observez une réponse externe, conservez-la séparément avec sa provenance. L’exécution d’une contrainte demande un système sous le contrôle de l’exploitant."
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  }
+}

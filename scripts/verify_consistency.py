@@ -6,6 +6,7 @@ import re
 import sys
 from pathlib import Path
 from typing import List
+from check_documentation import verify_docs
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -86,7 +87,8 @@ def main() -> int:
         errors.append('anti-plausibility.json missing core rule')
     if errors:
         return fail(errors)
-    print(f'[OK] Consistency checks passed for {version_v}')
+    count = verify_docs()
+    print(f'[OK] Consistency checks passed for {version_v} and {count} bilingual routes')
     return 0
 
 

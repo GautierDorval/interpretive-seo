@@ -1,0 +1,82 @@
+{
+  "id": "foundations",
+  "kind": "guide",
+  "group": "foundations",
+  "related": [
+    "entities",
+    "dual-web",
+    "applications"
+  ],
+  "en": {
+    "route": "/seo-foundations/",
+    "title": "SEO foundations",
+    "summary": "Can a reader reach the current source and read the condition that qualifies an offer? Check the response, rendered content, links and page quality before drawing conclusions about its use.",
+    "sections": [
+      {
+        "heading": "Access, crawling and indexing",
+        "paragraphs": [
+          "Request the actual URL and read its final document. A 200 response can contain a navigation shell, a refresh or a generic home page. Compare the title, language and defining passage. Then inspect what is readable without interaction and what the rendered interface adds.",
+          "An HTTP access documents an exchange. Indexing is a separate decision inside a particular search service. Retrieval for a specific question requires its own evidence. The Robots Exclusion Protocol describes crawler access preferences. Protected material requires access control."
+        ],
+        "sources": [
+          "pages",
+          "robots",
+          "google"
+        ]
+      },
+      {
+        "heading": "Architecture and internal links",
+        "paragraphs": [
+          "A product-family page can lead to individual models, eligibility conditions and service evidence. Name each destination for the reader’s question. Follow the same path from a search landing page. A PDF or table that only an editor can find is a weak place to keep a critical exclusion."
+        ]
+      },
+      {
+        "heading": "Quality, accessibility and maintenance",
+        "paragraphs": [
+          "Put dates and limitations beside material claims. Where a selector reveals an exception, make the same information available in initial HTML and check it with a keyboard and at a narrow width. Verify that a slow or failed enhancement leaves a usable document. A faster page still needs an accurate offer."
+        ],
+        "sources": [
+          "helpful",
+          "wcag"
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  },
+  "fr": {
+    "route": "/fr/fondations-seo/",
+    "title": "Les fondations du SEO",
+    "summary": "Le lecteur peut-il atteindre la source en vigueur et lire la condition qui délimite une offre ? Examinez la réponse HTTP, le contenu rendu, les liens et la qualité de la page avant d’en interpréter l’usage.",
+    "sections": [
+      {
+        "heading": "Accès, exploration et indexation",
+        "paragraphs": [
+          "Demandez l’adresse réelle et lisez le document final. Un statut 200 peut accompagner une interface vide, un rafraîchissement ou un accueil générique. Comparez le titre, la langue et le passage déterminant. Examinez ensuite ce qui est lisible sans interaction et ce que l’interface rend en plus.",
+          "Un accès HTTP documente un échange. L’indexation relève d’une décision propre à un moteur. La récupération pour une question précise demande une preuve distincte. Le protocole robots décrit les préférences d’exploration. Un document confidentiel exige un contrôle d’accès."
+        ],
+        "sources": [
+          "pages",
+          "robots",
+          "google"
+        ]
+      },
+      {
+        "heading": "Architecture et maillage",
+        "paragraphs": [
+          "La page d’une gamme peut mener aux modèles, aux conditions d’admissibilité et aux preuves à l’appui du service. Nommez chaque destination selon la question du lecteur. Reprenez le parcours depuis une page d’atterrissage. Une exclusion décisive enfouie dans un PDF difficile à trouver risque de disparaître des synthèses."
+        ]
+      },
+      {
+        "heading": "Qualité, accessibilité et entretien",
+        "paragraphs": [
+          "Placez les dates et les limites près des affirmations qu’elles qualifient. Si un sélecteur révèle une exception, rendez-la aussi disponible dans le HTML initial. Vérifiez la lecture au clavier, sur écran étroit et en cas d’échec du script. La rapidité d’affichage et l’exactitude de l’offre demandent des contrôles différents."
+        ],
+        "sources": [
+          "helpful",
+          "wcag"
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  }
+}

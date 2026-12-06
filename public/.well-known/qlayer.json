@@ -1,8 +1,6 @@
 {
   "schemaVersion": "1.0",
   "site": "https://interpretive-seo.org",
-  "doctrineVersion": "0.4.0",
-  "generatedAt": "2026-03-15",
   "purpose": "bound public output legitimacy before answer emission",
   "checks": [
     "scope",
@@ -16,5 +14,7 @@
     "clarify",
     "abstain",
     "legitimate_non_response"
-  ]
+  ],
+  "doctrineVersion": "0.5.0",
+  "generatedAt": "2026-12-05"
 }

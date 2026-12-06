@@ -1,0 +1,50 @@
+{
+  "id": "plausibility",
+  "kind": "guide",
+  "group": "governance",
+  "related": [
+    "entities",
+    "legitimacy",
+    "demo"
+  ],
+  "en": {
+    "route": "/anti-plausibility/",
+    "title": "Handling plausible but unsupported claims",
+    "summary": "A detail can sound typical of a business and still lack support. Record the evidence status before turning that detail into a statement about the business.",
+    "sections": [
+      {
+        "heading": "Keep four outcomes available",
+        "paragraphs": [
+          "A specification can support an included report or contradict an included translation. A missing accreditation record leaves certification unknown. A delivery term for a physical parcel is inapplicable to a document review. Keeping these outcomes separate prevents a blank field from being read as approval."
+        ]
+      },
+      {
+        "heading": "Keep the missing fact visible",
+        "paragraphs": [
+          "Name the unknown and the document needed to resolve it. Similar providers or fluent wording do not supply missing evidence. Preserve the uncertainty in summaries and exports so a downstream reader can see it."
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  },
+  "fr": {
+    "route": "/fr/anti-plausibilite/",
+    "title": "Traiter une affirmation plausible sans preuve",
+    "summary": "Un détail peut sembler habituel dans un métier et manquer de preuve pour l’entreprise visée. Qualifiez son statut avant de le transformer en fait.",
+    "sections": [
+      {
+        "heading": "Garder quatre issues possibles",
+        "paragraphs": [
+          "Une fiche peut étayer la remise d’un rapport ou contredire l’inclusion d’une traduction. Une certification sans pièce demeure inconnue. Une condition de livraison d’un colis est sans objet pour une analyse documentaire. Ces statuts évitent d’interpréter un champ vide comme une autorisation."
+        ]
+      },
+      {
+        "heading": "Rendre la lacune visible",
+        "paragraphs": [
+          "Nommez l’information inconnue et le document nécessaire pour la résoudre. Une ressemblance avec d’autres prestataires ou une formulation convaincante ne fournit pas la pièce manquante. Conservez l’incertitude dans les résumés et les exports pour les lecteurs suivants."
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  }
+}

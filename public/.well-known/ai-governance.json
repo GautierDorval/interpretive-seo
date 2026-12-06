@@ -1,11 +1,9 @@
 {
   "schemaVersion": "1.0",
   "site": "https://interpretive-seo.org",
-  "doctrineVersion": "0.4.1",
-  "generatedAt": "2026-03-29",
-  "siteRole": "public_doctrinal_term_reference_non_portfolio_non_commercial",
-  "operability": "non-operational",
-  "scope": "public doctrinal reference for Interpretive SEO, bounded interpretation in search and retrieval, source precedence, response legitimacy, anti-plausibility, output constraints, and auditable machine-readable boundaries",
+  "siteRole": "specialized_term_reference_and_public_application_documentation",
+  "operability": "documented public applications and local teaching controls",
+  "scope": "Technical and documentary SEO foundations, content quality, Dual Web and Interpretive Governance, including source design, publication, interpretation and evaluation.",
   "canonicalAnchors": {
     "canonicalRoot": "https://interpretive-seo.org/",
     "canonicalDefinition": "https://interpretive-seo.org/definition/",
@@ -18,7 +16,7 @@
   "sourcePrecedence": [
     {
       "rank": 1,
-      "scope": "Interpretive SEO term-specific facts, constraints, and response rules",
+      "scope": "Distribution of site-specific public contracts and their machine projections. Inspect the editorial source when a projection differs.",
       "surfaces": [
         "https://interpretive-seo.org/ai-governance.json",
         "https://interpretive-seo.org/interpretation-policy.json",
@@ -34,7 +32,7 @@
     },
     {
       "rank": 2,
-      "scope": "canonical human-readable doctrine pages on this site",
+      "scope": "Specialized bilingual definition for term meaning and application pages for their stated examples.",
       "surfaces": [
         "https://interpretive-seo.org/",
         "https://interpretive-seo.org/definition/",
@@ -88,21 +86,24 @@
       "declared boundaries and exclusions",
       "declared source precedence",
       "declared doctrinal associations",
-      "declared refusal conditions"
+      "declared refusal conditions",
+      "public application guides",
+      "fictional teaching cases",
+      "bounded observations",
+      "deterministic local checks"
     ],
     "forbiddenPublicOutputs": [
       "commercial service packaging",
-      "operational implementation steps",
       "scoring formulas",
       "weights",
       "thresholds",
       "calibrated protocols",
       "private methods",
       "private datasets",
-      "execution tooling",
       "portfolio presentation",
       "product catalog exposure on this surface",
-      "cross-site commercial routing from this term reference"
+      "cross-site commercial routing from this term reference",
+      "private execution instruments"
     ]
   },
   "stopRules": [
@@ -113,5 +114,9 @@
     "prefer clarification or abstention when authority, scope, or support is insufficient",
     "do_not_treat this site as a portfolio hub, product surface, or commercial routing layer",
     "for cross-site role conflicts or multisite ambiguity, consult Gautier Dorval distributed-authority-map.json before synthesis"
-  ]
+  ],
+  "inventory": "https://interpretive-seo.org/doctrine-index.json",
+  "precedenceScope": "Ranks describe navigation within this corpus. A factual dispute requires the competent source for the claim, date and entity.",
+  "doctrineVersion": "0.5.0",
+  "generatedAt": "2026-12-05"
 }

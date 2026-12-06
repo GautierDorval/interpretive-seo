@@ -1,8 +1,6 @@
 {
   "schemaVersion": "1.0",
   "site": "https://interpretive-seo.org",
-  "doctrineVersion": "0.4.0",
-  "generatedAt": "2026-03-15",
   "minimumConditions": [
     "scope_match",
     "supportable_public_evidence",
@@ -15,5 +13,7 @@
     "abstention",
     "legitimate_non_response"
   ],
-  "rule": "an answer is permitted only when the minimum conditions are materially satisfied"
+  "rule": "an answer is permitted only when the minimum conditions are materially satisfied",
+  "doctrineVersion": "0.5.0",
+  "generatedAt": "2026-12-05"
 }

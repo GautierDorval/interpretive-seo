@@ -1,0 +1,58 @@
+{
+  "id": "legitimacy",
+  "kind": "guide",
+  "group": "governance",
+  "related": [
+    "precedence",
+    "plausibility",
+    "observations"
+  ],
+  "en": {
+    "route": "/response-legitimacy/",
+    "title": "Response legitimacy",
+    "summary": "What part of a question can the available source support? Tie the answer to an object, scope, competent source and applicable conditions.",
+    "sections": [
+      {
+        "heading": "Separate questions inside a request",
+        "paragraphs": [
+          "“Can you review and translate my catalog?” contains two requests. The fictional offer supports a review in French, subject to access and the page cap. It explicitly excludes translation. Address each clause and ask about the page count if it is missing."
+        ]
+      },
+      {
+        "heading": "From a declaration to an observation",
+        "paragraphs": [
+          "The Q-Layer reference describes conditions for a response. An implementation may check specified inputs locally. Testing an implementation establishes its behaviour on those inputs. A statement about a third-party model needs a retained answer, date, question and source."
+        ],
+        "sources": [
+          "qlayer",
+          "runtime"
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  },
+  "fr": {
+    "route": "/fr/legitimite-de-reponse/",
+    "title": "Légitimité de réponse",
+    "summary": "Quelle partie d’une demande les sources permettent-elles de traiter ? Rattachez la réponse à un objet, à une portée, à une source compétente et aux conditions applicables.",
+    "sections": [
+      {
+        "heading": "Décomposer une demande",
+        "paragraphs": [
+          "« Pouvez-vous examiner et traduire mon catalogue ? » contient deux demandes. L’offre fictive permet un examen en français sous réserve d’accès et du maximum de pages. Elle exclut expressément la traduction. Traitez les deux volets et demandez le nombre de pages s’il manque."
+        ]
+      },
+      {
+        "heading": "De la déclaration à l’observation",
+        "paragraphs": [
+          "La référence publique du Q-Layer décrit les conditions de réponse. Une implémentation peut vérifier certaines entrées localement. Son essai établit son comportement sur ces entrées. Décrire un modèle tiers exige une réponse conservée, une date, la question posée et sa provenance."
+        ],
+        "sources": [
+          "qlayer",
+          "runtime"
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  }
+}

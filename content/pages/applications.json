@@ -1,0 +1,70 @@
+{
+  "id": "applications",
+  "kind": "guide",
+  "group": "applications",
+  "related": [
+    "demo",
+    "observations",
+    "entities"
+  ],
+  "en": {
+    "route": "/applications/",
+    "title": "Applications and evaluation",
+    "summary": "Choose an intervention from the specific failure you can describe. A useful case record connects a question, a document, an intervention, an observable outcome and the limits of that outcome.",
+    "sections": [
+      {
+        "heading": "The offer is assigned to the wrong entity",
+        "paragraphs": [
+          "Constructed case. A directory uses the parent company’s logo for a subsidiary’s service. Compare the name, provider identifier and area of service on the two pages. Repair the attribution and check the emitted HTML and graph. That establishes the corrected association on your site. A later answer would be a separate observation."
+        ]
+      },
+      {
+        "heading": "The source is cited but its exception is missing",
+        "paragraphs": [
+          "Constructed case. A summary cites a catalog review and promises implementation. Locate the exclusion in the cited edition, check its visibility and record exactly what the summary omitted. Put the boundary next to the deliverables and follow it into each projection. A citation count would miss the error entirely."
+        ]
+      },
+      {
+        "heading": "Record one question per measure",
+        "paragraphs": [
+          "Access can use a dated request. Indexing requires evidence from the index concerned. A visibility measure specifies a query population and sampling window. Fidelity compares individual claims against their sources. A commercial effect needs a defined outcome and treatment of other causes. Publish the denominator and unknowns for each measure."
+        ],
+        "sources": [
+          "martinez",
+          "bing"
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  },
+  "fr": {
+    "route": "/fr/applications/",
+    "title": "Applications et évaluation",
+    "summary": "Choisissez l’intervention selon le défaut que vous pouvez décrire. Un dossier exploitable relie une question, une pièce documentaire, une intervention, un résultat observable et les limites de ce résultat.",
+    "sections": [
+      {
+        "heading": "Une offre attribuée à la mauvaise entité",
+        "paragraphs": [
+          "Cas construit. Un annuaire reprend le logo de la société mère pour présenter un service de sa filiale. Comparez le nom, l’identifiant du fournisseur et la zone desservie sur les deux pages. Corrigez l’attribution puis contrôlez le HTML et le graphe produits. Cela établit l’association publiée sur le site. Une réponse ultérieure demanderait une observation distincte."
+        ]
+      },
+      {
+        "heading": "Une citation perd son exception",
+        "paragraphs": [
+          "Cas construit. Une synthèse cite un diagnostic de catalogue et promet sa mise en œuvre. Retrouvez l’exclusion dans l’édition citée, vérifiez sa visibilité et notez ce que la synthèse a omis. Rapprochez cette limite des livrables et suivez-la dans les projections. Un décompte des citations laisserait passer cette erreur."
+        ]
+      },
+      {
+        "heading": "Associer une question à chaque mesure",
+        "paragraphs": [
+          "Un accès se documente par une requête datée. L’indexation exige une pièce issue de l’index concerné. Une mesure de visibilité précise ses requêtes et sa fenêtre d’échantillonnage. La fidélité compare des affirmations avec leurs sources. Un effet commercial demande un résultat défini et la prise en compte des autres causes possibles. Publiez le dénominateur et les inconnues de chaque mesure."
+        ],
+        "sources": [
+          "martinez",
+          "bing"
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "references",
+  "kind": "references",
+  "group": "references",
+  "related": [
+    "versions",
+    "comparison",
+    "observations"
+  ],
+  "en": {
+    "route": "/references/",
+    "title": "References and editions",
+    "summary": "Choose the source according to the question. An edition establishes what its author published. An archived observation can support a bounded empirical statement. A provider documents its own product.",
+    "sections": [],
+    "modified": "2026-12-05"
+  },
+  "fr": {
+    "route": "/fr/references/",
+    "title": "Références et éditions",
+    "summary": "Choisissez la source selon la question. Une édition fixe ce que son auteur a publié. Une observation archivée peut étayer un constat circonscrit. Un fournisseur documente son propre produit.",
+    "sections": [],
+    "modified": "2026-12-05"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "governance",
+  "kind": "guide",
+  "group": "governance",
+  "related": [
+    "precedence",
+    "legitimacy",
+    "constraints"
+  ],
+  "en": {
+    "route": "/interpretive-governance/",
+    "title": "Interpretive Governance in SEO",
+    "summary": "The decision about who can support a claim begins while a source is being written. It affects the evidence to keep, the conditions to publish and the conclusions a reader can draw.",
+    "sections": [
+      {
+        "heading": "Start with the type of claim",
+        "paragraphs": [
+          "An organization defines the boundaries of its offer. A platform documents its own requirements. An independent test can challenge a performance claim. For a historical claim, select the edition in force at the time. Applying those distinctions to source design helps editors notice when a statement lacks evidence."
+        ],
+        "sources": [
+          "parent"
+        ]
+      },
+      {
+        "heading": "When the question exceeds the source",
+        "paragraphs": [
+          "A service document can confirm that a report is included and leave certification unknown. An editor can publish both facts. A local interface can return a clarification when asked to certify. An outside system’s answer remains an open observation until it has been collected with its context."
+        ]
+      },
+      {
+        "heading": "External Authority Control",
+        "paragraphs": [
+          "External Authority Control (EAC) concerns the authority relevant to an external claim. Use the author’s specialized definition when interpreting the term. The monograph also uses EAC in a different French context for Ensemble Audit Convergent. Identify the expansion and source when discussing either object."
+        ],
+        "sources": [
+          "eac-en",
+          "monograph"
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  },
+  "fr": {
+    "route": "/fr/gouvernance-interpretative/",
+    "title": "La gouvernance interprétative appliquée au SEO",
+    "summary": "La compétence pour soutenir une affirmation se décide dès la rédaction de sa source. Elle détermine les preuves à conserver, les conditions à publier et les conclusions accessibles au lecteur.",
+    "sections": [
+      {
+        "heading": "Partir du type d’affirmation",
+        "paragraphs": [
+          "Une organisation définit la portée de son offre. Une plateforme documente ses propres exigences. Un essai indépendant peut contester un résultat allégué. Pour une affirmation historique, choisissez l’édition en vigueur à la période visée. Ces distinctions révèlent dès la conception les affirmations privées de preuve."
+        ],
+        "sources": [
+          "parent"
+        ]
+      },
+      {
+        "heading": "Quand la demande dépasse la source",
+        "paragraphs": [
+          "Une fiche peut établir qu’un rapport est inclus et laisser inconnue une certification. La rédaction peut publier ces deux statuts. Une interface locale peut demander une précision au sujet de la certification. Celui qui veut décrire la réponse d’un système tiers doit conserver cette réponse avec son contexte."
+        ]
+      },
+      {
+        "heading": "External Authority Control",
+        "paragraphs": [
+          "External Authority Control (EAC) concerne l’autorité pertinente pour une affirmation externe. Sa définition spécialisée précise le terme. Dans un autre contexte, la monographie utilise aussi EAC pour l’Ensemble Audit Convergent. Indiquez le développement du sigle et la source lorsqu’il peut y avoir ambiguïté."
+        ],
+        "sources": [
+          "eac-fr",
+          "monograph"
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  }
+}

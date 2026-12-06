@@ -1,0 +1,62 @@
+{
+  "id": "entities",
+  "kind": "guide",
+  "group": "entities",
+  "related": [
+    "demo",
+    "precedence",
+    "applications"
+  ],
+  "en": {
+    "route": "/content-and-entities/",
+    "title": "Content and entities",
+    "summary": "A reader needs to identify the provider, the specific offer and the conditions in force. Build a record that can answer those questions even when a description is excerpted.",
+    "sections": [
+      {
+        "heading": "Draw the boundary around the object",
+        "paragraphs": [
+          "Give the company, the offer and its supporting document distinct identifiers. A partner can contribute evidence about a test without becoming the provider. An office address establishes a location. A service area needs a separate statement. Related names alone establish neither connection."
+        ]
+      },
+      {
+        "heading": "Preserve the qualifiers",
+        "paragraphs": [
+          "For each material claim, keep its subject, value, unit, condition, exclusion, source and effective version together. “Up to 30 pages in French” changes meaning if a heading shortens it to “30 pages in any language”. State who updates the record and which projections must be rebuilt after an amendment."
+        ]
+      },
+      {
+        "heading": "Resolve a stale description",
+        "paragraphs": [
+          "If an old article lists translation, identify the offer and period it described. Keep the dated article identifiable and link its reader to the current scope. Correct current navigation and summaries at their source. Record which assertion changed so that a later comparison can distinguish a new offer from a former error."
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  },
+  "fr": {
+    "route": "/fr/contenus-et-entites/",
+    "title": "Contenus et entités",
+    "summary": "Qui fournit la prestation, sur quoi porte-t-elle et quelles conditions sont en vigueur ? Une fiche bien construite permet de répondre même après extraction d’un passage.",
+    "sections": [
+      {
+        "heading": "Délimiter l’objet décrit",
+        "paragraphs": [
+          "Donnez des identifiants distincts à l’entreprise, à l’offre et à sa fiche. Un partenaire peut documenter un essai sans devenir fournisseur. Une adresse établit un emplacement. Une zone desservie demande une déclaration propre. La ressemblance entre des noms suffit rarement à établir le lien."
+        ]
+      },
+      {
+        "heading": "Conserver les conditions",
+        "paragraphs": [
+          "Gardez ensemble le sujet, la valeur, l’unité, la condition, l’exclusion, la source et la version de chaque affirmation déterminante. « Jusqu’à 30 pages en français » change de sens si un titre promet « 30 pages dans toute langue ». Désignez le responsable du document et les représentations à régénérer lors d’une modification."
+        ]
+      },
+      {
+        "heading": "Traiter une description périmée",
+        "paragraphs": [
+          "Si un ancien article inclut la traduction, identifiez l’offre et la période qu’il décrivait. Conservez cet article daté avec un renvoi vers la portée actuelle. Corrigez à la source les résumés et les liens courants. Une trace de la modification permettra de distinguer une nouvelle prestation d’une erreur ancienne."
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  }
+}

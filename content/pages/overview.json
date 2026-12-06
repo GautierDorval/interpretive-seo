@@ -1,0 +1,72 @@
+{
+  "id": "overview",
+  "kind": "guide",
+  "group": "overview",
+  "related": [
+    "definition",
+    "foundations",
+    "comparison"
+  ],
+  "en": {
+    "route": "/overview/",
+    "title": "Understanding the framework",
+    "summary": "A search result can lead to the right business while the accompanying answer assigns it the wrong service. Start by identifying the claim a reader should be able to make.",
+    "sections": [
+      {
+        "heading": "Read the site as a set of claims",
+        "paragraphs": [
+          "Imagine a catalog specialist who reviews descriptions in French. An introduction says the team “supports multilingual catalogs”. A service page promises a French review. A reader can reasonably ask whether translation is included. The useful first step is to identify the ambiguity and locate the document entitled to resolve it."
+        ]
+      },
+      {
+        "heading": "How the responsibilities connect",
+        "paragraphs": [
+          "Crawling and usable HTML put documents within reach. Entity descriptions connect an offer to its provider. A structured representation carries its conditions into another interface. Source governance tells the publisher which version to maintain and a reader how to handle a conflict. These relationships can work in either direction during an investigation."
+        ]
+      },
+      {
+        "heading": "Where the other references fit",
+        "paragraphs": [
+          "Interpretive Governance supplies the parent framework. The SSA-E + A2 + Dual Web edition documents its own components and their maturity. This site applies those references to SEO. Public observations belong to the datasets that recorded them. The relationship between these works gives each a specific job."
+        ],
+        "sources": [
+          "parent",
+          "doctrine",
+          "study"
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  },
+  "fr": {
+    "route": "/fr/comprendre/",
+    "title": "Comprendre le cadre",
+    "summary": "Un résultat de recherche peut conduire à la bonne entreprise et lui attribuer le mauvais service. Commencez par énoncer ce que le lecteur devrait pouvoir affirmer à partir de la page.",
+    "sections": [
+      {
+        "heading": "Lire le site comme un ensemble d’affirmations",
+        "paragraphs": [
+          "Une spécialiste examine les descriptions françaises d’un catalogue. Sa présentation mentionne un accompagnement des catalogues multilingues. Sa fiche de service prévoit une révision en français. La traduction est-elle incluse ? La première intervention consiste à repérer l’ambiguïté et à identifier le document compétent pour la résoudre."
+        ]
+      },
+      {
+        "heading": "Relier les responsabilités",
+        "paragraphs": [
+          "L’exploration et un HTML utilisable donnent accès aux documents. Les descriptions d’entités relient la prestation à son fournisseur. Une représentation structurée transporte les conditions vers une autre interface. La gouvernance désigne la version à entretenir et donne un traitement aux conflits. Une enquête peut emprunter ces relations dans les deux sens."
+        ]
+      },
+      {
+        "heading": "Situer les références",
+        "paragraphs": [
+          "La gouvernance interprétative fournit le cadre parent. L’édition SSA-E + A2 + Dual Web décrit ses composantes et leur maturité. Ce site documente leur application au SEO. Les observations publiques relèvent des jeux de données qui les ont conservées. Chaque renvoi correspond donc à une compétence précise."
+        ],
+        "sources": [
+          "parent",
+          "doctrine",
+          "study"
+        ]
+      }
+    ],
+    "modified": "2026-12-05"
+  }
+}

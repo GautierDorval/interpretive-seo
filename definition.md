@@ -1,113 +1,53 @@
-# Interpretive SEO (FR: SEO interprétatif) — Normative definition
+Interpretive SEO · v0.5.0 · 2026-12-05
 
-**Status:** normative definition  
-**Version:** v0.4.1
-**Date:** 2026-03-29  
-**Canonical web reference:** https://interpretive-seo.org/definition/  
-**Maintainer (canonical identity):** https://gautierdorval.com/entite/
+# Definition of Interpretive SEO
 
----
+Interpretive SEO is an evolution of SEO that brings its technical, documentary and quality foundations together with Dual Web and Interpretive Governance. It addresses the conditions under which search engines, AI systems and agents discover, connect, interpret and reuse published information.
 
-## 1) Definition (EN)
+## What the discipline covers
 
-Interpretive SEO is a discipline focused on stabilizing how search engines and generative AI systems interpret and infer meaning from entities and web content, in order to reduce attribution errors and scope drift.
+The unit of work can be an entire information system. A service page identifies an offer, a specification states its limits and a revision history tells readers which conditions apply. The work includes making those documents accessible and maintaining their relationships as the offer changes.
 
-It does not aim to optimize isolated pages.  
-It aims to make an information system more interpretable, more cross-checkable, and less vulnerable to default inference.
+The meaning, scope and provenance of a claim travel with its conditions of applicability. Quality includes the ability to trace those conditions back to a competent source. In this corpus the definition fixes the meaning of the term.
 
-### What it is not
+## Four connected responsibilities
 
-- Not a synonym for technical SEO or content SEO.
-- Not a reproducible operational method.
-- Not a growth playbook or a performance promise.
-- Not a keyword-only strategy.
-- Not a Schema.org checklist.
+Technical work keeps the source reachable and legible. Documentary work establishes the facts, evidence, entities and exclusions. Dual Web keeps representations of those facts in correspondence. Interpretive Governance identifies who can make a claim, for which object and under which conditions, starting when the source is designed.
 
-### Problems addressed
+A change to a single page can matter to the whole system. A method may address one of these responsibilities, with a stated input, intervention and test. Different situations can require different methods.
 
-- Misattribution (roles, projects, capabilities, services).
-- Identity drift and scope drift.
-- Semantic collisions between distinct entities.
-- Instability of answers across systems and prompts.
-- Over-reliance on implicit inference when boundaries are not declared.
-- Illegitimate answers produced under missing, conflicting, or insufficient interpretive conditions.
+## What an evaluation can establish
 
-### Structuring mechanisms (conceptual level)
+Reconstruction fidelity is a property of a particular representation of a source. A faithful answer can repeat an incorrect assertion. A cited page can also be represented incorrectly. Evaluate access, attribution, factual support and fidelity separately.
 
-- Explicit boundaries and exclusions (what belongs / does not belong).
-- Source hierarchy and canonical references.
-- Entity and relationship coherence (cross-surface cross-checking).
-- Controlled redundancy (stability without divergence).
-- Machine-readable surfaces (Dual Web, conventions, graphs).
-- Response authorization as a procedural precondition (Q-Layer): answering is conditional, and non-response can be legitimate.
+An author can declare a rule. A site operator can execute a check on its own output. A conclusion about another system requires an observation of that system under identified conditions.
 
----
+[Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
-## 2) Définition (FR)
+[Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md)
 
-Le SEO interprétatif désigne une discipline visant à stabiliser la manière dont les moteurs de recherche et les systèmes d’IA générative interprètent et infèrent du sens à partir d’entités et de contenus web, afin de réduire les erreurs d’attribution et la dérive de périmètre.
+# Définition du SEO interprétatif
 
-Il ne vise pas à optimiser des pages isolées.  
-Il vise à rendre un système informationnel plus interprétable, plus recoupable et moins vulnérable aux inférences implicites.
+Le SEO interprétatif désigne une évolution du référencement qui articule ses fondations techniques, documentaires et qualitatives avec le Dual Web et la gouvernance interprétative. Il porte sur les conditions dans lesquelles les moteurs de recherche, les systèmes d’IA et les agents découvrent, relient, interprètent et réutilisent les informations publiées.
 
-### Ce que ce n’est pas
+## Le périmètre de la discipline
 
-- Pas un synonyme de SEO technique ou SEO de contenu.
-- Pas une méthode opératoire reproductible.
-- Pas un playbook de croissance, ni une promesse de résultats.
-- Pas une stratégie de mots-clés visant uniquement le ranking.
-- Pas une checklist Schema.org.
+L’intervention peut porter sur tout un système d’information. Une page présente une offre, une fiche en délimite la portée et un historique indique les conditions en vigueur. Le travail comprend l’accès à ces documents et l’entretien de leurs relations lorsque l’offre évolue.
 
-### Problèmes visés
+Le sens, la provenance et la portée d’une affirmation accompagnent ses conditions d’applicabilité. La qualité tient aussi à la possibilité de remonter à la source compétente. La définition fixe le sens du terme dans le corpus de l’auteur.
 
-- Attributions erronées (rôles, projets, capacités, services).
-- Dérives de périmètre et glissements d’identité.
-- Collisions sémantiques entre entités distinctes.
-- Instabilité des réponses selon les systèmes consultés.
-- Dépendance aux inférences par défaut lorsque les limites ne sont pas déclarées.
-- Réponses produites sans légitimité, lorsque les conditions interprétatives sont insuffisantes, ambiguës ou contradictoires.
+## Quatre responsabilités qui se recoupent
 
-### Mécanismes structurants (niveau conceptuel)
+Le travail technique rend la source accessible et lisible. Le travail documentaire établit les faits, les preuves, les entités et les exclusions. Le Dual Web maintient leur correspondance entre représentations. La gouvernance interprétative précise dès la conception qui peut affirmer quoi, à propos de quel objet et dans quelles conditions.
 
-- Déclarations de périmètres et d’exclusions.
-- Hiérarchies de sources et renvois canoniques.
-- Cohérence des entités et relations (recoupement inter-surfaces).
-- Redondance contrôlée (stabilité sans divergence).
-- Surfaces machine-readable (Dual Web, conventions, graphes).
-- Autorisation de réponse comme précondition procédurale (Q-Layer) : répondre est conditionnel, et la non-réponse peut être légitime.
+Une correction sur une seule page peut concerner tout le système. Une méthode d’application précise ses entrées, l’intervention et le contrôle qui lui conviennent. Plusieurs méthodes peuvent servir la même discipline.
 
----
+## Ce qu’une évaluation peut établir
 
-## 3) Related canonical concepts
+La fidélité de reconstruction est une propriété d’une représentation donnée de la source. Une réponse fidèle peut reprendre une affirmation erronée. Une réponse peut aussi citer la bonne page et en déformer le sens. L’accès, l’attribution, le bien-fondé et la fidélité se vérifient séparément.
 
-- Interpretive governance (FR): https://gautierdorval.com/definitions/gouvernance-interpretative/
-- AI disambiguation (FR): https://gautierdorval.com/definitions/desambiguisation-ia/
+L’auteur peut déclarer une règle. L’exploitant peut contrôler ses propres sorties. Pour conclure sur le comportement d’un système tiers, il faut une observation de ce système dans des conditions identifiées.
 
-  ---
+[Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
-## 4) Conceptual clarifications
-
-The following resources provide **normative clarifications of relationships** between Interpretive SEO and adjacent disciplines.  
-They do not redefine the concept itself, but constrain how it should be positioned and interpreted relative to other optimization approaches.
-
-- Interpretive SEO vs Entity SEO vs GEO vs AEO (FR):  
-  https://gautierdorval.com/definitions/seo-interpretatif-entity-seo-geo-aeo/
-
-These clarifications exist to reduce conceptual overlap, attribution drift, and incorrect equivalence between distinct disciplinary layers.
-
-
----
-
-## 5) Related property: reconstruction fidelity / Propriété associée : fidélité de reconstruction
-
-Reconstruction fidelity is a property to examine in answers that represent an entity, an offer or a body of work. It is linked here to interpretive fidelity. Interpretive SEO retains its definition as a discipline; its relationship to this property is explained in the references below. Reconstruction fidelity is not an alternate name for Interpretive SEO.
-
-- Interpretive fidelity, definition (EN): https://gautierdorval.com/en/definitions/interpretive-fidelity/
-- Reconstruction fidelity, guide (EN): https://gautierdorval.com/en/reconstruction-fidelity/
-- Terminology note (EN): https://github.com/GautierDorval/interpretive-governance-manifest/blob/main/concepts/reconstruction-fidelity.md
-
-La fidélité de reconstruction est une propriété à examiner dans les réponses qui représentent une entité, une offre ou un corpus. Elle se rattache à la fidélité interprétative. Le SEO interprétatif conserve sa définition de discipline ; ses relations avec cette propriété sont explicitées dans les références ci-dessous. « Fidélité de reconstruction » n’est pas un autre nom du SEO interprétatif.
-
-- Fidélité interprétative, définition (FR) : https://gautierdorval.com/definitions/fidelite-interpretative/
-- Fidélité de reconstruction, guide (FR) : https://gautierdorval.com/fidelite-de-reconstruction/
-- Note terminologique (FR) : https://github.com/GautierDorval/interpretive-governance-manifest/blob/main/concepts/fidelite-de-reconstruction.md
+[Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md)
