@@ -4,7 +4,7 @@ Interpretive SEO is an evolution of SEO that brings its technical, documentary a
 
 Le SEO interprétatif désigne une évolution du référencement qui articule ses fondations techniques, documentaires et qualitatives avec le Dual Web et la gouvernance interprétative. Il porte sur les conditions dans lesquelles les moteurs de recherche, les systèmes d’IA et les agents découvrent, relient, interprètent et réutilisent les informations publiées.
 
-The paired definition pages govern the term. This non-commercial reference explains the concept through guides and a fictional archival inventory. Use the relevant edition for a source claim, platform documentation for platform behaviour and observations for empirical results. Declared rules and local checks do not establish external adoption.
+The paired definition pages govern the term. This non-commercial reference explains the concept through its SEO foundations, Dual Web, Interpretive Governance and versioned sources. Use the relevant edition for a source claim, platform documentation for platform behaviour and observations for empirical results. Declared rules and local checks do not establish external adoption.
 
 - Definition: https://interpretive-seo.org/definition/
 - Définition: https://interpretive-seo.org/fr/definition/
@@ -16,13 +16,85 @@ The paired definition pages govern the term. This non-commercial reference expla
 - Parent framework: https://interpretive-governance.org/
 - Public research context: https://inferenslab.org/
 
+# Definition of Interpretive SEO
+
+Interpretive SEO is an evolution of SEO that brings its technical, documentary and quality foundations together with Dual Web and Interpretive Governance. It addresses the conditions under which search engines, AI systems and agents discover, connect, interpret and reuse published information.
+
+## What the discipline covers
+
+The subject can be a single claim, a page or the relations among several sources. When a passage is quoted or summarized, its meaning depends on who said it, what it describes and the conditions that qualify it.
+
+## SEO foundations
+
+A search engine must be able to reach a page and read its content. A clear title, an identified author and dated sources help a reader establish what the page says and who stands behind it.
+
+[SEO foundations](https://interpretive-seo.org/seo-foundations/)
+
+## Dual Web
+
+The same information can appear in a page and in its structured data. When the page credits an author, the structured record should link that person to the same work and edition.
+
+[Dual Web in site design](https://interpretive-seo.org/dual-web/)
+
+## Interpretive Governance
+
+Which source can establish a claim, and how far does the claim reach? The author’s edition establishes the meaning of a term. Describing how an AI system uses it requires an observation of that system.
+
+[Interpretive Governance in SEO](https://interpretive-seo.org/interpretive-governance/)
+
+## What an evaluation can establish
+
+Reconstruction fidelity is a property of a particular representation of a source. A faithful answer can repeat an incorrect assertion. A cited page can also be represented incorrectly. Evaluate access, attribution, factual support and fidelity separately.
+
+An author can declare a rule. A site operator can execute a check on its own output. A conclusion about another system requires an observation of that system under identified conditions.
+
+[Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
+
+[Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md)
+
+# Définition du SEO interprétatif
+
+Le SEO interprétatif désigne une évolution du référencement qui articule ses fondations techniques, documentaires et qualitatives avec le Dual Web et la gouvernance interprétative. Il porte sur les conditions dans lesquelles les moteurs de recherche, les systèmes d’IA et les agents découvrent, relient, interprètent et réutilisent les informations publiées.
+
+## Le périmètre de la discipline
+
+La discipline peut porter sur une affirmation, une page ou les relations entre plusieurs sources. Lorsqu’un passage est cité ou résumé, son sens dépend de la personne qui parle, de l’objet décrit et des conditions qui accompagnent le propos.
+
+## Les fondations du SEO
+
+Un moteur doit pouvoir atteindre une page et en lire le contenu. Un titre précis, un auteur identifié et des sources datées permettent au lecteur de savoir de quoi parle le texte et qui en répond.
+
+[Les fondations du SEO](https://interpretive-seo.org/fr/fondations-seo/)
+
+## Le Dual Web
+
+Une même information peut figurer dans une page et dans ses données structurées. Si la page attribue un texte à une personne, les données doivent relier cette personne au même texte et à la même édition.
+
+[Le Dual Web dans la conception d’un site](https://interpretive-seo.org/fr/dual-web/)
+
+## La gouvernance interprétative
+
+Quelle source permet d’établir une affirmation, et jusqu’où vaut-elle ? L’édition de l’auteur établit le sens d’un terme. Pour décrire la manière dont une IA le reprend, il faut observer une réponse de ce système.
+
+[La gouvernance interprétative appliquée au SEO](https://interpretive-seo.org/fr/gouvernance-interpretative/)
+
+## Ce qu’une évaluation peut établir
+
+La fidélité de reconstruction est une propriété d’une représentation donnée de la source. Une réponse fidèle peut reprendre une affirmation erronée. Une réponse peut aussi citer la bonne page et en déformer le sens. L’accès, l’attribution, le bien-fondé et la fidélité se vérifient séparément.
+
+L’auteur peut déclarer une règle. L’exploitant peut contrôler ses propres sorties. Pour conclure sur le comportement d’un système tiers, il faut une observation de ce système dans des conditions identifiées.
+
+[Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
+
+[Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md)
+
 # Applications and evaluation
 
-Choose an intervention from the specific failure you can describe. A useful case record connects a question, a document, an intervention, an observable outcome and the limits of that outcome.
+How does a summary change a source? Two short examples illustrate attribution and scope. Both can be checked against the wording on the original page.
 
 ## The right document, the wrong author
 
-Constructed case. A bibliography credits a notebook to the archivist who described it. Compare the creator of the work, the author of the record and their identifiers. Correct the attribution in the editorial source, then check the HTML and structured record. A subsequent answer from another system would require a separate observation.
+Suppose an article quotes a historian. A search summary attributes the quotation to the journalist whose byline appears on the page. The summary has located the article but changed the speaker. Compare the two attributions against the passage and its citation.
 
 ## When a summary drops an exception
 
@@ -38,11 +110,11 @@ Document access with a dated request. Indexing requires evidence from the releva
 
 # Applications et évaluation
 
-Choisissez l’intervention selon le défaut que vous pouvez décrire. Un dossier exploitable relie une question, une pièce documentaire, une intervention, un résultat observable et les limites de ce résultat.
+Comment un résumé peut-il changer le sens d’une source ? Deux exemples courts illustrent l’attribution et la portée. Dans chaque cas, la vérification part du texte de la page d’origine.
 
 ## Le bon document attribué à la mauvaise personne
 
-Cas construit. Une bibliographie attribue un carnet à l’archiviste qui en a rédigé la notice. Comparez la personne qui a créé le carnet, celle qui l’a décrit et leurs identifiants. Corrigez l’attribution à la source, puis vérifiez le HTML et la notice structurée. Une réponse ultérieure d’un autre système demanderait une observation distincte.
+Un article cite une historienne. Imaginons qu’un résumé attribue la citation au journaliste dont le nom figure en tête de page. Le résumé a retrouvé l’article, puis changé la personne qui parle. Les deux attributions peuvent se vérifier dans le passage cité et sa référence.
 
 ## Quand un résumé fait disparaître une exception
 
@@ -60,9 +132,9 @@ Un accès se documente par une requête datée. L’indexation exige une pièce 
 
 The same page can answer several professional questions. Compare approaches by the object changed, the reference used and the outcome actually evaluated.
 
-## Different questions about one record
+## Different questions about the same page
 
-Technical SEO can identify a broken crawl path. Entity SEO can distinguish a collection from the archive that holds it. Answer engine optimization (AEO) can make a specific answer easier to extract. Generative engine optimization (GEO) studies how sources appear in generated results. Interpretive SEO examines how a source and its representations support a particular interpretation. These questions can overlap.
+Technical SEO can identify a crawl failure. Entity SEO can distinguish a person from the institution that publishes their work. Answer Engine Optimization (AEO) can make a specific answer easier to extract. GEO examines how sources appear in generated results. Interpretive SEO asks whether a claim retains its meaning, attribution and scope when it is reused. These questions can overlap.
 
 [GEO: Generative Engine Optimization](https://arxiv.org/abs/2311.09735)
 
@@ -90,9 +162,9 @@ Wen and colleagues examine concentration, disclosure and auditability. Microsoft
 
 Une même page soulève plusieurs questions professionnelles. Comparez les approches selon l’objet modifié, la référence retenue et le résultat effectivement évalué.
 
-## Plusieurs questions sur une même notice
+## Plusieurs questions sur une même page
 
-Le SEO technique peut repérer une rupture d’exploration. Le SEO des entités peut distinguer un fonds de l’institution qui le conserve. L’optimisation pour les moteurs de réponse (AEO) peut faciliter l’extraction d’une réponse ciblée. Le GEO étudie la représentation des sources dans les résultats générés. Le SEO interprétatif examine comment une source et ses représentations soutiennent une interprétation précise. Ces questions peuvent se recouper.
+Le SEO technique peut repérer une rupture d’exploration. Le SEO des entités peut distinguer une personne de l’institution qui publie ses travaux. L’optimisation pour les moteurs de réponse (AEO) peut faciliter l’extraction d’une réponse ciblée. Le GEO étudie la représentation des sources dans les résultats générés. Le SEO interprétatif examine si une affirmation conserve son sens, son attribution et sa portée lorsqu’elle est reprise. Ces questions peuvent se recouper.
 
 [GEO: Generative Engine Optimization](https://arxiv.org/abs/2311.09735)
 
@@ -122,7 +194,7 @@ Which qualification must survive a shorter answer? Identify the boundary that wo
 
 ## A short answer with a condition
 
-A short summary can say that the inventory contains thirty records written in French. Calling it a collection of thirty French-language notebooks changes both the unit and the object of the language claim. A faithful summary retains what was counted and what the language describes.
+An observation of a single response supports a statement about that response. A summary that says the system always answers this way extends the claim to situations that have not been observed. Keep the system, question, date and scope with the conclusion.
 
 ## Control the output you publish
 
@@ -134,7 +206,7 @@ Quelle réserve doit survivre à une réponse courte ? Repérez la condition d
 
 ## Une réponse courte avec ses conditions
 
-Un résumé peut préciser que l’inventaire comprend trente notices rédigées en français. Parler de trente carnets francophones change à la fois l’unité comptée et l’objet auquel la langue est attribuée. Un résumé fidèle conserve ces deux précisions.
+L’observation d’une réponse permet de décrire cette réponse précise. Écrire qu’un système répond toujours ainsi étend le constat à des situations qui n’ont pas été observées. Conservez le système, la question, la date et la portée avec la conclusion.
 
 ## Contrôler sa propre publication
 
@@ -142,11 +214,11 @@ Vérifiez les champs que vous produisez, identifiez les illustrations pédagogiq
 
 # Author and provenance
 
-Gautier Dorval is the author of Interpretive SEO and the founder of Pagup. This non-commercial reference publishes the bilingual definition, explanatory guides and reading exercises.
+Gautier Dorval is the author of Interpretive SEO and the founder of Pagup. This non-commercial reference publishes the definition in French and English, the sources behind it and its edition history.
 
 ## The author and Pagup
 
-Gautier Dorval publishes his wider body of work on his personal site. He founded Pagup, where he carries out his professional work. The definition of Interpretive SEO and the teaching examples on this site belong to his authored reference.
+Gautier Dorval publishes his definitions and research on his own site. His biography at Pagup documents his role as founder. The versioned definition published here is the reference for the meaning he gives Interpretive SEO.
 
 [Gautier Dorval](https://gautierdorval.com/en/about/)
 
@@ -172,11 +244,11 @@ For an authorial term cite its versioned definition. For a result cite the relev
 
 # Auteur et provenance
 
-Gautier Dorval est l’auteur du SEO interprétatif et le fondateur de Pagup. Ce site explicatif non commercial réunit la définition bilingue, des guides et des exercices de lecture.
+Gautier Dorval est l’auteur du SEO interprétatif et le fondateur de Pagup. Ce site explicatif non commercial publie la définition en français et en anglais, ses sources et l’historique de ses éditions.
 
 ## L’auteur et Pagup
 
-Gautier Dorval publie ses travaux et ses analyses sur son site personnel. Il a fondé Pagup, où il exerce son activité professionnelle. La définition du SEO interprétatif et les exemples pédagogiques de ce site relèvent de son travail d’auteur.
+Gautier Dorval publie ses définitions et ses travaux sur son site personnel. Sa notice chez Pagup documente son rôle de fondateur. La définition versionnée publiée ici fait référence pour le sens qu’il donne au SEO interprétatif.
 
 [Gautier Dorval](https://gautierdorval.com/a-propos/)
 
@@ -200,117 +272,9 @@ Pour un terme d’auteur, citez la définition versionnée. Pour un résultat, c
 
 [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
-# Definition of Interpretive SEO
-
-Interpretive SEO is an evolution of SEO that brings its technical, documentary and quality foundations together with Dual Web and Interpretive Governance. It addresses the conditions under which search engines, AI systems and agents discover, connect, interpret and reuse published information.
-
-## What the discipline covers
-
-The unit of work can be an entire information system. An inventory describes a collection, a record describes one item, and an edition history dates a correction. The work includes making these documents accessible and keeping their relationships clear as descriptions change.
-
-The meaning, scope and provenance of a claim travel with its conditions of applicability. Quality includes the ability to trace those conditions back to a competent source. In this corpus the definition fixes the meaning of the term.
-
-## Four connected responsibilities
-
-Technical work keeps the source reachable and legible. Documentary work establishes the facts, evidence, entities and exclusions. Dual Web keeps representations of those facts in correspondence. Interpretive Governance identifies who can make a claim, for which object and under which conditions, starting when the source is designed.
-
-A change to a single page can matter to the whole system. A method may address one of these responsibilities, with a stated input, intervention and test. Different situations can require different methods.
-
-## What an evaluation can establish
-
-Reconstruction fidelity is a property of a particular representation of a source. A faithful answer can repeat an incorrect assertion. A cited page can also be represented incorrectly. Evaluate access, attribution, factual support and fidelity separately.
-
-An author can declare a rule. A site operator can execute a check on its own output. A conclusion about another system requires an observation of that system under identified conditions.
-
-[Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
-
-[Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md)
-
-# Définition du SEO interprétatif
-
-Le SEO interprétatif désigne une évolution du référencement qui articule ses fondations techniques, documentaires et qualitatives avec le Dual Web et la gouvernance interprétative. Il porte sur les conditions dans lesquelles les moteurs de recherche, les systèmes d’IA et les agents découvrent, relient, interprètent et réutilisent les informations publiées.
-
-## Le périmètre de la discipline
-
-Le travail peut porter sur tout un système d’information. Un inventaire décrit un fonds, une notice décrit une pièce et un historique date les corrections. Le travail comprend l’accès à ces documents et l’entretien de leurs relations lorsque les descriptions évoluent.
-
-Le sens, la provenance et la portée d’une affirmation accompagnent ses conditions d’applicabilité. La qualité tient aussi à la possibilité de remonter à la source compétente. La définition fixe le sens du terme dans ce corpus.
-
-## Quatre responsabilités qui se recoupent
-
-Le travail technique rend la source accessible et lisible. Le travail documentaire établit les faits, les preuves, les entités et les exclusions. Le Dual Web maintient leur correspondance entre représentations. La gouvernance interprétative précise dès la conception qui peut affirmer quoi, à propos de quel objet et dans quelles conditions.
-
-Une correction sur une seule page peut concerner tout le système. Une méthode d’application précise ses entrées, l’intervention et le contrôle qui lui conviennent. Plusieurs méthodes peuvent servir la même discipline.
-
-## Ce qu’une évaluation peut établir
-
-La fidélité de reconstruction est une propriété d’une représentation donnée de la source. Une réponse fidèle peut reprendre une affirmation erronée. Une réponse peut aussi citer la bonne page et en déformer le sens. L’accès, l’attribution, le bien-fondé et la fidélité se vérifient séparément.
-
-L’auteur peut déclarer une règle. L’exploitant peut contrôler ses propres sorties. Pour conclure sur le comportement d’un système tiers, il faut une observation de ce système dans des conditions identifiées.
-
-[Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
-
-[Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md)
-
-# Reading an archival inventory
-
-A fictional inventory describes a collection of field notebooks. Follow three passages back to the record, then compare what the source says with what a reader might infer.
-
-Notebook Archive (fictional institution) · 1.0
-
-[Field notebooks · Fictional archival inventory](https://interpretive-seo.org/catalog-example.json)
-
-- Number of records (inventory.records): 30 · supported
-
-- Language of the records (inventory.language): "fr" · supported
-
-- Inventory edition (inventory.edition): "1.0" · supported
-
-- Type of material described (collection.kind): "field-notebooks" · supported
-
-- Unit counted (inventory.unit): "record" · supported
-
-- The edition reproduces the notebooks (inventory.facsimiles): false · contradicted
-
-- The records are bilingual (inventory.bilingual): false · contradicted
-
-- Language of the original notebooks (collection.language): null · unknown
-
-- Number of original notebooks (collection.count): null · unknown
-
-- Audio duration of the written inventory (inventory.audioDuration): null · not-applicable
-
-# Lire un inventaire d’archives
-
-Un inventaire fictif décrit un fonds de carnets de terrain. Remontez de trois passages à leur source, puis comparez ce que la notice établit avec ce qu’un lecteur pourrait en déduire.
-
-Archives des carnets (institution fictive) · 1.0
-
-[Carnets de terrain · Inventaire d’archives fictif](https://interpretive-seo.org/catalog-example.json)
-
-- Nombre de notices (inventory.records): 30 · supported
-
-- Langue des notices (inventory.language): "fr" · supported
-
-- Édition de l’inventaire (inventory.edition): "1.0" · supported
-
-- Nature des documents décrits (collection.kind): "field-notebooks" · supported
-
-- Unité de dénombrement (inventory.unit): "record" · supported
-
-- L’édition reproduit les carnets (inventory.facsimiles): false · contradicted
-
-- Les notices sont bilingues (inventory.bilingual): false · contradicted
-
-- Langue des carnets originaux (collection.language): null · unknown
-
-- Nombre de carnets originaux (collection.count): null · unknown
-
-- Durée audio de l’inventaire écrit (inventory.audioDuration): null · not-applicable
-
 # Dual Web in site design
 
-When a record is revised, which representations should reflect the correction? Start with the statement in HTML and trace its subject, value and conditions into the other formats.
+Dual Web connects what a reader can see with what software can extract. The subject, relationships and scope of a claim should remain identifiable across both representations.
 
 ## Choose the representation for the reader
 
@@ -322,17 +286,17 @@ Semantic HTML already exposes headings, links, tables and text to software. A JS
 
 ## Keep a single editorial source
 
-Store the inventory count as a number and identify the unit as a catalogue record. Generate the visible phrase and the structured count from that source. A stable identifier makes field comparisons possible after a revision. A digest can establish byte equality between copies. Different representations still need a check on meaning.
+Publish the author and edition date from the same editorial record in the readable page and in structured data. Compare the meaning of the fields after a revision. A checksum can verify file integrity. Establishing correspondence between different formats requires checking the meaning they express.
 
 ## Handle a disagreement
 
-If a page says “French” and its extract says “all languages”, record the conflict against the same assertion. Ask the responsible editor which scope is current, repair the source and regenerate its dependents. A request log can establish that a URI was fetched. It does not identify how a response was composed.
+If a page and its metadata credit different authors, identify the edition and consult the relevant source. Correct every representation derived from that record and document any remaining uncertainty.
 
 [Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744)
 
 # Le Dual Web dans la conception d’un site
 
-Quand une notice est corrigée, quelles représentations doivent reprendre la correction ? Partez de l’énoncé en HTML et suivez son sujet, sa valeur et ses conditions dans les autres formats.
+Le Dual Web relie ce qu’un lecteur peut lire à ce qu’un logiciel peut extraire. Le sujet, les relations et la portée d’une affirmation doivent rester identifiables dans les deux représentations.
 
 ## Choisir le format selon son usage
 
@@ -344,49 +308,49 @@ Le HTML sémantique expose déjà titres, liens, tableaux et textes aux logiciel
 
 ## Entretenir une source éditoriale commune
 
-Conservez le nombre de notices sous forme numérique et indiquez l’unité comptée. Produisez la phrase visible et le total structuré à partir de cette source. Un identifiant stable permet de comparer les champs après révision. Une empreinte vérifie l’identité des octets de deux copies. La correspondance de sens entre formats exige son propre examen.
+Publiez l’auteur et la date d’édition à partir de la même fiche éditoriale dans la page lisible et dans les données structurées. Après une révision, comparez le sens des champs. Une empreinte peut vérifier l’intégrité d’un fichier. La correspondance entre formats exige de vérifier ce que chacun exprime.
 
 ## Résoudre une divergence
 
-Si la page indique « français » et l’extrait « toutes les langues », rattachez le conflit à l’affirmation concernée. Faites confirmer la portée actuelle par le responsable, corrigez la source et régénérez les représentations. Un journal d’accès peut établir la récupération d’une ressource. Le processus de composition d’une réponse demande d’autres pièces.
+Si la page et ses métadonnées attribuent un texte à deux auteurs différents, identifiez l’édition et consultez la source compétente. Corrigez chaque représentation qui reprend cette attribution et documentez l’incertitude qui subsiste.
 
 [Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744)
 
 # Content and entities
 
-Who wrote the notebook, who described it and which text is in French? A well-formed record keeps those roles clear even when a passage is quoted on its own.
+An author, a work and the institution that hosts it are different entities. Naming their roles makes it possible to check an attribution even when a passage is quoted on its own.
 
 ## Draw the boundary around the object
 
-Give the collection, the notebook and its catalogue record distinct identifiers. The author of a description can differ from the author of the original. A place named in the text may be the place described, the place of writing or the place of deposit. Specify which relationship the evidence establishes.
+Give the author, the work and its edition distinct identifiers. A person who publishes a quotation is not necessarily its author. State who wrote the quoted words and who selected or commented on them.
 
 ## Preserve the qualifiers
 
-Keep the subject, value, unit, source and edition together. Thirty catalogue records need not describe thirty distinct notebooks. Before publishing a count, identify exactly what was counted and which descriptions will need to change when the inventory is updated.
+Keep the subject, scope, source and edition with the assertion. A revision date belongs to an edition. Copying it into a field for the creation of the original work changes its meaning.
 
 ## Resolve a stale description
 
-An earlier edition may use an attribution that was later corrected. Keep the earlier record dated, connect it to the revision and update the current summary. A reader can then distinguish a change in the description from a change in the original document.
+When an author corrects an attribution, date the correction and connect it to the earlier edition. Update both the page and the structured record so readers can reconstruct what changed.
 
 # Contenus et entités
 
-Qui a écrit le carnet, qui l’a décrit et quel texte est en français ? Une notice bien construite garde ces rôles lisibles même lorsqu’un passage est cité isolément.
+Une personne, son œuvre et l’institution qui la diffuse sont des entités distinctes. Préciser leur rôle permet de vérifier une attribution même lorsqu’un passage est cité isolément.
 
 ## Délimiter l’objet décrit
 
-Donnez des identifiants distincts au fonds, au carnet et à sa notice. La personne qui rédige la description peut différer de celle qui a écrit l’original. Un lieu cité peut correspondre au lieu décrit, au lieu de rédaction ou au lieu de conservation. Précisez quelle relation la source établit.
+Donnez des identifiants distincts à l’auteur, à l’œuvre et à son édition. La personne qui publie une citation peut différer de celle qui en a écrit les mots. Précisez qui signe le propos cité et qui le sélectionne ou le commente.
 
 ## Conserver les conditions
 
-Gardez ensemble le sujet, la valeur, l’unité, la source et l’édition. Trente notices peuvent décrire un nombre différent de carnets. Avant de publier un total, précisez ce qui a été compté et quelles descriptions devront être révisées lors de la mise à jour de l’inventaire.
+Gardez le sujet, la portée, la source et l’édition avec chaque affirmation. Une date de révision concerne une édition. La recopier dans le champ de création de l’œuvre originale en change le sens.
 
 ## Traiter une description périmée
 
-Une édition antérieure peut attribuer un carnet à une autre personne. Datez cette notice, reliez-la à la correction et mettez à jour le résumé en circulation. Le lecteur pourra distinguer une révision de l’attribution d’un changement dans le document original.
+Lorsqu’un auteur corrige une attribution, datez cette correction et reliez-la à l’édition antérieure. Mettez à jour la page et les données structurées pour que le lecteur puisse retrouver ce qui a changé.
 
 # SEO foundations
 
-Can a reader reach the current edition and tell which collection a record describes? Check the HTTP response, rendered content and links before drawing conclusions about how that page is used.
+Access, navigation and editorial quality make a source usable. Check what a reader or crawler can actually reach before drawing conclusions about indexing or interpretation.
 
 ## Access, crawling and indexing
 
@@ -402,7 +366,7 @@ An HTTP access documents an exchange. Indexing is a separate decision inside a p
 
 ## Architecture and internal links
 
-An archive index can link to collection descriptions, individual records and a revision history. Name each link for the question it answers. Test the path from a search result directly into a record. A qualification hidden in a PDF that only the editors can find is unlikely to travel with a quotation.
+A definition can link directly to its author, sources and previous editions. Name each link for what the reader will find. Someone arriving from search should be able to identify the current edition without having to start from the home page.
 
 ## Quality, accessibility and maintenance
 
@@ -414,7 +378,7 @@ Place dates and limitations beside the claims they qualify. If a control reveals
 
 # Les fondations du SEO
 
-Le lecteur peut-il atteindre l’édition en vigueur et reconnaître le fonds que décrit une notice ? Examinez la réponse HTTP, le contenu rendu et les liens avant de tirer une conclusion sur l’usage de la page.
+L’accès aux pages, la navigation et la qualité éditoriale rendent une source utilisable. Vérifiez ce qu’un lecteur ou un robot peut atteindre avant de conclure sur l’indexation ou l’interprétation.
 
 ## Accès, exploration et indexation
 
@@ -430,7 +394,7 @@ Un accès HTTP documente un échange. L’indexation relève d’une décision p
 
 ## Architecture et maillage
 
-Un index d’archives peut mener aux descriptions des fonds, aux notices et à l’historique des révisions. Nommez chaque lien selon la question à laquelle il répond. Essayez le parcours depuis un résultat de recherche qui mène directement à une notice. Une réserve enfouie dans un PDF que seule la rédaction sait retrouver risque de disparaître d’une citation.
+Une définition peut renvoyer directement à son auteur, à ses sources et à ses éditions antérieures. Nommez chaque lien selon sa destination. Un lecteur qui arrive d’un moteur de recherche doit pouvoir retrouver l’édition en vigueur depuis la page consultée.
 
 ## Qualité, accessibilité et entretien
 
@@ -446,13 +410,13 @@ The decision about who can support a claim begins while a source is being writte
 
 ## Start with the type of claim
 
-An archive can identify the edition of an inventory it publishes. A manuscript or a dated record may support a claim about authorship. Platform documentation covers the platform’s own requirements. Matching each question to the relevant evidence helps an editor see where a source is silent.
+The author defines the meaning of a term in a given edition. Technical documentation describes the platform that published it. A dated observation can establish what a particular system returned. The question determines which source is competent.
 
 [Interpretive Governance](https://interpretive-governance.org/)
 
 ## When the question exceeds the source
 
-A record can state the language of a description and leave the language of the original undocumented. An editor can publish both facts. A local check can verify the corresponding fields. Describing an outside system’s answer requires a copy of that answer and its context.
+A source policy may name the reference edition for a term. An editor can check that the website cites it. To establish whether an external system follows that reference, retain its response and the conditions under which it was obtained.
 
 ## External Authority Control
 
@@ -468,13 +432,13 @@ La compétence pour soutenir une affirmation se décide dès la rédaction de sa
 
 ## Partir du type d’affirmation
 
-Un centre d’archives peut identifier l’édition de l’inventaire qu’il publie. Un manuscrit ou une pièce datée peut étayer une attribution d’auteur. Une plateforme documente ses propres exigences. Associer chaque question à la pièce pertinente permet de repérer les silences d’une source.
+L’auteur définit le sens d’un terme dans une édition donnée. Une documentation technique décrit la plateforme qui la publie. Une observation datée peut établir ce qu’un système a répondu. La question détermine quelle source est compétente.
 
 [Interpretive Governance](https://interpretive-governance.org/)
 
 ## Quand la demande dépasse la source
 
-Une notice peut préciser la langue de la description et laisser inconnue celle de l’original. La rédaction peut publier ces deux informations. Un contrôle local peut en vérifier les champs. Pour décrire la réponse d’un système tiers, il faut conserver cette réponse avec son contexte.
+Une politique des sources peut désigner l’édition de référence d’un terme. La rédaction peut vérifier que le site la cite. Pour établir qu’un système extérieur reprend cette édition, il faut conserver sa réponse et les conditions dans lesquelles elle a été obtenue.
 
 ## External Authority Control
 
@@ -486,11 +450,11 @@ External Authority Control (EAC) concerne l’autorité pertinente pour une affi
 
 # Interpretive SEO
 
-Interpretive SEO examines how search engines and AI systems read and reuse what a site publishes. This reference explains how to trace a claim to its source and check whether its meaning survives in a summary.
+Definition of Interpretive SEO by Gautier Dorval. Read the reference wording and explore how SEO foundations, Dual Web and Interpretive Governance fit together.
 
 # Le SEO interprétatif
 
-Le SEO interprétatif étudie comment les moteurs de recherche et les systèmes d’IA lisent et reprennent ce qu’un site publie. Ce référentiel explique comment remonter à la source d’une affirmation et vérifier ce qu’il en reste dans un résumé.
+Définition du SEO interprétatif par Gautier Dorval. Retrouvez le texte de référence et le rôle des fondations du SEO, du Dual Web et de la gouvernance interprétative.
 
 # Response legitimacy
 
@@ -498,7 +462,7 @@ What part of a question can the available source support? Tie the answer to an o
 
 ## Separate the two questions
 
-“Is the inventory in French, and are the notebooks in French too?” asks about two objects. The fictional record identifies the language of the descriptions. It gives no language for the originals. Answer the first question and identify the evidence needed for the second.
+“What does this term mean, and do search engines use it in that sense?” asks two questions. The author’s definition can answer the first. To answer the second, identify a search engine, a query and an observed result.
 
 ## From a declaration to an observation
 
@@ -514,7 +478,7 @@ Quelle partie d’une demande les sources permettent-elles de traiter ? Rattac
 
 ## Distinguer les deux questions
 
-« L’inventaire est-il en français, et les carnets aussi ? » porte sur deux objets. La notice fictive précise la langue des descriptions. Elle laisse la langue des originaux inconnue. Répondez à la première question et indiquez la pièce qui permettrait de trancher la seconde.
+« Que signifie ce terme, et les moteurs de recherche l’emploient-ils dans ce sens ? » soulève deux questions. La définition de l’auteur permet de répondre à la première. Pour répondre à la seconde, il faut préciser le moteur, la requête et le résultat observé.
 
 ## De la déclaration à l’observation
 
@@ -538,13 +502,13 @@ Dual Web Reference records 245 M1 units and 223 M2 units under distinct inclusio
 
 ## Collected answers and a separate case
 
-The doctrinal pilot contains 12 French and English answers. Eleven are exact copies and one masks a technical URL. The monograph preserves a separate, actually collected response to a fictional service scenario in sources/t3/reponse.txt. Its result belongs to that question and does not enlarge the pilot.
+The doctrinal pilot contains 12 French and English answers. Eleven are exact copies and one masks a technical URL. The monograph preserves a separate, actually collected response to a separate scenario in sources/t3/reponse.txt. Its result belongs to that question and does not enlarge the pilot.
 
 [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
 ## Deterministic tests and unavailable material
 
-The admission bench contains 32 paired deterministic scenarios. The checked property is local admission under specified inputs. A separate set of 560 private items is unavailable for public reproduction. The demonstration on this site adds no third-party responses to any corpus. Rights and redactions follow the notices for each component.
+The admission bench contains 32 paired deterministic scenarios. The checked property is local admission under specified inputs. A separate set of 560 private items is unavailable for public reproduction. Rights and redactions follow the notices for each component.
 
 [Governed Context Runtime: Reference runtime, contracts and context pack verification](https://doi.org/10.5281/zenodo.24659373)
 
@@ -564,13 +528,13 @@ Dual Web Reference conserve 245 unités M1 et 223 unités M2 avec des contrats d
 
 ## Des réponses recueillies et un cas distinct
 
-Le pilote doctrinal conserve 12 réponses en français et en anglais. Onze sont des copies exactes et une masque une URL technique. La monographie conserve séparément, dans sources/t3/reponse.txt, une réponse réellement obtenue sur un scénario de service fictif. Elle appartient à cette question et laisse l’effectif du pilote à douze.
+Le pilote doctrinal conserve 12 réponses en français et en anglais. Onze sont des copies exactes et une masque une URL technique. La monographie conserve séparément, dans sources/t3/reponse.txt, une réponse réellement obtenue sur un scénario distinct. Elle appartient à cette question et laisse l’effectif du pilote à douze.
 
 [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
 ## Contrôles déterministes et matière inaccessible
 
-Le banc d’admission comprend 32 scénarios appariés déterministes. La propriété vérifiée est l’admission locale pour des entrées définies. Un autre ensemble de 560 éléments privés est inaccessible à la reproduction publique. Le démonstrateur de ce site n’ajoute aucune réponse de tiers aux corpus. Les droits et les masquages suivent les notices propres aux pièces.
+Le banc d’admission comprend 32 scénarios appariés déterministes. La propriété vérifiée est l’admission locale pour des entrées définies. Un autre ensemble de 560 éléments privés est inaccessible à la reproduction publique. Les droits et les masquages suivent les notices propres aux pièces.
 
 [Governed Context Runtime: Reference runtime, contracts and context pack verification](https://doi.org/10.5281/zenodo.24659373)
 
@@ -578,15 +542,15 @@ Le banc d’admission comprend 32 scénarios appariés déterministes. La propri
 
 # Understanding the framework
 
-A search result can point to the right inventory and still assign its language to the wrong document. Begin with the claim the reader should be able to verify.
+A search result can point to the right page while its summary attributes the claim to the wrong person. Interpretive SEO examines what must remain identifiable when information is reused.
 
 ## Read the site as a set of claims
 
-An archive describes a notebook in French. A summary calls it a French-language notebook. Both texts refer to the same item, yet the second makes a claim about the original. Look for the field that identifies what the language applies to.
+A page may quote a researcher and then give the editor’s interpretation. If a summary attributes both statements to the researcher, it changes who is speaking. Check the passage, the speaker and the source cited for each claim.
 
 ## How the responsibilities connect
 
-Crawling and readable HTML make the record accessible. Distinct identifiers connect the description to the notebook. A structured representation can retain that relationship in another interface. The source policy identifies the edition to consult when two summaries disagree.
+Crawlability gives a system access to the text. The editorial structure identifies the author and the speaker. Linked data can carry those roles into another format. The source policy identifies the edition to use if two versions disagree.
 
 ## Where the other references fit
 
@@ -600,15 +564,15 @@ Interpretive Governance supplies the parent framework. The SSA-E + A2 + Dual Web
 
 # Comprendre le cadre
 
-Un résultat de recherche peut mener au bon inventaire, puis attribuer sa langue au mauvais document. Partez de l’affirmation que le lecteur devrait pouvoir vérifier.
+Un résultat de recherche peut citer la bonne page tout en attribuant une affirmation à la mauvaise personne. Le SEO interprétatif examine ce qui doit rester identifiable quand une information est reprise.
 
 ## Lire le site comme un ensemble d’affirmations
 
-Des archives décrivent un carnet dans une notice en français. Un résumé le présente comme un carnet rédigé en français. Les deux textes renvoient au même objet, mais le second affirme quelque chose sur l’original. Cherchez le champ qui précise à quoi s’applique la langue.
+Une page peut citer une chercheuse, puis donner l’interprétation de la rédaction. Si un résumé attribue les deux passages à la chercheuse, il change l’auteur du propos. Pour vérifier l’attribution, retrouvez le passage, la personne qui parle et la source citée.
 
 ## Relier les responsabilités
 
-L’exploration et le HTML rendent la notice accessible. Des identifiants distincts relient la description au carnet. Une représentation structurée peut préserver cette relation dans une autre interface. La politique des sources désigne l’édition à consulter si deux résumés divergent.
+L’exploration donne accès au texte. Sa structure éditoriale distingue l’auteur de la personne citée. Les données structurées peuvent conserver ces rôles dans un autre format. La politique des sources indique quelle édition consulter lorsque deux versions divergent.
 
 ## Situer les références
 
@@ -622,35 +586,35 @@ La gouvernance interprétative fournit le cadre parent. L’édition SSA-E + A2 
 
 # Handling plausible but unsupported claims
 
-A detail may sound plausible for a collection while remaining undocumented for a particular item. Identify the evidence before turning an inference into a fact.
+A detail can be plausible and still lack evidence. Check what the source establishes before repeating it in a definition, a profile or a summary.
 
 ## Keep four outcomes available
 
-The inventory supports a count of thirty records and explicitly excludes facsimiles from this edition. It leaves the language of the originals unknown. Audio duration is inapplicable to a textual inventory. These four outcomes call for different answers.
+A claim can be supported by the source, contradicted by it, undocumented or inapplicable to the subject. A dated edition establishes what its author wrote. It cannot, by itself, establish that a search engine adopted that meaning.
 
 ## Keep the missing fact visible
 
-Name the missing information and the record that could resolve it. Other collections with similar names cannot establish the language of these notebooks. Preserve that uncertainty when a passage is summarized or exported.
+Name the missing evidence. Several people repeating an attribution without identifying its source does not establish who first used the term. Keep that uncertainty visible in summaries and exports.
 
 # Traiter une affirmation plausible sans preuve
 
-Un détail peut sembler habituel pour un fonds et rester inconnu pour une pièce précise. Identifiez la preuve avant de transformer une déduction en fait.
+Un détail vraisemblable peut rester sans preuve. Vérifiez ce que la source établit avant de le reprendre dans une définition, une biographie ou un résumé.
 
 ## Garder quatre issues possibles
 
-L’inventaire étaye un total de trente notices et contredit l’affirmation que cette édition contient des fac-similés. La langue des originaux demeure inconnue. Une durée d’écoute est sans objet pour un inventaire textuel. Ces quatre statuts appellent des réponses différentes.
+Une affirmation peut être étayée par la source, contredite, inconnue ou sans objet. Une édition datée établit ce que son auteur a écrit. À elle seule, elle ne permet pas de conclure qu’un moteur de recherche emploie le terme dans ce sens.
 
 ## Rendre la lacune visible
 
-Nommez l’information manquante et la pièce qui permettrait de la confirmer. La langue d’autres fonds portant un nom semblable ne suffit pas pour attribuer une langue à ces carnets. Conservez cette incertitude dans les résumés et les exports.
+Nommez la pièce manquante. Une attribution reprise par plusieurs personnes sans source identifiable laisse ouverte la question de l’origine du terme. Conservez cette incertitude dans les résumés et les exports.
 
 # Source precedence
 
 Which document is competent for this particular question? Determine the entity, period and kind of claim before comparing documents.
 
-## An inventory and an earlier article disagree
+## Which edition answers the question?
 
-For a current catalogue count, consult the dated inventory. To establish what an earlier author could see, consult the edition available at the time. A claim about the language of a manuscript needs evidence about the manuscript itself. Record which document answers each question.
+To define a term today, cite the current authorial edition. To explain what a writer could have meant at an earlier date, consult the edition then available. To establish what a third party actually said, use its own dated statement.
 
 ## When projections disagree
 
@@ -664,9 +628,9 @@ Record both values, dates and origins. Trace them to the editorial source. Until
 
 Quel document est compétent pour cette question précise ? Identifiez l’entité, la période et le type d’affirmation avant de comparer deux documents.
 
-## Un inventaire et un article antérieur divergent
+## Quelle édition répond à la question ?
 
-Pour compter les notices actuelles, consultez l’inventaire daté. Pour savoir ce qu’un auteur antérieur pouvait lire, consultez l’édition disponible à l’époque. Une affirmation sur la langue d’un manuscrit demande une pièce qui renseigne le manuscrit lui-même. Indiquez quel document répond à chaque question.
+Pour définir un terme, citez l’édition de l’auteur en vigueur. Pour expliquer ce qu’un texte antérieur pouvait désigner, consultez l’édition disponible à l’époque. Pour établir le propos d’un tiers, retrouvez sa déclaration datée.
 
 ## Des projections divergent
 
@@ -806,8 +770,6 @@ Find a definition, an application or a source in the published English documenta
 
 - [Definition of Interpretive SEO](https://interpretive-seo.org/definition/)
 
-- [Reading an archival inventory](https://interpretive-seo.org/demonstrator/)
-
 - [Dual Web in site design](https://interpretive-seo.org/dual-web/)
 
 - [Content and entities](https://interpretive-seo.org/content-and-entities/)
@@ -847,8 +809,6 @@ Retrouvez une définition, une application ou une source dans la documentation f
 - [Auteur et provenance](https://interpretive-seo.org/fr/context/)
 
 - [Définition du SEO interprétatif](https://interpretive-seo.org/fr/definition/)
-
-- [Lire un inventaire d’archives](https://interpretive-seo.org/fr/demonstrateur/)
 
 - [Le Dual Web dans la conception d’un site](https://interpretive-seo.org/fr/dual-web/)
 

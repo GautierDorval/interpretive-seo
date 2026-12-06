@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree as ET
 
-from site_documents import AUTHOR, PAGUP, EXAMPLE, LOCALES, PAGES, ROOT, SITE
+from site_documents import AUTHOR, PAGUP, LOCALES, PAGES, ROOT, SITE
 
 
 class Page(HTMLParser):
@@ -20,7 +20,8 @@ class Page(HTMLParser):
         self.canonical = []
         self.h1 = 0
         self.lang = None
-        self.assertions = {}
+        self.quotations = {}
+        self.quote_source = None
         self.graphs = []
         self.refresh = False
         self.in_graph = False
@@ -47,16 +48,19 @@ class Page(HTMLParser):
             self.in_graph = a.get("type") == "application/ld+json"
         if tag == "meta" and a.get("http-equiv","").lower() == "refresh":
             self.refresh = True
-        if "data-assertion" in a:
-            if a["data-assertion"] in self.assertions:
-                raise ValueError("Duplicate assertion")
-            self.assertions[a["data-assertion"]] = json.loads(a["data-value"])
+        if tag == "blockquote" and a.get("cite"):
+            self.quote_source = a["cite"]
+            self.quotations[self.quote_source] = ""
 
     def handle_data(self, data):
+        if self.quote_source:
+            self.quotations[self.quote_source] += data
         if self.in_graph:
             self.graphs.append(json.loads(data))
 
     def handle_endtag(self, tag):
+        if tag == "blockquote":
+            self.quote_source = None
         if tag == "script":
             self.in_graph = False
 
@@ -64,17 +68,6 @@ class Page(HTMLParser):
 def verify_docs():
     public = ROOT / "public"
     pages = {}
-    assertions = {item["id"]: item["value"] for item in EXAMPLE["assertions"]}
-    if len(assertions) != len(EXAMPLE["assertions"]) or not EXAMPLE["fictional"]:
-        raise ValueError("Fictional case contract")
-    for claim in EXAMPLE["assertions"]:
-        if (claim["source"] != EXAMPLE["id"] or claim["version"] != EXAMPLE["version"] or
-                claim["subject"] not in {EXAMPLE["id"], EXAMPLE["collection"]} or
-                claim["control"] not in EXAMPLE["controls"]):
-            raise ValueError(f"Missing provenance for {claim['id']}")
-    for lang in LOCALES:
-        if EXAMPLE["readAt"][lang] != PAGES["demo"][lang]["route"] + "#inventory":
-            raise ValueError("Archival excerpt and public record differ")
     for key, doc in PAGES.items():
         # Translations share the document structure and evidence bindings. Wording is reviewed bilingually.
         def evidence(loc):
@@ -102,10 +95,13 @@ def verify_docs():
                 if (organization.get("@id") != PAGUP["id"] or organization.get("founder") != {"@id": AUTHOR["id"]} or
                         not {profile["about"][lang] for profile in (AUTHOR, PAGUP)} <= set(page.links)):
                     raise ValueError(f"Localized author and founder attribution missing at {path}")
-            if page.ids & {"offer", "offer-example", "request-controls"} or 'itemOffered' in html:
+            if page.ids & {"offer", "offer-example", "request-controls", "check-case", "specimen-heading"} or 'itemOffered' in html:
                 raise ValueError(f"Commercial example on an explanatory page at {path}")
-            if key == "demo" and (page.assertions != assertions or page.graphs[0]["@type"] != "WebPage"):
-                raise ValueError(f"Fictional assertion or page type mismatch at {path}")
+            definition = PAGES["definition"][lang]
+            if key == "home" and page.quotations.get(definition["route"]) != definition["summary"]:
+                raise ValueError(f"Home does not quote the canonical definition at {path}")
+            if key == "definition" and page.graphs[0].get("mainEntity") != {"@id": SITE + "/interpretive-seo.jsonld#interpretive-seo"}:
+                raise ValueError(f"The defining page must identify its term at {path}")
     graph = json.loads((public / "entity-graph.jsonld").read_text(encoding="utf8"))
     entities = {node["@id"]: node for node in graph["@graph"]}
     if (entities[SITE + "/#website"].get("author") != {"@id": AUTHOR["id"]} or
@@ -140,6 +136,13 @@ def verify_docs():
     expected_machine = {"/"+p.name for p in (ROOT/"content/governance").iterdir()}
     if not expected_machine <= set(inventory["machineSurfaces"]):
         raise ValueError("A governance source is not reachable through the published inventory")
+    if (public / "catalog-example.json").exists() or "/catalog-example.json" in inventory["machineSurfaces"]:
+        raise ValueError("The retired case is still published")
+    redirect_rules = {tuple(line.split()) for line in (public / "_redirects").read_text().splitlines()}
+    for lang, old in (("fr", "/fr/demonstrateur/"), ("en", "/demonstrator/")):
+        for alias in (old.rstrip("/"), old):
+            if (alias, PAGES["definition"][lang]["route"], "301") not in redirect_rules:
+                raise ValueError(f"Missing localized redirect at {alias}")
     for path in inventory["machineSurfaces"]:
         if not (public/path.lstrip("/")).is_file():
             raise ValueError(f"Inventory contains missing resource {path}")

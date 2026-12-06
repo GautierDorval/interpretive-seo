@@ -10,18 +10,18 @@
   "en": {
     "route": "/overview/",
     "title": "Understanding the framework",
-    "summary": "A search result can point to the right inventory and still assign its language to the wrong document. Begin with the claim the reader should be able to verify.",
+    "summary": "A search result can point to the right page while its summary attributes the claim to the wrong person. Interpretive SEO examines what must remain identifiable when information is reused.",
     "sections": [
       {
         "heading": "Read the site as a set of claims",
         "paragraphs": [
-          "An archive describes a notebook in French. A summary calls it a French-language notebook. Both texts refer to the same item, yet the second makes a claim about the original. Look for the field that identifies what the language applies to."
+          "A page may quote a researcher and then give the editor’s interpretation. If a summary attributes both statements to the researcher, it changes who is speaking. Check the passage, the speaker and the source cited for each claim."
         ]
       },
       {
         "heading": "How the responsibilities connect",
         "paragraphs": [
-          "Crawling and readable HTML make the record accessible. Distinct identifiers connect the description to the notebook. A structured representation can retain that relationship in another interface. The source policy identifies the edition to consult when two summaries disagree."
+          "Crawlability gives a system access to the text. The editorial structure identifies the author and the speaker. Linked data can carry those roles into another format. The source policy identifies the edition to use if two versions disagree."
         ]
       },
       {
@@ -41,18 +41,18 @@
   "fr": {
     "route": "/fr/comprendre/",
     "title": "Comprendre le cadre",
-    "summary": "Un résultat de recherche peut mener au bon inventaire, puis attribuer sa langue au mauvais document. Partez de l’affirmation que le lecteur devrait pouvoir vérifier.",
+    "summary": "Un résultat de recherche peut citer la bonne page tout en attribuant une affirmation à la mauvaise personne. Le SEO interprétatif examine ce qui doit rester identifiable quand une information est reprise.",
     "sections": [
       {
         "heading": "Lire le site comme un ensemble d’affirmations",
         "paragraphs": [
-          "Des archives décrivent un carnet dans une notice en français. Un résumé le présente comme un carnet rédigé en français. Les deux textes renvoient au même objet, mais le second affirme quelque chose sur l’original. Cherchez le champ qui précise à quoi s’applique la langue."
+          "Une page peut citer une chercheuse, puis donner l’interprétation de la rédaction. Si un résumé attribue les deux passages à la chercheuse, il change l’auteur du propos. Pour vérifier l’attribution, retrouvez le passage, la personne qui parle et la source citée."
         ]
       },
       {
         "heading": "Relier les responsabilités",
         "paragraphs": [
-          "L’exploration et le HTML rendent la notice accessible. Des identifiants distincts relient la description au carnet. Une représentation structurée peut préserver cette relation dans une autre interface. La politique des sources désigne l’édition à consulter si deux résumés divergent."
+          "L’exploration donne accès au texte. Sa structure éditoriale distingue l’auteur de la personne citée. Les données structurées peuvent conserver ces rôles dans un autre format. La politique des sources indique quelle édition consulter lorsque deux versions divergent."
         ]
       },
       {

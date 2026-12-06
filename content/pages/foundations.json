@@ -10,7 +10,7 @@
   "en": {
     "route": "/seo-foundations/",
     "title": "SEO foundations",
-    "summary": "Can a reader reach the current edition and tell which collection a record describes? Check the HTTP response, rendered content and links before drawing conclusions about how that page is used.",
+    "summary": "Access, navigation and editorial quality make a source usable. Check what a reader or crawler can actually reach before drawing conclusions about indexing or interpretation.",
     "sections": [
       {
         "heading": "Access, crawling and indexing",
@@ -27,7 +27,7 @@
       {
         "heading": "Architecture and internal links",
         "paragraphs": [
-          "An archive index can link to collection descriptions, individual records and a revision history. Name each link for the question it answers. Test the path from a search result directly into a record. A qualification hidden in a PDF that only the editors can find is unlikely to travel with a quotation."
+          "A definition can link directly to its author, sources and previous editions. Name each link for what the reader will find. Someone arriving from search should be able to identify the current edition without having to start from the home page."
         ]
       },
       {
@@ -46,7 +46,7 @@
   "fr": {
     "route": "/fr/fondations-seo/",
     "title": "Les fondations du SEO",
-    "summary": "Le lecteur peut-il atteindre l’édition en vigueur et reconnaître le fonds que décrit une notice ? Examinez la réponse HTTP, le contenu rendu et les liens avant de tirer une conclusion sur l’usage de la page.",
+    "summary": "L’accès aux pages, la navigation et la qualité éditoriale rendent une source utilisable. Vérifiez ce qu’un lecteur ou un robot peut atteindre avant de conclure sur l’indexation ou l’interprétation.",
     "sections": [
       {
         "heading": "Accès, exploration et indexation",
@@ -63,7 +63,7 @@
       {
         "heading": "Architecture et maillage",
         "paragraphs": [
-          "Un index d’archives peut mener aux descriptions des fonds, aux notices et à l’historique des révisions. Nommez chaque lien selon la question à laquelle il répond. Essayez le parcours depuis un résultat de recherche qui mène directement à une notice. Une réserve enfouie dans un PDF que seule la rédaction sait retrouver risque de disparaître d’une citation."
+          "Une définition peut renvoyer directement à son auteur, à ses sources et à ses éditions antérieures. Nommez chaque lien selon sa destination. Un lecteur qui arrive d’un moteur de recherche doit pouvoir retrouver l’édition en vigueur depuis la page consultée."
         ]
       },
       {

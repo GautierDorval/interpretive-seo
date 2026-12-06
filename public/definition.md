@@ -6,15 +6,25 @@ Interpretive SEO is an evolution of SEO that brings its technical, documentary a
 
 ## What the discipline covers
 
-The unit of work can be an entire information system. An inventory describes a collection, a record describes one item, and an edition history dates a correction. The work includes making these documents accessible and keeping their relationships clear as descriptions change.
+The subject can be a single claim, a page or the relations among several sources. When a passage is quoted or summarized, its meaning depends on who said it, what it describes and the conditions that qualify it.
 
-The meaning, scope and provenance of a claim travel with its conditions of applicability. Quality includes the ability to trace those conditions back to a competent source. In this corpus the definition fixes the meaning of the term.
+## SEO foundations
 
-## Four connected responsibilities
+A search engine must be able to reach a page and read its content. A clear title, an identified author and dated sources help a reader establish what the page says and who stands behind it.
 
-Technical work keeps the source reachable and legible. Documentary work establishes the facts, evidence, entities and exclusions. Dual Web keeps representations of those facts in correspondence. Interpretive Governance identifies who can make a claim, for which object and under which conditions, starting when the source is designed.
+[SEO foundations](https://interpretive-seo.org/seo-foundations/)
 
-A change to a single page can matter to the whole system. A method may address one of these responsibilities, with a stated input, intervention and test. Different situations can require different methods.
+## Dual Web
+
+The same information can appear in a page and in its structured data. When the page credits an author, the structured record should link that person to the same work and edition.
+
+[Dual Web in site design](https://interpretive-seo.org/dual-web/)
+
+## Interpretive Governance
+
+Which source can establish a claim, and how far does the claim reach? The author’s edition establishes the meaning of a term. Describing how an AI system uses it requires an observation of that system.
+
+[Interpretive Governance in SEO](https://interpretive-seo.org/interpretive-governance/)
 
 ## What an evaluation can establish
 
@@ -32,15 +42,25 @@ Le SEO interprétatif désigne une évolution du référencement qui articule se
 
 ## Le périmètre de la discipline
 
-Le travail peut porter sur tout un système d’information. Un inventaire décrit un fonds, une notice décrit une pièce et un historique date les corrections. Le travail comprend l’accès à ces documents et l’entretien de leurs relations lorsque les descriptions évoluent.
+La discipline peut porter sur une affirmation, une page ou les relations entre plusieurs sources. Lorsqu’un passage est cité ou résumé, son sens dépend de la personne qui parle, de l’objet décrit et des conditions qui accompagnent le propos.
 
-Le sens, la provenance et la portée d’une affirmation accompagnent ses conditions d’applicabilité. La qualité tient aussi à la possibilité de remonter à la source compétente. La définition fixe le sens du terme dans ce corpus.
+## Les fondations du SEO
 
-## Quatre responsabilités qui se recoupent
+Un moteur doit pouvoir atteindre une page et en lire le contenu. Un titre précis, un auteur identifié et des sources datées permettent au lecteur de savoir de quoi parle le texte et qui en répond.
 
-Le travail technique rend la source accessible et lisible. Le travail documentaire établit les faits, les preuves, les entités et les exclusions. Le Dual Web maintient leur correspondance entre représentations. La gouvernance interprétative précise dès la conception qui peut affirmer quoi, à propos de quel objet et dans quelles conditions.
+[Les fondations du SEO](https://interpretive-seo.org/fr/fondations-seo/)
 
-Une correction sur une seule page peut concerner tout le système. Une méthode d’application précise ses entrées, l’intervention et le contrôle qui lui conviennent. Plusieurs méthodes peuvent servir la même discipline.
+## Le Dual Web
+
+Une même information peut figurer dans une page et dans ses données structurées. Si la page attribue un texte à une personne, les données doivent relier cette personne au même texte et à la même édition.
+
+[Le Dual Web dans la conception d’un site](https://interpretive-seo.org/fr/dual-web/)
+
+## La gouvernance interprétative
+
+Quelle source permet d’établir une affirmation, et jusqu’où vaut-elle ? L’édition de l’auteur établit le sens d’un terme. Pour décrire la manière dont une IA le reprend, il faut observer une réponse de ce système.
+
+[La gouvernance interprétative appliquée au SEO](https://interpretive-seo.org/fr/gouvernance-interpretative/)
 
 ## Ce qu’une évaluation peut établir
 

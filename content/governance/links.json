@@ -84,7 +84,7 @@
   "related_properties": {
     "reconstruction_fidelity": {
       "type": "related-property",
-      "relation": "Property examined in answers that represent an entity, an offer or a body of work; linked to interpretive fidelity. Not an alternate name for Interpretive SEO.",
+      "relation": "Property examined in answers that represent an entity, a publication or a body of work; linked to interpretive fidelity. Not an alternate name for Interpretive SEO.",
       "definition_en": "https://gautierdorval.com/en/definitions/interpretive-fidelity/",
       "definition_fr": "https://gautierdorval.com/definitions/fidelite-interpretative/",
       "guide_en": "https://gautierdorval.com/en/reconstruction-fidelity/",

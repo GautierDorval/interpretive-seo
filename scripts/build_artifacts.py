@@ -51,7 +51,6 @@ PUBLIC_STATIC_FILES = [
     "llm-guidelines.md",
     "readme.llm.txt",
     "references.bib",
-    "catalog-example.json",
     "version.json",
     "favicon.svg",
     "styles.css",
@@ -178,7 +177,6 @@ def main() -> None:
                 page_file(doc[lang]["route"]),
                 render(key, lang, version, edition["edition"]),
             )
-    copy_file("content/catalog-example.json", "catalog-example.json")
     machine = (
         GOV_FILES
         + GENERATED_FILES
@@ -190,7 +188,6 @@ def main() -> None:
             "dualweb-index.md",
             "llm-guidelines.md",
             "readme.llm.txt",
-            "catalog-example.json",
             "references.bib",
             "version.json",
         ]

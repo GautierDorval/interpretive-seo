@@ -3,31 +3,31 @@
   "kind": "guide",
   "group": "entities",
   "related": [
-    "demo",
+    "definition",
     "precedence",
     "applications"
   ],
   "en": {
     "route": "/content-and-entities/",
     "title": "Content and entities",
-    "summary": "Who wrote the notebook, who described it and which text is in French? A well-formed record keeps those roles clear even when a passage is quoted on its own.",
+    "summary": "An author, a work and the institution that hosts it are different entities. Naming their roles makes it possible to check an attribution even when a passage is quoted on its own.",
     "sections": [
       {
         "heading": "Draw the boundary around the object",
         "paragraphs": [
-          "Give the collection, the notebook and its catalogue record distinct identifiers. The author of a description can differ from the author of the original. A place named in the text may be the place described, the place of writing or the place of deposit. Specify which relationship the evidence establishes."
+          "Give the author, the work and its edition distinct identifiers. A person who publishes a quotation is not necessarily its author. State who wrote the quoted words and who selected or commented on them."
         ]
       },
       {
         "heading": "Preserve the qualifiers",
         "paragraphs": [
-          "Keep the subject, value, unit, source and edition together. Thirty catalogue records need not describe thirty distinct notebooks. Before publishing a count, identify exactly what was counted and which descriptions will need to change when the inventory is updated."
+          "Keep the subject, scope, source and edition with the assertion. A revision date belongs to an edition. Copying it into a field for the creation of the original work changes its meaning."
         ]
       },
       {
         "heading": "Resolve a stale description",
         "paragraphs": [
-          "An earlier edition may use an attribution that was later corrected. Keep the earlier record dated, connect it to the revision and update the current summary. A reader can then distinguish a change in the description from a change in the original document."
+          "When an author corrects an attribution, date the correction and connect it to the earlier edition. Update both the page and the structured record so readers can reconstruct what changed."
         ]
       }
     ],
@@ -36,24 +36,24 @@
   "fr": {
     "route": "/fr/contenus-et-entites/",
     "title": "Contenus et entités",
-    "summary": "Qui a écrit le carnet, qui l’a décrit et quel texte est en français ? Une notice bien construite garde ces rôles lisibles même lorsqu’un passage est cité isolément.",
+    "summary": "Une personne, son œuvre et l’institution qui la diffuse sont des entités distinctes. Préciser leur rôle permet de vérifier une attribution même lorsqu’un passage est cité isolément.",
     "sections": [
       {
         "heading": "Délimiter l’objet décrit",
         "paragraphs": [
-          "Donnez des identifiants distincts au fonds, au carnet et à sa notice. La personne qui rédige la description peut différer de celle qui a écrit l’original. Un lieu cité peut correspondre au lieu décrit, au lieu de rédaction ou au lieu de conservation. Précisez quelle relation la source établit."
+          "Donnez des identifiants distincts à l’auteur, à l’œuvre et à son édition. La personne qui publie une citation peut différer de celle qui en a écrit les mots. Précisez qui signe le propos cité et qui le sélectionne ou le commente."
         ]
       },
       {
         "heading": "Conserver les conditions",
         "paragraphs": [
-          "Gardez ensemble le sujet, la valeur, l’unité, la source et l’édition. Trente notices peuvent décrire un nombre différent de carnets. Avant de publier un total, précisez ce qui a été compté et quelles descriptions devront être révisées lors de la mise à jour de l’inventaire."
+          "Gardez le sujet, la portée, la source et l’édition avec chaque affirmation. Une date de révision concerne une édition. La recopier dans le champ de création de l’œuvre originale en change le sens."
         ]
       },
       {
         "heading": "Traiter une description périmée",
         "paragraphs": [
-          "Une édition antérieure peut attribuer un carnet à une autre personne. Datez cette notice, reliez-la à la correction et mettez à jour le résumé en circulation. Le lecteur pourra distinguer une révision de l’attribution d’un changement dans le document original."
+          "Lorsqu’un auteur corrige une attribution, datez cette correction et reliez-la à l’édition antérieure. Mettez à jour la page et les données structurées pour que le lecteur puisse retrouver ce qui a changé."
         ]
       }
     ],

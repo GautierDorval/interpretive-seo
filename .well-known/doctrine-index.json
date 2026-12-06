@@ -14,8 +14,6 @@
     "/fr/context/",
     "/definition/",
     "/fr/definition/",
-    "/demonstrator/",
-    "/fr/demonstrateur/",
     "/dual-web/",
     "/fr/dual-web/",
     "/content-and-entities/",
@@ -65,7 +63,6 @@
     "/dualweb-index.md",
     "/llm-guidelines.md",
     "/readme.llm.txt",
-    "/catalog-example.json",
     "/references.bib",
     "/version.json"
   ]

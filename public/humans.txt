@@ -31,4 +31,4 @@ Canonical repo: https://github.com/GautierDorval/interpretive-seo
 Local governance contract: https://interpretive-seo.org/ai-governance.json
 
 /* REFERENCE SCOPE */
-The English and French definition pages state the meaning of the term. Guides and fictional examples document public applications. The local contracts describe the scope of these representations. The historical concordance is at /versions/ and /fr/versions/.
+The English and French definition pages state the meaning of the term. The home page quotes the reference definition. The guides explain its foundations, scope and sources. The local contracts describe the scope of these representations. The historical concordance is at /versions/ and /fr/versions/.

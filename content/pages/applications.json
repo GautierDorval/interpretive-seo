@@ -3,19 +3,19 @@
   "kind": "guide",
   "group": "applications",
   "related": [
-    "demo",
+    "definition",
     "observations",
     "entities"
   ],
   "en": {
     "route": "/applications/",
     "title": "Applications and evaluation",
-    "summary": "Choose an intervention from the specific failure you can describe. A useful case record connects a question, a document, an intervention, an observable outcome and the limits of that outcome.",
+    "summary": "How does a summary change a source? Two short examples illustrate attribution and scope. Both can be checked against the wording on the original page.",
     "sections": [
       {
         "heading": "The right document, the wrong author",
         "paragraphs": [
-          "Constructed case. A bibliography credits a notebook to the archivist who described it. Compare the creator of the work, the author of the record and their identifiers. Correct the attribution in the editorial source, then check the HTML and structured record. A subsequent answer from another system would require a separate observation."
+          "Suppose an article quotes a historian. A search summary attributes the quotation to the journalist whose byline appears on the page. The summary has located the article but changed the speaker. Compare the two attributions against the passage and its citation."
         ]
       },
       {
@@ -40,12 +40,12 @@
   "fr": {
     "route": "/fr/applications/",
     "title": "Applications et évaluation",
-    "summary": "Choisissez l’intervention selon le défaut que vous pouvez décrire. Un dossier exploitable relie une question, une pièce documentaire, une intervention, un résultat observable et les limites de ce résultat.",
+    "summary": "Comment un résumé peut-il changer le sens d’une source ? Deux exemples courts illustrent l’attribution et la portée. Dans chaque cas, la vérification part du texte de la page d’origine.",
     "sections": [
       {
         "heading": "Le bon document attribué à la mauvaise personne",
         "paragraphs": [
-          "Cas construit. Une bibliographie attribue un carnet à l’archiviste qui en a rédigé la notice. Comparez la personne qui a créé le carnet, celle qui l’a décrit et leurs identifiants. Corrigez l’attribution à la source, puis vérifiez le HTML et la notice structurée. Une réponse ultérieure d’un autre système demanderait une observation distincte."
+          "Un article cite une historienne. Imaginons qu’un résumé attribue la citation au journaliste dont le nom figure en tête de page. Le résumé a retrouvé l’article, puis changé la personne qui parle. Les deux attributions peuvent se vérifier dans le passage cité et sa référence."
         ]
       },
       {

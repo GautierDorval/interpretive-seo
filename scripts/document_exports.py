@@ -1,9 +1,8 @@
 """Generate publication formats from the same page, source and route registries."""
 
-import json
 from xml.etree import ElementTree as ET
 
-from site_documents import AUTHOR, PAGUP, EXAMPLE, LOCALES, PAGES, ROOT, SITE, SOURCES, route
+from site_documents import AUTHOR, PAGUP, LOCALES, PAGES, ROOT, SITE, SOURCES, route
 
 
 def write(relative, content):
@@ -19,17 +18,15 @@ def markdown_page(key, lang):
         blocks.extend(["## " + section["heading"], *section["paragraphs"]])
         if section.get("biography"):
             blocks.extend(f'[{profile["name"]}]({profile["about"][lang]})' for profile in (AUTHOR, PAGUP))
+        if "topic" in section:
+            topic = PAGES[section["topic"]][lang]
+            blocks.append(f'[{topic["title"]}]({SITE}{topic["route"]})')
         for source in section.get("sources", []):
             item = SOURCES[source]
             blocks.append(f"[{item['title']}]({item['url']})")
     if key == "references":
         for source in SOURCES.values():
             blocks.append(f"- [{source['title']}]({source['url']}) · {source['author']} · {source['edition']} · {source[lang]}")
-    if key == "demo":
-        blocks.append(f"{EXAMPLE['editor'][lang]} · {EXAMPLE['version']}")
-        blocks.append(f"[{EXAMPLE['title'][lang]}]({SITE}/catalog-example.json)")
-        for item in EXAMPLE["assertions"]:
-            blocks.append(f"- {item[lang]} ({item['id']}): {json.dumps(item['value'], ensure_ascii=False)} · {item['status']}")
     if key == "search":
         blocks.extend(f"- [{doc[lang]['title']}]({SITE}{doc[lang]['route']})" for doc in PAGES.values())
     return "\n\n".join(blocks)
@@ -92,7 +89,7 @@ def export_documents(version, edition, machine):
     )
     guide = (
         f"# {heading}\n\n{PAGES['definition']['en']['summary']}\n\n{PAGES['definition']['fr']['summary']}\n\n"
-        "The paired definition pages govern the term. This non-commercial reference explains the concept through guides and a fictional archival inventory. "
+        "The paired definition pages govern the term. This non-commercial reference explains the concept through its SEO foundations, Dual Web, Interpretive Governance and versioned sources. "
         "Use the relevant edition for a source claim, platform documentation for platform behaviour and observations for empirical results. "
         "Declared rules and local checks do not establish external adoption.\n\n"
         f"- Definition: {SITE}/definition/\n- Définition: {SITE}/fr/definition/\n- Inventory: {SITE}/doctrine-index.json\n"
@@ -108,7 +105,7 @@ def export_documents(version, edition, machine):
         + "\n\n"
         + "\n\n".join(
             markdown_page(key, lang)
-            for key in PAGES
+            for key in ["definition", *(key for key in PAGES if key != "definition")]
             for lang in LOCALES
         ),
     )
@@ -134,6 +131,10 @@ def export_documents(version, edition, machine):
     redirects = [
         "/definition.html /definition/ 301",
         "/fr/definition.html /fr/definition/ 301",
+        "/demonstrator /definition/ 301",
+        "/demonstrator/ /definition/ 301",
+        "/fr/demonstrateur /fr/definition/ 301",
+        "/fr/demonstrateur/ /fr/definition/ 301",
     ]
     write(
         "_redirects",

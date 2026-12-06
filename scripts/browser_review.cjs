@@ -110,15 +110,6 @@ async function main() {
       assert.equal(await page.locator(":focus").getAttribute("href"), "#main");
       await page.keyboard.press("Enter");
       assert.equal(await page.locator(":focus").getAttribute("id"), "main");
-      const fragments = page.locator(".excerpt button");
-      assert.equal(await fragments.count(), 3);
-      for (const fragment of await fragments.all()) {
-        await fragment.focus();
-        await page.keyboard.press("Enter");
-        const key = await fragment.getAttribute("data-fragment");
-        assert.equal(await fragment.getAttribute("aria-pressed"), "true");
-        assert.equal(await page.locator(".scope-note:visible a").getAttribute("href"), "/fr/demonstrateur/#claim-" + key);
-      }
       if (device === "mobile") {
         await page.locator(".mobile-nav summary").click();
         assert.equal(await page.locator(".mobile-nav [href='/fr/dual-web/']").isVisible(), true);
@@ -132,81 +123,28 @@ async function main() {
       await page.keyboard.type("zxqxyz");
       assert.equal(await page.locator("#results li:visible").count(), 0);
       assert.equal(await page.locator("#empty-results").isVisible(), true);
-      await page.goto(origin + "/fr/demonstrateur/");
-      const readings = page.locator("#atelier details");
-      assert.equal(await readings.count(), 3);
-      const outcomes = ["Affirmation étayée", "Affirmation contredite", "Information manquante"];
-      for (const [index, reading] of (await readings.all()).entries()) {
-        await reading.locator("summary").focus();
+      for (const [home, definition] of [["/fr/", "/fr/definition/"], ["/", "/definition/"]]) {
+        await page.goto(origin + home);
+        const quote = page.locator("main blockquote[cite]");
+        assert.equal(await quote.getAttribute("cite"), definition);
+        const wording = await quote.innerText();
+        const rect = await quote.boundingBox();
+        assert.ok(rect.y >= 0 && rect.y + rect.height <= height, "Definition visible on first screen at " + home);
+        const chapters = await page.locator(".directory h3 a").evaluateAll(links => links.map(a => a.getAttribute("href")));
+        assert.equal(chapters.length, 3);
+        await page.locator(".definition-link").focus();
         await page.keyboard.press("Enter");
-        assert.equal(await reading.locator("strong").innerText(), outcomes[index]);
-        const field = await reading.getAttribute("data-reading");
-        assert.equal(await reading.locator("a").first().getAttribute("href"), "#claim-" + field);
+        await page.waitForURL(origin + definition);
+        assert.equal(await page.locator("article .lead").innerText(), wording);
+        for (const chapter of chapters) {
+          assert.equal(new URL(chapter, origin).pathname, definition);
+          const heading = page.locator(new URL(chapter, origin).hash);
+          assert.equal(await heading.count(), 1);
+          assert.equal(await heading.evaluate(el => el.tagName), "H2");
+        }
+        await page.locator('.mast a[hreflang]').click();
+        assert.equal(new URL(page.url()).pathname, definition.startsWith("/fr/") ? "/definition/" : "/fr/definition/");
       }
-      await page.locator("#atelier").evaluate((section) => section.scrollIntoView());
-      await page.screenshot({ path: path.join(destination, device + "-fr-exercice.png") });
-      await page.locator("#view-dual-web summary").focus();
-      await page.keyboard.press("Enter");
-      assert.equal(
-        await page.locator("#view-dual-web").getAttribute("open"),
-        "",
-      );
-      await page.locator("#view-dual-web a").focus();
-      await page.keyboard.press("Enter");
-      assert.equal(
-        new URL(page.url()).hash,
-        "#claim-inventory.records",
-      );
-      await page.locator("#check-case").focus();
-      await page.keyboard.press("Enter");
-      await page.waitForFunction(() =>
-        document.querySelector("#check-result").textContent.includes("10/10"),
-      );
-      await page.locator("#check-case").scrollIntoViewIfNeeded();
-      await page.screenshot({
-        path: path.join(destination, device + "-fr-controle.png"),
-      });
-      await page
-        .locator('[data-assertion="inventory.records"]')
-        .evaluate((cell) => {
-          cell.dataset.value = "31";
-        });
-      await page.locator("#check-case").click();
-      await page.waitForFunction(() =>
-        document
-          .querySelector("#check-result")
-          .textContent.includes("divergent"),
-      );
-      await page.goto(origin + "/demonstrator/");
-      const englishReadings = page.locator("#workshop details");
-      assert.equal(await englishReadings.count(), 3);
-      await englishReadings.last().locator("summary").click();
-      assert.equal(await englishReadings.last().locator("strong").innerText(), "Undocumented");
-      await page.locator("#check-case").focus();
-      await page.keyboard.press("Enter");
-      await page.waitForFunction(() => document.querySelector("#check-result").textContent.includes("10/10"));
-      const recordCount = page.locator('[data-assertion="inventory.records"]');
-      await recordCount.evaluate((cell) => { cell.textContent = "31"; });
-      await page.locator("#check-case").click();
-      await page.waitForFunction(() => document.querySelector("#check-result").textContent.includes("disagree"));
-      await recordCount.evaluate((cell) => { cell.textContent = "30"; });
-      await page.locator("#inventory-example").evaluate((code) => {
-        const inventory = JSON.parse(code.textContent);
-        inventory.about["@id"] = "https://changed.example.test/";
-        code.textContent = JSON.stringify(inventory);
-      });
-      await page.locator("#check-case").click();
-      await page.waitForFunction(() => document.querySelector("#check-result").textContent.includes("disagree"));
-      await page.goto(origin + "/fr/demonstrateur/");
-      await page.route("**/catalog-example.json", (route) =>
-        route.fulfill({ status: 503, body: "Unavailable" }),
-      );
-      await page.locator("#check-case").click();
-      await page.waitForFunction(() =>
-        document
-          .querySelector("#check-result")
-          .textContent.includes("incomplet"),
-      );
       assert.deepEqual(errors, []);
       await context.close();
     }
@@ -215,30 +153,21 @@ async function main() {
       viewport: { width: 360, height: 800 },
     });
     const page = await plain.newPage();
-    await page.goto(origin + "/fr/");
-    assert.equal(await page.locator(".scope-note:visible").count(), 3);
-    await page.locator(".excerpt a").nth(1).click();
-    assert.equal(new URL(page.url()).pathname, "/fr/demonstrateur/");
-    assert.equal(new URL(page.url()).hash, "#claim-inventory.language");
-    const reading = page.locator("#atelier details").first();
-    await reading.locator("summary").click();
-    assert.equal(await reading.locator("strong").innerText(), "Affirmation étayée");
-    await page.goto(origin + "/demonstrator/");
-    assert.equal(await page.locator("[data-assertion]").count(), 10);
-    assert.equal(await page.locator("#check-case").isVisible(), false);
-    assert.equal(
-      await page.evaluate(
-        () => document.documentElement.scrollWidth > innerWidth,
-      ),
-      false,
-    );
+    for (const [home, definition] of [["/fr/", "/fr/definition/"], ["/", "/definition/"]]) {
+      await page.goto(origin + home);
+      const wording = await page.locator("blockquote[cite]").innerText();
+      await page.locator(".definition-link").click();
+      assert.equal(new URL(page.url()).pathname, definition);
+      assert.equal(await page.locator("article .lead").innerText(), wording);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 360);
+    }
     await page.goto(origin + "/search/");
     assert.ok((await page.locator("#results li:visible").count()) > 10);
     await plain.close();
     for (const width of [320, 768, 1024]) {
       const narrow = await browser.newContext({ viewport: { width, height: 850 } });
       const page = await narrow.newPage();
-      for (const route of ["/", "/fr/", "/demonstrator/", "/fr/demonstrateur/"]) {
+      for (const route of ["/", "/fr/", "/definition/", "/fr/definition/"]) {
         await page.goto(origin + route);
         await page.evaluate(() => document.fonts.ready);
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width, route + " at " + width);
@@ -254,13 +183,11 @@ async function main() {
           observations,
           interactions: [
             "keyboard skip",
-            "three keyboard annotations and direct source links without JavaScript",
-            "mobile contents and keyboard search shortcut",
-            "three source-linked archival readings with and without JavaScript",
+            "reference definition on the first screen in both languages",
+            "keyboard path to the definition and localized language switch",
+            "three component links to canonical sections",
+            "mobile contents, keyboard search shortcut, results and no matches",
             "localized author and founder biographies",
-            "search success and empty",
-            "case disclosure and claim link",
-            "local check match, mismatch and unavailable",
             "narrow/no JavaScript",
           ],
         },
@@ -270,7 +197,7 @@ async function main() {
     );
     console.log(
       observations.length +
-        " viewports, keyboard, fallback and three local check outcomes passed.",
+        " viewports, definition reading, keyboard, search and no-JavaScript checks passed.",
     );
   } finally {
     if (browser) await browser.close();

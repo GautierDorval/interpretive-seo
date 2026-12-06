@@ -4,7 +4,7 @@ Interpretive SEO is an evolution of SEO that brings its technical, documentary a
 
 Le SEO interprétatif désigne une évolution du référencement qui articule ses fondations techniques, documentaires et qualitatives avec le Dual Web et la gouvernance interprétative. Il porte sur les conditions dans lesquelles les moteurs de recherche, les systèmes d’IA et les agents découvrent, relient, interprètent et réutilisent les informations publiées.
 
-The paired definition pages govern the term. This non-commercial reference explains the concept through guides and a fictional archival inventory. Use the relevant edition for a source claim, platform documentation for platform behaviour and observations for empirical results. Declared rules and local checks do not establish external adoption.
+The paired definition pages govern the term. This non-commercial reference explains the concept through its SEO foundations, Dual Web, Interpretive Governance and versioned sources. Use the relevant edition for a source claim, platform documentation for platform behaviour and observations for empirical results. Declared rules and local checks do not establish external adoption.
 
 - Definition: https://interpretive-seo.org/definition/
 - Définition: https://interpretive-seo.org/fr/definition/

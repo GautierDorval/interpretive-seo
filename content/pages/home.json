@@ -3,21 +3,21 @@
   "kind": "home",
   "group": null,
   "related": [
-    "overview",
-    "foundations",
-    "applications"
+    "definition",
+    "references",
+    "context"
   ],
   "en": {
     "route": "/",
     "title": "Interpretive SEO",
-    "summary": "Interpretive SEO examines how search engines and AI systems read and reuse what a site publishes. This reference explains how to trace a claim to its source and check whether its meaning survives in a summary.",
+    "summary": "Definition of Interpretive SEO by Gautier Dorval. Read the reference wording and explore how SEO foundations, Dual Web and Interpretive Governance fit together.",
     "sections": [],
     "modified": "2026-12-06"
   },
   "fr": {
     "route": "/fr/",
     "title": "Le SEO interprétatif",
-    "summary": "Le SEO interprétatif étudie comment les moteurs de recherche et les systèmes d’IA lisent et reprennent ce qu’un site publie. Ce référentiel explique comment remonter à la source d’une affirmation et vérifier ce qu’il en reste dans un résumé.",
+    "summary": "Définition du SEO interprétatif par Gautier Dorval. Retrouvez le texte de référence et le rôle des fondations du SEO, du Dual Web et de la gouvernance interprétative.",
     "sections": [],
     "modified": "2026-12-06"
   }

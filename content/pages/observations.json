@@ -3,7 +3,7 @@
   "kind": "evidence",
   "group": "applications",
   "related": [
-    "demo",
+    "definition",
     "references",
     "legitimacy"
   ],
@@ -25,7 +25,7 @@
       {
         "heading": "Collected answers and a separate case",
         "paragraphs": [
-          "The doctrinal pilot contains 12 French and English answers. Eleven are exact copies and one masks a technical URL. The monograph preserves a separate, actually collected response to a fictional service scenario in sources/t3/reponse.txt. Its result belongs to that question and does not enlarge the pilot."
+          "The doctrinal pilot contains 12 French and English answers. Eleven are exact copies and one masks a technical URL. The monograph preserves a separate, actually collected response to a separate scenario in sources/t3/reponse.txt. Its result belongs to that question and does not enlarge the pilot."
         ],
         "sources": [
           "monograph"
@@ -34,7 +34,7 @@
       {
         "heading": "Deterministic tests and unavailable material",
         "paragraphs": [
-          "The admission bench contains 32 paired deterministic scenarios. The checked property is local admission under specified inputs. A separate set of 560 private items is unavailable for public reproduction. The demonstration on this site adds no third-party responses to any corpus. Rights and redactions follow the notices for each component."
+          "The admission bench contains 32 paired deterministic scenarios. The checked property is local admission under specified inputs. A separate set of 560 private items is unavailable for public reproduction. Rights and redactions follow the notices for each component."
         ],
         "sources": [
           "runtime",
@@ -62,7 +62,7 @@
       {
         "heading": "Des réponses recueillies et un cas distinct",
         "paragraphs": [
-          "Le pilote doctrinal conserve 12 réponses en français et en anglais. Onze sont des copies exactes et une masque une URL technique. La monographie conserve séparément, dans sources/t3/reponse.txt, une réponse réellement obtenue sur un scénario de service fictif. Elle appartient à cette question et laisse l’effectif du pilote à douze."
+          "Le pilote doctrinal conserve 12 réponses en français et en anglais. Onze sont des copies exactes et une masque une URL technique. La monographie conserve séparément, dans sources/t3/reponse.txt, une réponse réellement obtenue sur un scénario distinct. Elle appartient à cette question et laisse l’effectif du pilote à douze."
         ],
         "sources": [
           "monograph"
@@ -71,7 +71,7 @@
       {
         "heading": "Contrôles déterministes et matière inaccessible",
         "paragraphs": [
-          "Le banc d’admission comprend 32 scénarios appariés déterministes. La propriété vérifiée est l’admission locale pour des entrées définies. Un autre ensemble de 560 éléments privés est inaccessible à la reproduction publique. Le démonstrateur de ce site n’ajoute aucune réponse de tiers aux corpus. Les droits et les masquages suivent les notices propres aux pièces."
+          "Le banc d’admission comprend 32 scénarios appariés déterministes. La propriété vérifiée est l’admission locale pour des entrées définies. Un autre ensemble de 560 éléments privés est inaccessible à la reproduction publique. Les droits et les masquages suivent les notices propres aux pièces."
         ],
         "sources": [
           "runtime",

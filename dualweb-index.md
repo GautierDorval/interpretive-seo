@@ -11,8 +11,6 @@
 - https://interpretive-seo.org/fr/context/
 - https://interpretive-seo.org/definition/
 - https://interpretive-seo.org/fr/definition/
-- https://interpretive-seo.org/demonstrator/
-- https://interpretive-seo.org/fr/demonstrateur/
 - https://interpretive-seo.org/dual-web/
 - https://interpretive-seo.org/fr/dual-web/
 - https://interpretive-seo.org/content-and-entities/
@@ -62,6 +60,5 @@
 - https://interpretive-seo.org/dualweb-index.md
 - https://interpretive-seo.org/llm-guidelines.md
 - https://interpretive-seo.org/readme.llm.txt
-- https://interpretive-seo.org/catalog-example.json
 - https://interpretive-seo.org/references.bib
 - https://interpretive-seo.org/version.json

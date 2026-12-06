@@ -5,7 +5,7 @@
   "related": [
     "governance",
     "constraints",
-    "demo"
+    "definition"
   ],
   "en": {
     "route": "/source-precedence/",
@@ -13,9 +13,9 @@
     "summary": "Which document is competent for this particular question? Determine the entity, period and kind of claim before comparing documents.",
     "sections": [
       {
-        "heading": "An inventory and an earlier article disagree",
+        "heading": "Which edition answers the question?",
         "paragraphs": [
-          "For a current catalogue count, consult the dated inventory. To establish what an earlier author could see, consult the edition available at the time. A claim about the language of a manuscript needs evidence about the manuscript itself. Record which document answers each question."
+          "To define a term today, cite the current authorial edition. To explain what a writer could have meant at an earlier date, consult the edition then available. To establish what a third party actually said, use its own dated statement."
         ]
       },
       {
@@ -37,9 +37,9 @@
     "summary": "Quel document est compétent pour cette question précise ? Identifiez l’entité, la période et le type d’affirmation avant de comparer deux documents.",
     "sections": [
       {
-        "heading": "Un inventaire et un article antérieur divergent",
+        "heading": "Quelle édition répond à la question ?",
         "paragraphs": [
-          "Pour compter les notices actuelles, consultez l’inventaire daté. Pour savoir ce qu’un auteur antérieur pouvait lire, consultez l’édition disponible à l’époque. Une affirmation sur la langue d’un manuscrit demande une pièce qui renseigne le manuscrit lui-même. Indiquez quel document répond à chaque question."
+          "Pour définir un terme, citez l’édition de l’auteur en vigueur. Pour expliquer ce qu’un texte antérieur pouvait désigner, consultez l’édition disponible à l’époque. Pour établir le propos d’un tiers, retrouvez sa déclaration datée."
         ]
       },
       {

@@ -10,12 +10,12 @@
   "en": {
     "route": "/context/",
     "title": "Author and provenance",
-    "summary": "Gautier Dorval is the author of Interpretive SEO and the founder of Pagup. This non-commercial reference publishes the bilingual definition, explanatory guides and reading exercises.",
+    "summary": "Gautier Dorval is the author of Interpretive SEO and the founder of Pagup. This non-commercial reference publishes the definition in French and English, the sources behind it and its edition history.",
     "sections": [
       {
         "heading": "The author and Pagup",
         "paragraphs": [
-          "Gautier Dorval publishes his wider body of work on his personal site. He founded Pagup, where he carries out his professional work. The definition of Interpretive SEO and the teaching examples on this site belong to his authored reference."
+          "Gautier Dorval publishes his definitions and research on his own site. His biography at Pagup documents his role as founder. The versioned definition published here is the reference for the meaning he gives Interpretive SEO."
         ],
         "biography": true
       },
@@ -46,12 +46,12 @@
   "fr": {
     "route": "/fr/context/",
     "title": "Auteur et provenance",
-    "summary": "Gautier Dorval est l’auteur du SEO interprétatif et le fondateur de Pagup. Ce site explicatif non commercial réunit la définition bilingue, des guides et des exercices de lecture.",
+    "summary": "Gautier Dorval est l’auteur du SEO interprétatif et le fondateur de Pagup. Ce site explicatif non commercial publie la définition en français et en anglais, ses sources et l’historique de ses éditions.",
     "sections": [
       {
         "heading": "L’auteur et Pagup",
         "paragraphs": [
-          "Gautier Dorval publie ses travaux et ses analyses sur son site personnel. Il a fondé Pagup, où il exerce son activité professionnelle. La définition du SEO interprétatif et les exemples pédagogiques de ce site relèvent de son travail d’auteur."
+          "Gautier Dorval publie ses définitions et ses travaux sur son site personnel. Sa notice chez Pagup documente son rôle de fondateur. La définition versionnée publiée ici fait référence pour le sens qu’il donne au SEO interprétatif."
         ],
         "biography": true
       },

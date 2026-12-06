@@ -8,8 +8,6 @@ import unicodedata
 from html import escape
 from pathlib import Path
 
-from site_example import annotated_excerpt, demonstration, workshop_outline
-
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://interpretive-seo.org"
 LOCALES = {"en": "en", "fr": "fr-CA"}
@@ -31,9 +29,6 @@ SOURCES = json.loads((ROOT / "content/sources.json").read_text(encoding="utf-8")
 IDENTITY = json.loads((ROOT / "content/governance/links.json").read_text(encoding="utf-8"))
 AUTHOR = IDENTITY["author"]
 PAGUP = IDENTITY["professional_context"]
-EXAMPLE = json.loads(
-    (ROOT / "content/catalog-example.json").read_text(encoding="utf-8")
-)
 KINDS = {
     "guide": ("Documentation", "Documentation"),
     "history": ("Edition history", "Historique"),
@@ -41,7 +36,6 @@ KINDS = {
     "definition": ("Term definition", "Définition de référence"),
     "evidence": ("Published observations", "Observations publiées"),
     "references": ("Bibliography", "Bibliographie"),
-    "demo": ("Teaching case", "Cas pédagogique"),
     "search": ("Documentation", "Documentation"),
 }
 GROUP_LABELS = {
@@ -116,9 +110,9 @@ def text_for_search(key, lang):
 def search_page(lang):
     entries = []
     other = tr(lang, "fr", "en")
-    for key, doc in PAGES.items():
-        if key in ("search", "home"):
-            continue
+    keys = ["definition", *(key for key in PAGES if key not in ("definition", "search", "home"))]
+    for key in keys:
+        doc = PAGES[key]
         loc = doc[lang]
         group = doc["group"]
         label = GROUP_LABELS[lang][GROUPS.index(group)] if group else ""
@@ -156,6 +150,8 @@ def paragraphs(section, lang):
             + " · ".join(refs)
             + "</p>"
         )
+    if "topic" in section:
+        body += f'<p class="topic-link">{page_link(section["topic"], lang)}</p>'
     return body
 
 
@@ -200,8 +196,8 @@ def group_nav(lang, key):
     nav = (
         f'<nav aria-label="{contents}">'
         + page_link("home", lang, tr(lang, "Home", "Accueil"), current=key == "home")
+        + page_link("definition", lang, tr(lang, "Definition", "Définition"), current=key == "definition")
         + '<div class="rail-topics">' + "".join(links) + "</div>"
-        + page_link("demo", lang, tr(lang, "Reading workshop", "Atelier de lecture"), current=key == "demo")
         + page_link("observations", lang, tr(lang, "Published observations", "Observations publiées"), current=key == "observations")
         + "</nav>"
     )
@@ -211,50 +207,35 @@ def group_nav(lang, key):
     )
 
 
-def home(lang):
+def home(lang, version):
+    definition = PAGES["definition"][lang]
     title = escape(PAGES["home"][lang]["title"])
     first, _, last = title.rpartition(" ")
-    display = f'{first} <em>{last}</em>' if lang == "fr" else f'<em>{first}</em> {last}'
-    doors = (
-        page_link(
-            "definition",
-            lang,
-            tr(lang, "Read the definition", "Lire la définition"),
-            "button",
-        )
-        + '<a class="text-action" href="#documentation">'
-        + tr(lang, "Explore the documentation", "Explorer la documentation")
-        + "</a>"
-        + page_link(
-            "applications",
-            lang,
-            tr(lang, "Explore examples", "Parcourir les exemples"),
-            "text-action",
-        )
-    )
+    display = f"{first} <em>{last}</em>" if lang == "fr" else f"<em>{first}</em> {last}"
+    canonical = route("definition", lang)
     hero = (
-        f'<section class="hero"><div class="cover"><p class="byline">{attribution(lang)}</p><h1>{display}</h1>'
-        f'<p class="lead">{escape(PAGES["home"][lang]["summary"])}</p><div class="actions">{doors}</div></div>'
-        + annotated_excerpt(lang, EXAMPLE, route("demo", lang)) + "</section>"
+        f'<section class="hero" aria-labelledby="term"><div class="term-heading"><h1 id="term">{display}</h1>'
+        f'<p class="byline">{attribution(lang)}</p></div><div class="term-entry">'
+        f'<p class="edition">{tr(lang, "Reference definition", "Définition de référence")} · {version}</p>'
+        f'<blockquote cite="{canonical}">{escape(definition["summary"])}</blockquote>'
+        f'{page_link("definition", lang, tr(lang, "Read the annotated definition", "Lire la définition commentée"), "definition-link")}</div></section>'
     )
-    directory = []
-    for i, key in enumerate(GROUPS):
-        directory.append(
-            f"<li><h3>{page_link(key, lang, GROUP_LABELS[lang][i])}</h3><p>{escape(PAGES[key][lang]['summary'])}</p></li>"
-        )
+    parts = []
+    for section in definition["sections"]:
+        if "topic" in section:
+            label = escape(section["heading"])
+            fragment = anchor(section["heading"])
+            parts.append(
+                f'<li><h3><a href="{canonical}#{fragment}">{label}</a></h3>'
+                f'<p>{escape(section["paragraphs"][0])}</p></li>'
+            )
+    resources = (page_link("references", lang), page_link("versions", lang), page_link("context", lang))
     return (
         hero
-        + '<section id="documentation" class="directory"><h2>Documentation</h2><ul>'
-        + "".join(directory)
-        + '</ul></section><section class="reading"><h2>'
-        + tr(lang, "Sources and published evidence", "Sources et observations publiées")
-        + "</h2><p>"
-        + page_link("observations", lang)
-        + " · "
-        + page_link("references", lang)
-        + " · "
-        + page_link("versions", lang)
-        + "</p></section>"
+        + f'<section class="directory" aria-labelledby="components"><h2 id="components">{tr(lang, "Understanding the definition", "Comprendre la définition")}</h2>'
+        + '<ul>' + "".join(parts) + '</ul></section>'
+        + f'<section class="reading"><h2>{tr(lang, "Sources and authorship", "Sources et attribution")}</h2><ul>'
+        + "".join(f"<li>{link}</li>" for link in resources) + "</ul></section>"
     )
 
 
@@ -287,11 +268,6 @@ def document(key, lang, version):
     )
     if key == "references":
         body += bibliography(lang)
-    if key == "demo":
-        body += demonstration(lang, EXAMPLE)
-        section_links += "".join(
-            f'<a href="#{fragment}">{label}</a>' for fragment, label in workshop_outline(lang)
-        )
     if key == "search":
         body += search_page(lang)
     kind = tr(lang, *KINDS[doc["kind"]])
@@ -346,7 +322,9 @@ def render(key, lang, version, edition):
     if key in ("home", "context"):
         graph["mentions"] = {"@type": "Organization", "@id": PAGUP["id"], "name": PAGUP["name"],
                              "url": PAGUP["about"][lang], "founder": {"@id": AUTHOR["id"]}}
-    main = home(lang) if key == "home" else document(key, lang, version)
+    if key == "definition":
+        graph["mainEntity"] = graph["about"]
+    main = home(lang, version) if key == "home" else document(key, lang, version)
     return f"""<!doctype html>
 <html lang="{LOCALES[lang]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)}</title><meta name="description" content="{escape(loc["summary"])}"><link rel="canonical" href="{url}">

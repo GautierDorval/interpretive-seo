@@ -3,7 +3,7 @@
   "kind": "guide",
   "group": "governance",
   "related": [
-    "demo",
+    "definition",
     "precedence",
     "legitimacy"
   ],
@@ -15,7 +15,7 @@
       {
         "heading": "A short answer with a condition",
         "paragraphs": [
-          "A short summary can say that the inventory contains thirty records written in French. Calling it a collection of thirty French-language notebooks changes both the unit and the object of the language claim. A faithful summary retains what was counted and what the language describes."
+          "An observation of a single response supports a statement about that response. A summary that says the system always answers this way extends the claim to situations that have not been observed. Keep the system, question, date and scope with the conclusion."
         ]
       },
       {
@@ -35,7 +35,7 @@
       {
         "heading": "Une réponse courte avec ses conditions",
         "paragraphs": [
-          "Un résumé peut préciser que l’inventaire comprend trente notices rédigées en français. Parler de trente carnets francophones change à la fois l’unité comptée et l’objet auquel la langue est attribuée. Un résumé fidèle conserve ces deux précisions."
+          "L’observation d’une réponse permet de décrire cette réponse précise. Écrire qu’un système répond toujours ainsi étend le constat à des situations qui n’ont pas été observées. Conservez le système, la question, la date et la portée avec la conclusion."
         ]
       },
       {
