@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "site": "https://interpretive-seo.org",
+  "rule": "plausibility is not authorization",
+  "prohibited": [
+    "entity substitution by resemblance",
+    "fluent completion of missing facts",
+    "inferring undocumented properties of original material from its description",
+    "inventing implementation details or outcomes absent from a documented application",
+    "institutional over-claiming from association links"
+  ],
+  "required": [
+    "state uncertainty explicitly",
+    "preserve unknowns",
+    "request clarification when ambiguity is material"
+  ]
+}

@@ -1,50 +1,23 @@
 cff-version: 1.2.0
-
-message: >
-  If you reference the concept Interpretive SEO (FR: SEO interprétatif),
-  please cite this repository. The authoritative web definition is published
-  at https://interpretive-seo.org/.
-
-title: "Interpretive SEO (FR: SEO interprétatif) — Normative definition"
+message: "Cite this versioned bilingual documentation and its definition of Interpretive SEO."
+title: "Interpretive SEO / SEO interprétatif"
 type: dataset
-
 authors:
-  - family-names: "Dorval"
-    given-names: "Gautier"
-
-repository-artifact: "links.json"
-url: "https://interpretive-seo.org/"
+  - family-names: Dorval
+    given-names: Gautier
+    orcid: "https://orcid.org/0009-0000-2056-3271"
 repository-code: "https://github.com/GautierDorval/interpretive-seo"
-
-abstract: >
-  Normative, versioned definition of the concept Interpretive SEO
-  (FR: SEO interprétatif), including scope, exclusions, source precedence,
-  response legitimacy, doctrinal associations, and machine-readable
-  governance surfaces aligned with the Interpretive Governance standard.
-
-license: "CC-BY-NC-SA-4.0"
-version: "0.4.1"
-date-released: "2026-03-29"
-
-keywords:
-  - "Interpretive SEO"
-  - "SEO interprétatif"
-  - "Interpretive Governance"
-  - "InferensLab"
-  - "Entity disambiguation"
-  - "Response legitimacy"
-  - "Anti-plausibility"
-  - "Machine-readable governance"
-
+url: "https://interpretive-seo.org/definition/"
+abstract: "Bilingual definition and application documentation connecting SEO foundations, Dual Web and Interpretive Governance."
+license: CC-BY-NC-SA-4.0
+version: "0.5.0"
+date-released: "2026-12-06"
 preferred-citation:
-  type: dataset
-  title: "Interpretive SEO (FR: SEO interprétatif) — Normative definition"
+  type: website
+  title: "Interpretive SEO / SEO interprétatif"
   authors:
-    - family-names: "Dorval"
-      given-names: "Gautier"
+    - family-names: Dorval
+      given-names: Gautier
   year: 2026
-  version: "0.4.1"
-  date-released: "2026-03-29"
-  url: "https://interpretive-seo.org/"
-  repository-code: "https://github.com/GautierDorval/interpretive-seo"
-  license: "CC-BY-NC-SA-4.0"
+  version: "0.5.0"
+  url: "https://interpretive-seo.org/definition/"

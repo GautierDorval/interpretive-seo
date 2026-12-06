@@ -1,0 +1,62 @@
+{
+  "id": "entities",
+  "kind": "guide",
+  "group": "entities",
+  "related": [
+    "definition",
+    "precedence",
+    "applications"
+  ],
+  "en": {
+    "route": "/content-and-entities/",
+    "title": "Content and entities",
+    "summary": "An author, a work and the institution that hosts it are different entities. Naming their roles makes it possible to check an attribution even when a passage is quoted on its own.",
+    "sections": [
+      {
+        "heading": "Draw the boundary around the object",
+        "paragraphs": [
+          "Give the author, the work and its edition distinct identifiers. A person who publishes a quotation is not necessarily its author. State who wrote the quoted words and who selected or commented on them."
+        ]
+      },
+      {
+        "heading": "Preserve the qualifiers",
+        "paragraphs": [
+          "Keep the subject, scope, source and edition with the assertion. A revision date belongs to an edition. Copying it into a field for the creation of the original work changes its meaning."
+        ]
+      },
+      {
+        "heading": "Resolve a stale description",
+        "paragraphs": [
+          "When an author corrects an attribution, date the correction and connect it to the earlier edition. Update both the page and the structured record so readers can reconstruct what changed."
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  },
+  "fr": {
+    "route": "/fr/contenus-et-entites/",
+    "title": "Contenus et entités",
+    "summary": "Une personne, son œuvre et l’institution qui la diffuse sont des entités distinctes. Préciser leur rôle permet de vérifier une attribution même lorsqu’un passage est cité isolément.",
+    "sections": [
+      {
+        "heading": "Délimiter l’objet décrit",
+        "paragraphs": [
+          "Donnez des identifiants distincts à l’auteur, à l’œuvre et à son édition. La personne qui publie une citation peut différer de celle qui en a écrit les mots. Précisez qui signe le propos cité et qui le sélectionne ou le commente."
+        ]
+      },
+      {
+        "heading": "Conserver les conditions",
+        "paragraphs": [
+          "Gardez le sujet, la portée, la source et l’édition avec chaque affirmation. Une date de révision concerne une édition. La recopier dans le champ de création de l’œuvre originale en change le sens."
+        ]
+      },
+      {
+        "heading": "Traiter une description périmée",
+        "paragraphs": [
+          "Lorsqu’un auteur corrige une attribution, datez cette correction et reliez-la à l’édition antérieure. Mettez à jour la page et les données structurées pour que le lecteur puisse retrouver ce qui a changé."
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  }
+}

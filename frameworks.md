@@ -5,8 +5,9 @@ This file lists contextual and doctrinally related surfaces.
 ## Parent standard
 - Interpretive Governance: https://interpretive-governance.org/
 
-## Institutional doctrinal association
-- InferensLab doctrine: https://inferenslab.org/
+## Public research laboratory
+
+InferensLab publishes research programs and observations. [InferensLab](https://inferenslab.org/)
 
 ## Authorial doctrine and framework registry
 - Gautier Dorval doctrine: https://gautierdorval.com/

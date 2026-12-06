@@ -1,0 +1,24 @@
+{
+  "id": "home",
+  "kind": "home",
+  "group": null,
+  "related": [
+    "definition",
+    "references",
+    "context"
+  ],
+  "en": {
+    "route": "/",
+    "title": "Interpretive SEO",
+    "summary": "Definition of Interpretive SEO by Gautier Dorval. Read the reference wording and explore how SEO foundations, Dual Web and Interpretive Governance fit together.",
+    "sections": [],
+    "modified": "2026-12-06"
+  },
+  "fr": {
+    "route": "/fr/",
+    "title": "Le SEO interprétatif",
+    "summary": "Définition du SEO interprétatif par Gautier Dorval. Retrouvez le texte de référence et le rôle des fondations du SEO, du Dual Web et de la gouvernance interprétative.",
+    "sections": [],
+    "modified": "2026-12-06"
+  }
+}

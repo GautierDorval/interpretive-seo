@@ -1,56 +1,57 @@
 (() => {
-  const button = document.querySelector('.menu-toggle');
-  const nav = document.querySelector('[data-nav]');
+  "use strict";
+  const french = document.documentElement.lang.startsWith("fr");
+  const label = (en, fr) => (french ? fr : en);
+  const normalize = (value) =>
+    value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase();
 
-  if (!button || !nav) {
-    return;
+  const toc = document.querySelector(".toc");
+  if (toc && window.matchMedia("(min-width: 65.01rem)").matches)
+    toc.open = true;
+
+  const query = document.querySelector("#query");
+  const searchLink = document.querySelector(".search-link");
+  if (searchLink) {
+    const shortcut = document.createElement("kbd");
+    shortcut.textContent = /Mac|iPhone|iPad/.test(navigator.platform) ? "⌘ K" : "Ctrl K";
+    shortcut.setAttribute("aria-hidden", "true");
+    searchLink.append(shortcut);
+    document.addEventListener("keydown", (event) => {
+      if (!(event.ctrlKey || event.metaKey) || event.altKey || event.shiftKey || event.key.toLowerCase() !== "k") return;
+      event.preventDefault();
+      if (query) query.focus();
+      else location.assign(searchLink.href + "#query");
+    });
   }
-
-  const mobileQuery = window.matchMedia('(max-width: 760px)');
-
-  const setOpen = (open) => {
-    button.setAttribute('aria-expanded', String(open));
-    nav.classList.toggle('is-open', open);
-  };
-
-  const syncMenu = () => {
-    if (!mobileQuery.matches) {
-      setOpen(false);
-      return;
+  if (query) {
+    const results = Array.from(
+      document.querySelectorAll("[data-search]"),
+      (item) => ({
+        item,
+        text: normalize(item.dataset.search),
+      }),
+    );
+    const status = document.querySelector("#result-count");
+    const empty = document.querySelector("#empty-results");
+    function filter() {
+      const terms = normalize(query.value.trim()).split(/\s+/).filter(Boolean);
+      let count = 0;
+      for (const { item, text } of results) {
+        item.hidden = !terms.every((term) => text.includes(term));
+        if (!item.hidden) count += 1;
+      }
+      empty.hidden = count !== 0;
+      status.textContent =
+        count +
+        label(
+          count === 1 ? " matching document" : " matching documents",
+          count > 1 ? " documents trouvés" : " document trouvé",
+        );
     }
-
-    const isOpen = button.getAttribute('aria-expanded') === 'true';
-    nav.classList.toggle('is-open', isOpen);
-  };
-
-  button.addEventListener('click', () => {
-    const isOpen = button.getAttribute('aria-expanded') === 'true';
-    setOpen(!isOpen);
-  });
-
-  nav.addEventListener('click', (event) => {
-    if (!mobileQuery.matches) {
-      return;
-    }
-
-    const link = event.target.closest('a');
-    if (link) {
-      setOpen(false);
-    }
-  });
-
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && mobileQuery.matches && button.getAttribute('aria-expanded') === 'true') {
-      setOpen(false);
-      button.focus();
-    }
-  });
-
-  if (typeof mobileQuery.addEventListener === 'function') {
-    mobileQuery.addEventListener('change', syncMenu);
-  } else if (typeof mobileQuery.addListener === 'function') {
-    mobileQuery.addListener(syncMenu);
+    query.value = new URLSearchParams(location.search).get("q") || "";
+    query.addEventListener("input", filter);
+    document.querySelector("[data-search-ui]").hidden = false;
+    filter();
+    if (location.hash === "#query") query.focus();
   }
-
-  syncMenu();
 })();

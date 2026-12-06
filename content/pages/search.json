@@ -1,0 +1,23 @@
+{
+  "id": "search",
+  "kind": "search",
+  "group": null,
+  "related": [
+    "overview",
+    "references"
+  ],
+  "en": {
+    "route": "/search/",
+    "title": "Search the documentation",
+    "summary": "Find a definition, an application or a source in the published English documentation.",
+    "sections": [],
+    "modified": "2026-12-05"
+  },
+  "fr": {
+    "route": "/fr/recherche/",
+    "title": "Rechercher dans la documentation",
+    "summary": "Retrouvez une définition, une application ou une source dans la documentation française publiée.",
+    "sections": [],
+    "modified": "2026-12-05"
+  }
+}

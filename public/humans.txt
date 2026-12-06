@@ -1,24 +1,26 @@
 /* SITE */
 Name: interpretive-seo.org
-Type: Canonical concept reference (machine-first)
+Type: Non-commercial bilingual reference and explanatory guides
 Languages: English (en), French (fr-CA)
 Web: https://interpretive-seo.org/
 
 /* CONCEPT */
 Name (EN): Interpretive SEO
 Name (FR): SEO interprétatif
-Status: normative definition (conceptual, non-executable)
-Version: 0.4.1
-Release date: 2026-03-29
+Status: term definition and public application documentation
+Version: 0.5.0
+Release date: 2026-12-06
 
 /* AUTHOR AND PROVENANCE */
 Author: Gautier Dorval
-Role: Interpretive governance, entity disambiguation, semantic stabilization
+Role: Author of Interpretive SEO
+Author biography: https://gautierdorval.com/a-propos/ | https://gautierdorval.com/en/about/
+Professional context: Gautier Dorval founded Pagup. https://pagup.com/a-propos/ | https://pagup.com/en/about/
 Canonical identity (human): https://gautierdorval.com/
 Canonical identity (repo): https://github.com/GautierDorval/gautierdorval-identity
 
 /* DOCTRINAL NETWORK */
-Parent standard: https://interpretive-governance.org/
+Parent framework: https://interpretive-governance.org/
 Related public research laboratory: https://inferenslab.org/
 Primary doctrinal source: https://gautierdorval.com/
 Multisite authority arbitration: https://gautierdorval.com/distributed-authority-map.json
@@ -26,9 +28,7 @@ Multisite authority arbitration: https://gautierdorval.com/distributed-authority
 /* CANONICAL REFERENCES */
 Canonical domain: https://interpretive-seo.org/
 Canonical repo: https://github.com/GautierDorval/interpretive-seo
-Hard governance file: https://interpretive-seo.org/ai-governance.json
+Local governance contract: https://interpretive-seo.org/ai-governance.json
 
-/* NORMATIVE SEPARATION */
-The /context/ and /fr/context/ pages are non-normative and provide contextual information only.
-All normative meaning is defined by the hard governance files, root-level artifacts, and /definition/ surfaces on interpretive-seo.org.
-This site is not a portfolio hub, product surface, or commercial front. Cross-site authority conflicts must be arbitrated through gautierdorval.com/distributed-authority-map.json.
+/* REFERENCE SCOPE */
+The English and French definition pages state the meaning of the term. The home page quotes the reference definition. The guides explain its foundations, scope and sources. The local contracts describe the scope of these representations. The historical concordance is at /versions/ and /fr/versions/.

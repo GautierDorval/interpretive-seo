@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://interpretive-seo.org/#website",
+      "url": "https://interpretive-seo.org/",
+      "name": "Interpretive SEO",
+      "about": {
+        "@id": "https://interpretive-seo.org/#term"
+      },
+      "mentions": [
+        {
+          "@id": "https://interpretive-governance.org/#website"
+        },
+        {
+          "@id": "https://inferenslab.org/#website"
+        },
+        {
+          "@id": "https://gautierdorval.com/#website"
+        },
+        {
+          "@id": "https://gautierdorval.com/distributed-authority-map.json#distributed-authority-map"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://interpretive-seo.org/#term",
+      "name": "Interpretive SEO",
+      "alternateName": [
+        "SEO interprétatif",
+        "SEO interpretatif"
+      ],
+      "inDefinedTermSet": "https://interpretive-governance.org/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://interpretive-governance.org/#website",
+      "name": "Interpretive Governance",
+      "url": "https://interpretive-governance.org/",
+      "description": "Parent interpretive standard referenced by Interpretive SEO."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://inferenslab.org/#website",
+      "name": "InferensLab",
+      "url": "https://inferenslab.org/",
+      "description": "Website of InferensLab, a public research laboratory (bounded research programs, preregistered protocols, evidence states), related to the Interpretive SEO doctrinal network. It grants no accreditation and does not override the term definition."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://gautierdorval.com/#website",
+      "name": "Gautier Dorval",
+      "url": "https://gautierdorval.com/",
+      "description": "Primary doctrinal source and authorial context surface."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://gautierdorval.com/distributed-authority-map.json#distributed-authority-map",
+      "name": "Distributed authority map",
+      "url": "https://gautierdorval.com/distributed-authority-map.json",
+      "description": "Cross-site authority allocation map used for multisite role arbitration, hierarchy clarification, and conflict resolution across the public doctrinal ecosystem."
+    }
+  ]
+}

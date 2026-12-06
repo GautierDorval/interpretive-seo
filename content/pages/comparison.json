@@ -1,0 +1,88 @@
+{
+  "id": "comparison",
+  "kind": "guide",
+  "group": "overview",
+  "related": [
+    "definition",
+    "observations",
+    "references"
+  ],
+  "en": {
+    "route": "/seo-geo-aeo/",
+    "title": "SEO, Entity SEO, GEO and AEO",
+    "summary": "The same page can answer several professional questions. Compare approaches by the object changed, the reference used and the outcome actually evaluated.",
+    "sections": [
+      {
+        "heading": "Different questions about the same page",
+        "paragraphs": [
+          "Technical SEO can identify a crawl failure. Entity SEO can distinguish a person from the institution that publishes their work. Answer Engine Optimization (AEO) can make a specific answer easier to extract. GEO examines how sources appear in generated results. Interpretive SEO asks whether a claim retains its meaning, attribution and scope when it is reused. These questions can overlap."
+        ],
+        "sources": [
+          "geo",
+          "google"
+        ]
+      },
+      {
+        "heading": "Compare the units of evaluation",
+        "paragraphs": [
+          "Martinez separates retrieval, citation, incorporation and later effects across a heterogeneous research corpus. Wu and colleagues combine rewriting with fidelity checks and attribution metrics in a defined evaluation setting. Khan proposes separating brand mention, alignment with a profile and sentiment. Agreement with a brand profile still leaves independent factual verification open."
+        ],
+        "sources": [
+          "martinez",
+          "wu",
+          "khan"
+        ]
+      },
+      {
+        "heading": "Governance and limits of comparison",
+        "paragraphs": [
+          "Wen and colleagues examine concentration, disclosure and auditability. Microsoft describes provenance and grounding in the role of a search index. Neither source tests Gautier Dorval’s framework. The contribution proposed here is the explicit connection between source design, projection and interpretation within SEO. Comparative superiority would require comparable inputs and outcomes."
+        ],
+        "sources": [
+          "wen",
+          "bing"
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  },
+  "fr": {
+    "route": "/fr/seo-geo-aeo/",
+    "title": "SEO, SEO des entités, GEO et AEO",
+    "summary": "Une même page soulève plusieurs questions professionnelles. Comparez les approches selon l’objet modifié, la référence retenue et le résultat effectivement évalué.",
+    "sections": [
+      {
+        "heading": "Plusieurs questions sur une même page",
+        "paragraphs": [
+          "Le SEO technique peut repérer une rupture d’exploration. Le SEO des entités peut distinguer une personne de l’institution qui publie ses travaux. L’optimisation pour les moteurs de réponse (AEO) peut faciliter l’extraction d’une réponse ciblée. Le GEO étudie la représentation des sources dans les résultats générés. Le SEO interprétatif examine si une affirmation conserve son sens, son attribution et sa portée lorsqu’elle est reprise. Ces questions peuvent se recouper."
+        ],
+        "sources": [
+          "geo",
+          "google"
+        ]
+      },
+      {
+        "heading": "Comparer les unités évaluées",
+        "paragraphs": [
+          "Martinez distingue récupération, citation, incorporation et effets ultérieurs dans une littérature hétérogène. Wu et ses collègues combinent réécriture, vérifications de fidélité et mesures d’attribution dans un cadre délimité. Khan propose de séparer mention de marque, concordance avec un profil et sentiment. L’accord avec un profil déclaré laisse ouverte la vérification indépendante des faits."
+        ],
+        "sources": [
+          "martinez",
+          "wu",
+          "khan"
+        ]
+      },
+      {
+        "heading": "Gouvernance et limites de comparaison",
+        "paragraphs": [
+          "Wen et ses collègues étudient la concentration, la divulgation et les possibilités d’audit. Microsoft décrit la provenance et l’ancrage des réponses dans un index de recherche. Ces sources n’évaluent pas le cadre de Gautier Dorval. La contribution proposée ici relie explicitement conception des sources, projections et interprétation dans le travail SEO. Une supériorité comparative demanderait des entrées et des résultats comparables."
+        ],
+        "sources": [
+          "wen",
+          "bing"
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  }
+}

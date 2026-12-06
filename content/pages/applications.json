@@ -1,0 +1,70 @@
+{
+  "id": "applications",
+  "kind": "guide",
+  "group": "applications",
+  "related": [
+    "definition",
+    "observations",
+    "entities"
+  ],
+  "en": {
+    "route": "/applications/",
+    "title": "Applications and evaluation",
+    "summary": "How does a summary change a source? Two short examples illustrate attribution and scope. Both can be checked against the wording on the original page.",
+    "sections": [
+      {
+        "heading": "The right document, the wrong author",
+        "paragraphs": [
+          "Suppose an article quotes a historian. A search summary attributes the quotation to the journalist whose byline appears on the page. The summary has located the article but changed the speaker. Compare the two attributions against the passage and its citation."
+        ]
+      },
+      {
+        "heading": "When a summary drops an exception",
+        "paragraphs": [
+          "Fictional example. A museum says its galleries open on Sundays except during exhibition installations. A summary repeats the opening hours and drops the exception. Check the dated notice, then confirm that the exception accompanies the hours on the page and in its structured data. Counting citations to the museum would miss the omission."
+        ]
+      },
+      {
+        "heading": "Record one question per measure",
+        "paragraphs": [
+          "Document access with a dated request. Indexing requires evidence from the relevant index. A visibility measure specifies a set of queries and a sampling window. To examine fidelity, compare individual claims with the source edition. Publish each measure’s denominator and the questions its evidence leaves open."
+        ],
+        "sources": [
+          "martinez",
+          "bing"
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  },
+  "fr": {
+    "route": "/fr/applications/",
+    "title": "Applications et évaluation",
+    "summary": "Comment un résumé peut-il changer le sens d’une source ? Deux exemples courts illustrent l’attribution et la portée. Dans chaque cas, la vérification part du texte de la page d’origine.",
+    "sections": [
+      {
+        "heading": "Le bon document attribué à la mauvaise personne",
+        "paragraphs": [
+          "Un article cite une historienne. Imaginons qu’un résumé attribue la citation au journaliste dont le nom figure en tête de page. Le résumé a retrouvé l’article, puis changé la personne qui parle. Les deux attributions peuvent se vérifier dans le passage cité et sa référence."
+        ]
+      },
+      {
+        "heading": "Quand un résumé fait disparaître une exception",
+        "paragraphs": [
+          "Exemple fictif. Un musée indique que ses galeries sont ouvertes le dimanche, sauf pendant le montage d’une exposition. Un résumé reprend l’horaire et perd cette exception. Relisez l’avis daté, puis vérifiez que l’exception accompagne aussi l’horaire dans la page et ses données structurées. Compter les citations du musée ne révélerait pas cette omission."
+        ]
+      },
+      {
+        "heading": "Associer une question à chaque mesure",
+        "paragraphs": [
+          "Un accès se documente par une requête datée. L’indexation exige une pièce issue de l’index concerné. Une mesure de visibilité précise ses requêtes et sa fenêtre d’échantillonnage. Pour examiner la fidélité, comparez chaque affirmation avec l’édition citée. Publiez le dénominateur de chaque mesure et les questions que les pièces laissent ouvertes."
+        ],
+        "sources": [
+          "martinez",
+          "bing"
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  }
+}

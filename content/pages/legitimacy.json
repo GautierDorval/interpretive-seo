@@ -1,0 +1,58 @@
+{
+  "id": "legitimacy",
+  "kind": "guide",
+  "group": "governance",
+  "related": [
+    "precedence",
+    "plausibility",
+    "observations"
+  ],
+  "en": {
+    "route": "/response-legitimacy/",
+    "title": "Response legitimacy",
+    "summary": "What part of a question can the available source support? Tie the answer to an object, scope, competent source and applicable conditions.",
+    "sections": [
+      {
+        "heading": "Separate the two questions",
+        "paragraphs": [
+          "“What does this term mean, and do search engines use it in that sense?” asks two questions. The author’s definition can answer the first. To answer the second, identify a search engine, a query and an observed result."
+        ]
+      },
+      {
+        "heading": "From a declaration to an observation",
+        "paragraphs": [
+          "The Q-Layer reference describes conditions for a response. An implementation may check specified inputs locally. Testing an implementation establishes its behaviour on those inputs. A statement about a third-party model needs a retained answer, date, question and source."
+        ],
+        "sources": [
+          "qlayer",
+          "runtime"
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  },
+  "fr": {
+    "route": "/fr/legitimite-de-reponse/",
+    "title": "Légitimité de réponse",
+    "summary": "Quelle partie d’une demande les sources permettent-elles de traiter ? Rattachez la réponse à un objet, à une portée, à une source compétente et aux conditions applicables.",
+    "sections": [
+      {
+        "heading": "Distinguer les deux questions",
+        "paragraphs": [
+          "« Que signifie ce terme, et les moteurs de recherche l’emploient-ils dans ce sens ? » soulève deux questions. La définition de l’auteur permet de répondre à la première. Pour répondre à la seconde, il faut préciser le moteur, la requête et le résultat observé."
+        ]
+      },
+      {
+        "heading": "De la déclaration à l’observation",
+        "paragraphs": [
+          "La référence publique du Q-Layer décrit les conditions de réponse. Une implémentation peut vérifier certaines entrées localement. Son essai établit son comportement sur ces entrées. Décrire un modèle tiers exige une réponse conservée, une date, la question posée et sa provenance."
+        ],
+        "sources": [
+          "qlayer",
+          "runtime"
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  }
+}

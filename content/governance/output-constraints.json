@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0",
+  "site": "https://interpretive-seo.org",
+  "publicRole": [
+    "definitions",
+    "boundaries",
+    "source precedence",
+    "response legitimacy",
+    "doctrinal associations",
+    "refusal conditions",
+    "documented applications",
+    "illustrations distinguished from documented observations"
+  ],
+  "forbidden": [
+    "calibrated scoring",
+    "private execution protocols",
+    "private datasets",
+    "claims of engine enforcement"
+  ],
+  "confidenceRule": "confidence must track declared support, not fluency"
+}

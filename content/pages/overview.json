@@ -1,0 +1,72 @@
+{
+  "id": "overview",
+  "kind": "guide",
+  "group": "overview",
+  "related": [
+    "definition",
+    "foundations",
+    "comparison"
+  ],
+  "en": {
+    "route": "/overview/",
+    "title": "Understanding the framework",
+    "summary": "A search result can point to the right page while its summary attributes the claim to the wrong person. Interpretive SEO examines what must remain identifiable when information is reused.",
+    "sections": [
+      {
+        "heading": "Read the site as a set of claims",
+        "paragraphs": [
+          "A page may quote a researcher and then give the editor’s interpretation. If a summary attributes both statements to the researcher, it changes who is speaking. Check the passage, the speaker and the source cited for each claim."
+        ]
+      },
+      {
+        "heading": "How the responsibilities connect",
+        "paragraphs": [
+          "Crawlability gives a system access to the text. The editorial structure identifies the author and the speaker. Linked data can carry those roles into another format. The source policy identifies the edition to use if two versions disagree."
+        ]
+      },
+      {
+        "heading": "Where the other references fit",
+        "paragraphs": [
+          "Interpretive Governance supplies the parent framework. The SSA-E + A2 + Dual Web edition documents its own components and their maturity. This site applies those references to SEO. Public observations belong to the datasets that recorded them. The relationship between these works gives each a specific job."
+        ],
+        "sources": [
+          "parent",
+          "doctrine",
+          "study"
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  },
+  "fr": {
+    "route": "/fr/comprendre/",
+    "title": "Comprendre le cadre",
+    "summary": "Un résultat de recherche peut citer la bonne page tout en attribuant une affirmation à la mauvaise personne. Le SEO interprétatif examine ce qui doit rester identifiable quand une information est reprise.",
+    "sections": [
+      {
+        "heading": "Lire le site comme un ensemble d’affirmations",
+        "paragraphs": [
+          "Une page peut citer une chercheuse, puis donner l’interprétation de la rédaction. Si un résumé attribue les deux passages à la chercheuse, il change l’auteur du propos. Pour vérifier l’attribution, retrouvez le passage, la personne qui parle et la source citée."
+        ]
+      },
+      {
+        "heading": "Relier les responsabilités",
+        "paragraphs": [
+          "L’exploration donne accès au texte. Sa structure éditoriale distingue l’auteur de la personne citée. Les données structurées peuvent conserver ces rôles dans un autre format. La politique des sources indique quelle édition consulter lorsque deux versions divergent."
+        ]
+      },
+      {
+        "heading": "Situer les références",
+        "paragraphs": [
+          "La gouvernance interprétative fournit le cadre parent. L’édition SSA-E + A2 + Dual Web décrit ses composantes et leur maturité. Ce site documente leur application au SEO. Les observations publiques relèvent des jeux de données qui les ont conservées. Chaque renvoi correspond donc à une compétence précise."
+        ],
+        "sources": [
+          "parent",
+          "doctrine",
+          "study"
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  }
+}
