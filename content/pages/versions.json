@@ -1,0 +1,116 @@
+{
+  "id": "versions",
+  "kind": "history",
+  "group": "references",
+  "related": [
+    "definition",
+    "context",
+    "references"
+  ],
+  "en": {
+    "route": "/versions/",
+    "title": "Definition history and concordance",
+    "summary": "Concept version 0.5.0 records a change in scope. Earlier definitions already addressed attribution, entities, Dual Web and drift. This edition expressly includes technical and documentary SEO foundations and public applications.",
+    "sections": [
+      {
+        "heading": "Which earlier state?",
+        "paragraphs": [
+          "The March 29 change introduced v0.4.1. On November 20 the definition added reconstruction fidelity as a related property. The November 29 integration linked the monograph. The December revision compares against the exact e15a569 tree."
+        ],
+        "sources": [
+          "march",
+          "november",
+          "previous"
+        ]
+      },
+      {
+        "heading": "What changed in the definition",
+        "paragraphs": [
+          "The former exclusion of page-level optimization becomes a system-level objective that permits targeted page work. Technical SEO and content SEO supply foundations. The previous mention of Dual Web becomes an account of correspondence, provenance and maintenance. Reconstruction fidelity remains one property among those examined."
+        ],
+        "sources": [
+          "previous"
+        ]
+      },
+      {
+        "heading": "Which restrictions changed?",
+        "paragraphs": [
+          "The earlier content policy excluded public operating procedures. This edition explains applications through documented examples and distinguishes teaching cases from observations. Source precedence depends on the claim and on which source can support it."
+        ],
+        "sources": [
+          "policy-old",
+          "governance-old"
+        ]
+      },
+      {
+        "heading": "How to cite a revision",
+        "paragraphs": [
+          "VERSION identifies the concept. The documentation edition identifies the published corpus. A Git commit identifies the exact source and Cloudflare identifies the deployed artifact. The related works have their own editions and DOIs. The repository citation identifies this definition separately."
+        ]
+      },
+      {
+        "heading": "Who maintains the definition?",
+        "paragraphs": [
+          "Gautier Dorval maintains the bilingual definition on this site. The public authority map v2.3.0 assigns the shared definitions registry to gautierdorval.com. The concept registry on the author’s site identifies the reference it cites for Interpretive SEO."
+        ],
+        "sources": [
+          "map"
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  },
+  "fr": {
+    "route": "/fr/versions/",
+    "title": "Historique de la définition et concordance",
+    "summary": "La version 0.5.0 du concept consigne une révision de portée. Les états antérieurs traitaient déjà de l’attribution, des entités, du Dual Web et des dérives. La nouvelle édition explicite les fondations techniques et documentaires du SEO et ouvre la documentation aux applications publiques.",
+    "sections": [
+      {
+        "heading": "Quel état antérieur comparer ?",
+        "paragraphs": [
+          "La modification du 29 mars introduisait la v0.4.1. Le 20 novembre, la définition a précisé le rôle de la fidélité de reconstruction. L’intégration du 29 novembre a relié la monographie. La révision de décembre prend l’arbre exact e15a569 comme point de comparaison."
+        ],
+        "sources": [
+          "march",
+          "november",
+          "previous"
+        ]
+      },
+      {
+        "heading": "Ce qui évolue dans la définition",
+        "paragraphs": [
+          "L’ancienne exclusion des interventions sur des pages isolées devient un objectif à l’échelle du système qui permet des corrections ciblées. Le SEO technique et le SEO de contenu fournissent une partie du socle. Le Dual Web passe d’une mention à une explication des correspondances, de leur provenance et de leur entretien. La fidélité de reconstruction demeure une propriété à évaluer parmi d’autres."
+        ],
+        "sources": [
+          "previous"
+        ]
+      },
+      {
+        "heading": "Quelles exclusions sont révisées ?",
+        "paragraphs": [
+          "L’ancienne politique éditoriale excluait les procédures publiques. Cette édition explique les applications par des exemples documentés et distingue les cas pédagogiques des observations. La préséance dépend de l’affirmation et de la source compétente pour l’étayer."
+        ],
+        "sources": [
+          "policy-old",
+          "governance-old"
+        ]
+      },
+      {
+        "heading": "Citer une révision",
+        "paragraphs": [
+          "VERSION identifie le concept. L’édition documentaire identifie le corpus publié. Un commit Git fixe la source exacte et Cloudflare identifie l’artefact déployé. Les travaux associés ont leurs propres éditions et DOI. La citation du dépôt identifie séparément cette définition."
+        ]
+      },
+      {
+        "heading": "Qui maintient la définition ?",
+        "paragraphs": [
+          "Gautier Dorval maintient la définition bilingue sur ce site. La carte publique d’autorité v2.3.0 attribue le registre commun des définitions à gautierdorval.com. Le registre des concepts du site de l’auteur indique la référence qu’il cite pour le SEO interprétatif."
+        ],
+        "sources": [
+          "map"
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  }
+}

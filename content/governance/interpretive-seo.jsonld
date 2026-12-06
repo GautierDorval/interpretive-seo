@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "@id": "https://interpretive-seo.org/interpretive-seo.jsonld#interpretive-seo",
+  "name": [
+    {
+      "@value": "Interpretive SEO",
+      "@language": "en"
+    },
+    {
+      "@value": "SEO interprétatif",
+      "@language": "fr-CA"
+    }
+  ],
+  "alternateName": [
+    {
+      "@value": "Interpretive SEO",
+      "@language": "en"
+    },
+    {
+      "@value": "SEO interprétatif",
+      "@language": "fr-CA"
+    },
+    {
+      "@value": "SEO interpretatif",
+      "@language": "fr-CA"
+    }
+  ],
+  "inDefinedTermSet": "https://interpretive-governance.org/"
+}

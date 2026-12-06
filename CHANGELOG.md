@@ -1,5 +1,13 @@
 # Changelog — Interpretive SEO (FR: SEO interprétatif)
 
+## v0.5.0 — 2026-12-06
+
+- Machine contracts identify InferensLab as a public research laboratory. Current SSA-E + A2 and Q-Layer links point to the immutable v1.4.0 source. The role and edition field names replace their older institutional and v1.2.0 labels.
+
+- Expanded the definition to include technical and documentary SEO foundations, Dual Web and governance from source design through evaluation. The reference explains applications through documented examples. The former workshop URLs redirect to the corresponding definition.
+- Added a bilingual reference centered on the definition, its conceptual foundations, search and a version concordance. Canonical routes, governance projections and the sitemap share a registry.
+- The March v0.4.1 label persisted through the November 20 reconstruction-fidelity addition and the November 29 monograph link. The previous edition is identified by source e15a569, without a retroactive tag.
+
 ## v0.4.1 — 2026-03-29
 
 ### Added

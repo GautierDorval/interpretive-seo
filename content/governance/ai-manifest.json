@@ -1,0 +1,58 @@
+{
+  "name": "Interpretive SEO",
+  "type": "canonical-concept-reference",
+  "status": "versioned term definition and public application documentation",
+  "canonical": "https://interpretive-seo.org/",
+  "language": [
+    "en",
+    "fr-CA"
+  ],
+  "entrypoints": {
+    "root": "https://interpretive-seo.org/",
+    "definition": "https://interpretive-seo.org/definition/",
+    "context": "https://interpretive-seo.org/context/",
+    "sourcePrecedence": "https://interpretive-seo.org/source-precedence/",
+    "responseLegitimacy": "https://interpretive-seo.org/response-legitimacy/",
+    "antiPlausibility": "https://interpretive-seo.org/anti-plausibility/",
+    "outputConstraints": "https://interpretive-seo.org/output-constraints/",
+    "links": "https://interpretive-seo.org/links.json",
+    "llms": "https://interpretive-seo.org/llms.txt",
+    "llmsFull": "https://interpretive-seo.org/llms-full.txt",
+    "humans": "https://interpretive-seo.org/humans.txt",
+    "wellKnownAIGovernance": "https://interpretive-seo.org/.well-known/ai-governance.json",
+    "root_fr": "https://interpretive-seo.org/fr/",
+    "definition_fr": "https://interpretive-seo.org/fr/definition/",
+    "context_fr": "https://interpretive-seo.org/fr/context/",
+    "sourcePrecedence_fr": "https://interpretive-seo.org/fr/precedence-des-sources/",
+    "responseLegitimacy_fr": "https://interpretive-seo.org/fr/legitimite-de-reponse/",
+    "antiPlausibility_fr": "https://interpretive-seo.org/fr/anti-plausibilite/",
+    "outputConstraints_fr": "https://interpretive-seo.org/fr/contraintes-de-sortie/",
+    "distributedAuthorityMap": "https://gautierdorval.com/distributed-authority-map.json",
+    "inventory": "https://interpretive-seo.org/doctrine-index.json"
+  },
+  "upstream": {
+    "repo": "https://github.com/GautierDorval/interpretive-seo",
+    "interpretiveGovernance": "https://interpretive-governance.org/",
+    "inferenslab": "https://inferenslab.org/",
+    "ssaEA2Doctrine": "https://github.com/GautierDorval/ssa-e-a2-doctrine/tree/944608145eebdfa8ca5e6f1c6aa7a3c0be777886",
+    "qLayer": "https://github.com/GautierDorval/ssa-e-a2-doctrine/blob/944608145eebdfa8ca5e6f1c6aa7a3c0be777886/layers/q-layer.md",
+    "distributedAuthorityMap": "https://gautierdorval.com/distributed-authority-map.json"
+  },
+  "provenance": {
+    "authorName": "Gautier Dorval",
+    "authorUrl": "https://gautierdorval.com/",
+    "canonicalIdentityRepo": "https://github.com/GautierDorval/gautierdorval-identity",
+    "publicResearchLaboratory": "https://inferenslab.org/"
+  },
+  "normativeSeparation": {
+    "notPortfolioSurface": true,
+    "notCommercialSurface": true,
+    "multisiteConflictResolution": "https://gautierdorval.com/distributed-authority-map.json",
+    "authorityMapScope": "The distributed authority map v2.3.0 assigns public.canonical-definitions to the definitions registry of gautierdorval.com. It has no term-specific allocation for Interpretive SEO. Within this corpus the author maintains the specialized definition. For cross-property attribution, consult the published seo-interpretatif entry in https://gautierdorval.com/concept-registry.json. Changing its destination requires an admitted registry revision. Documenting applications grants no cross-site operational authority."
+  },
+  "machineReferences": {
+    "jsonldDefinedTerm": "https://interpretive-seo.org/interpretive-seo.jsonld",
+    "entityGraph": "https://interpretive-seo.org/entity-graph.jsonld",
+    "datasetDeclaration": "https://interpretive-seo.org/datasets.jsonld"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "plausibility",
+  "kind": "guide",
+  "group": "governance",
+  "related": [
+    "entities",
+    "legitimacy",
+    "definition"
+  ],
+  "en": {
+    "route": "/anti-plausibility/",
+    "title": "Handling plausible but unsupported claims",
+    "summary": "A detail can be plausible and still lack evidence. Check what the source establishes before repeating it in a definition, a profile or a summary.",
+    "sections": [
+      {
+        "heading": "Keep four outcomes available",
+        "paragraphs": [
+          "A claim can be supported by the source, contradicted by it, undocumented or inapplicable to the subject. A dated edition establishes what its author wrote. It cannot, by itself, establish that a search engine adopted that meaning."
+        ]
+      },
+      {
+        "heading": "Keep the missing fact visible",
+        "paragraphs": [
+          "Name the missing evidence. Several people repeating an attribution without identifying its source does not establish who first used the term. Keep that uncertainty visible in summaries and exports."
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  },
+  "fr": {
+    "route": "/fr/anti-plausibilite/",
+    "title": "Traiter une affirmation plausible sans preuve",
+    "summary": "Un détail vraisemblable peut rester sans preuve. Vérifiez ce que la source établit avant de le reprendre dans une définition, une biographie ou un résumé.",
+    "sections": [
+      {
+        "heading": "Garder quatre issues possibles",
+        "paragraphs": [
+          "Une affirmation peut être étayée par la source, contredite, inconnue ou sans objet. Une édition datée établit ce que son auteur a écrit. À elle seule, elle ne permet pas de conclure qu’un moteur de recherche emploie le terme dans ce sens."
+        ]
+      },
+      {
+        "heading": "Rendre la lacune visible",
+        "paragraphs": [
+          "Nommez la pièce manquante. Une attribution reprise par plusieurs personnes sans source identifiable laisse ouverte la question de l’origine du terme. Conservez cette incertitude dans les résumés et les exports."
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "precedence",
+  "kind": "guide",
+  "group": "governance",
+  "related": [
+    "governance",
+    "constraints",
+    "definition"
+  ],
+  "en": {
+    "route": "/source-precedence/",
+    "title": "Source precedence",
+    "summary": "Which document is competent for this particular question? Determine the entity, period and kind of claim before comparing documents.",
+    "sections": [
+      {
+        "heading": "Which edition answers the question?",
+        "paragraphs": [
+          "To define a term today, cite the current authorial edition. To explain what a writer could have meant at an earlier date, consult the edition then available. To establish what a third party actually said, use its own dated statement."
+        ]
+      },
+      {
+        "heading": "When projections disagree",
+        "paragraphs": [
+          "Record both values, dates and origins. Trace them to the editorial source. Until the discrepancy is resolved, qualify the answer or withhold the contested claim. A structured file can have priority for a technical contract without deciding the truth of an external assertion."
+        ],
+        "sources": [
+          "parent",
+          "map"
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  },
+  "fr": {
+    "route": "/fr/precedence-des-sources/",
+    "title": "Préséance des sources",
+    "summary": "Quel document est compétent pour cette question précise ? Identifiez l’entité, la période et le type d’affirmation avant de comparer deux documents.",
+    "sections": [
+      {
+        "heading": "Quelle édition répond à la question ?",
+        "paragraphs": [
+          "Pour définir un terme, citez l’édition de l’auteur en vigueur. Pour expliquer ce qu’un texte antérieur pouvait désigner, consultez l’édition disponible à l’époque. Pour établir le propos d’un tiers, retrouvez sa déclaration datée."
+        ]
+      },
+      {
+        "heading": "Des projections divergent",
+        "paragraphs": [
+          "Consignez les deux valeurs, les dates et les origines. Remontez à la source éditoriale. Jusqu’à résolution du conflit, qualifiez la réponse ou suspendez l’affirmation contestée. Un fichier structuré peut faire autorité pour un contrat technique sans établir la vérité d’une assertion externe."
+        ],
+        "sources": [
+          "parent",
+          "map"
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "foundations",
+  "kind": "guide",
+  "group": "foundations",
+  "related": [
+    "entities",
+    "dual-web",
+    "applications"
+  ],
+  "en": {
+    "route": "/seo-foundations/",
+    "title": "SEO foundations",
+    "summary": "Access, navigation and editorial quality make a source usable. Check what a reader or crawler can actually reach before drawing conclusions about indexing or interpretation.",
+    "sections": [
+      {
+        "heading": "Access, crawling and indexing",
+        "paragraphs": [
+          "Request the actual URL and read its final document. A 200 response can contain a navigation shell, a refresh or a generic home page. Compare the title, language and defining passage. Then inspect what is readable without interaction and what the rendered interface adds.",
+          "An HTTP access documents an exchange. Indexing is a separate decision inside a particular search service. Retrieval for a specific question requires its own evidence. The Robots Exclusion Protocol describes crawler access preferences. Protected material requires access control."
+        ],
+        "sources": [
+          "pages",
+          "robots",
+          "google"
+        ]
+      },
+      {
+        "heading": "Architecture and internal links",
+        "paragraphs": [
+          "A definition can link directly to its author, sources and previous editions. Name each link for what the reader will find. Someone arriving from search should be able to identify the current edition without having to start from the home page."
+        ]
+      },
+      {
+        "heading": "Quality, accessibility and maintenance",
+        "paragraphs": [
+          "Place dates and limitations beside the claims they qualify. If a control reveals an exception, keep the same information readable in the initial HTML, on a narrow screen and with a keyboard. Test page speed separately from the accuracy of the description."
+        ],
+        "sources": [
+          "helpful",
+          "wcag"
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  },
+  "fr": {
+    "route": "/fr/fondations-seo/",
+    "title": "Les fondations du SEO",
+    "summary": "L’accès aux pages, la navigation et la qualité éditoriale rendent une source utilisable. Vérifiez ce qu’un lecteur ou un robot peut atteindre avant de conclure sur l’indexation ou l’interprétation.",
+    "sections": [
+      {
+        "heading": "Accès, exploration et indexation",
+        "paragraphs": [
+          "Demandez l’adresse réelle et lisez le document final. Un statut 200 peut accompagner une interface vide, un rafraîchissement ou un accueil générique. Comparez le titre, la langue et le passage déterminant. Examinez ensuite ce qui est lisible sans interaction et ce que l’interface rend en plus.",
+          "Un accès HTTP documente un échange. L’indexation relève d’une décision propre à un moteur. La récupération pour une question précise demande une preuve distincte. Le protocole robots décrit les préférences d’exploration. Un document confidentiel exige un contrôle d’accès."
+        ],
+        "sources": [
+          "pages",
+          "robots",
+          "google"
+        ]
+      },
+      {
+        "heading": "Architecture et maillage",
+        "paragraphs": [
+          "Une définition peut renvoyer directement à son auteur, à ses sources et à ses éditions antérieures. Nommez chaque lien selon sa destination. Un lecteur qui arrive d’un moteur de recherche doit pouvoir retrouver l’édition en vigueur depuis la page consultée."
+        ]
+      },
+      {
+        "heading": "Qualité, accessibilité et entretien",
+        "paragraphs": [
+          "Placez les dates et les limites près des affirmations qu’elles qualifient. Si un contrôle révèle une exception, rendez-la aussi lisible dans le HTML initial, sur écran étroit et au clavier. Vérifiez séparément la vitesse d’affichage et l’exactitude de la description."
+        ],
+        "sources": [
+          "helpful",
+          "wcag"
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  }
+}

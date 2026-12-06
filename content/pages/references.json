@@ -1,0 +1,24 @@
+{
+  "id": "references",
+  "kind": "references",
+  "group": "references",
+  "related": [
+    "versions",
+    "comparison",
+    "observations"
+  ],
+  "en": {
+    "route": "/references/",
+    "title": "References and editions",
+    "summary": "Choose the source for the question. An edition records what its author published, an archived observation supports a bounded finding, and technical documentation describes a platform’s behaviour.",
+    "sections": [],
+    "modified": "2026-12-06"
+  },
+  "fr": {
+    "route": "/fr/references/",
+    "title": "Références et éditions",
+    "summary": "Choisissez la source selon la question. Une édition fixe ce que son auteur a publié, une observation archivée étaye un constat circonscrit et une documentation technique décrit le fonctionnement d’une plateforme.",
+    "sections": [],
+    "modified": "2026-12-06"
+  }
+}

@@ -6,7 +6,6 @@
       "@id": "https://interpretive-seo.org/#website",
       "url": "https://interpretive-seo.org/",
       "name": "Interpretive SEO",
-      "description": "Public doctrinal term reference for Interpretive SEO.",
       "about": {
         "@id": "https://interpretive-seo.org/#term"
       },
@@ -22,8 +21,15 @@
         },
         {
           "@id": "https://gautierdorval.com/distributed-authority-map.json#distributed-authority-map"
+        },
+        {
+          "@id": "https://pagup.com#organization"
         }
-      ]
+      ],
+      "description": "Non-commercial bilingual reference explaining Interpretive SEO.",
+      "author": {
+        "@id": "https://gautierdorval.com/#person"
+      }
     },
     {
       "@type": "DefinedTerm",
@@ -33,10 +39,21 @@
         "SEO interprétatif",
         "SEO interpretatif"
       ],
-      "url": "https://interpretive-seo.org/",
       "inDefinedTermSet": "https://interpretive-governance.org/",
-      "description": "Interpretive SEO is a discipline focused on stabilizing how search engines and generative AI systems interpret and infer meaning from entities and web content, in order to reduce attribution errors and scope drift.",
-      "isBasedOn": "https://github.com/GautierDorval/interpretive-seo"
+      "description": [
+        {
+          "@language": "en",
+          "@value": "Interpretive SEO is an evolution of SEO that brings its technical, documentary and quality foundations together with Dual Web and Interpretive Governance. It addresses the conditions under which search engines, AI systems and agents discover, connect, interpret and reuse published information."
+        },
+        {
+          "@language": "fr-CA",
+          "@value": "Le SEO interprétatif désigne une évolution du référencement qui articule ses fondations techniques, documentaires et qualitatives avec le Dual Web et la gouvernance interprétative. Il porte sur les conditions dans lesquelles les moteurs de recherche, les systèmes d’IA et les agents découvrent, relient, interprètent et réutilisent les informations publiées."
+        }
+      ],
+      "url": "https://interpretive-seo.org/definition/",
+      "sameAs": {
+        "@id": "https://interpretive-seo.org/interpretive-seo.jsonld#interpretive-seo"
+      }
     },
     {
       "@type": "CreativeWork",
@@ -65,6 +82,21 @@
       "name": "Distributed authority map",
       "url": "https://gautierdorval.com/distributed-authority-map.json",
       "description": "Cross-site authority allocation map used for multisite role arbitration, hierarchy clarification, and conflict resolution across the public doctrinal ecosystem."
+    },
+    {
+      "@type": "Person",
+      "@id": "https://gautierdorval.com/#person",
+      "name": "Gautier Dorval",
+      "url": "https://gautierdorval.com/entite/"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pagup.com#organization",
+      "name": "Pagup",
+      "url": "https://pagup.com/",
+      "founder": {
+        "@id": "https://gautierdorval.com/#person"
+      }
     }
   ]
 }

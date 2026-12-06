@@ -1,0 +1,76 @@
+{
+  "id": "dual-web",
+  "kind": "guide",
+  "group": "dual-web",
+  "related": [
+    "definition",
+    "entities",
+    "observations"
+  ],
+  "en": {
+    "route": "/dual-web/",
+    "title": "Dual Web in site design",
+    "summary": "Dual Web connects what a reader can see with what software can extract. The subject, relationships and scope of a claim should remain identifiable across both representations.",
+    "sections": [
+      {
+        "heading": "Choose the representation for the reader",
+        "paragraphs": [
+          "Semantic HTML already exposes headings, links, tables and text to software. A JSON-LD graph can identify the entity and its relationship to a page. A versioned assertion file can support a local comparison. Publish another format when you can name its reader, purpose and owner."
+        ],
+        "sources": [
+          "study",
+          "google"
+        ]
+      },
+      {
+        "heading": "Keep a single editorial source",
+        "paragraphs": [
+          "Publish the author and edition date from the same editorial record in the readable page and in structured data. Compare the meaning of the fields after a revision. A checksum can verify file integrity. Establishing correspondence between different formats requires checking the meaning they express."
+        ]
+      },
+      {
+        "heading": "Handle a disagreement",
+        "paragraphs": [
+          "If a page and its metadata credit different authors, identify the edition and consult the relevant source. Correct every representation derived from that record and document any remaining uncertainty."
+        ],
+        "sources": [
+          "corpus"
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  },
+  "fr": {
+    "route": "/fr/dual-web/",
+    "title": "Le Dual Web dans la conception d’un site",
+    "summary": "Le Dual Web relie ce qu’un lecteur peut lire à ce qu’un logiciel peut extraire. Le sujet, les relations et la portée d’une affirmation doivent rester identifiables dans les deux représentations.",
+    "sections": [
+      {
+        "heading": "Choisir le format selon son usage",
+        "paragraphs": [
+          "Le HTML sémantique expose déjà titres, liens, tableaux et textes aux logiciels. Un graphe JSON-LD peut identifier l’entité et son lien avec la page. Un registre d’affirmations versionné peut alimenter une comparaison locale. Chaque format supplémentaire doit avoir un lecteur visé, une fonction et un responsable."
+        ],
+        "sources": [
+          "study",
+          "google"
+        ]
+      },
+      {
+        "heading": "Entretenir une source éditoriale commune",
+        "paragraphs": [
+          "Publiez l’auteur et la date d’édition à partir de la même fiche éditoriale dans la page lisible et dans les données structurées. Après une révision, comparez le sens des champs. Une empreinte peut vérifier l’intégrité d’un fichier. La correspondance entre formats exige de vérifier ce que chacun exprime."
+        ]
+      },
+      {
+        "heading": "Résoudre une divergence",
+        "paragraphs": [
+          "Si la page et ses métadonnées attribuent un texte à deux auteurs différents, identifiez l’édition et consultez la source compétente. Corrigez chaque représentation qui reprend cette attribution et documentez l’incertitude qui subsiste."
+        ],
+        "sources": [
+          "corpus"
+        ]
+      }
+    ],
+    "modified": "2026-12-06"
+  }
+}
