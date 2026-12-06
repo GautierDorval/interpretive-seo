@@ -5,11 +5,78 @@
   const normalize = (value) =>
     value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase();
 
+  const excerpt = document.querySelector(".specimen");
+  if (excerpt) {
+    const notes = Array.from(excerpt.querySelectorAll("[data-note]"));
+    const controls = Array.from(excerpt.querySelectorAll("[data-fragment]"), (link) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "fragment";
+      button.textContent = link.textContent;
+      button.dataset.fragment = link.dataset.fragment;
+      button.setAttribute("aria-controls", "scope-notes");
+      link.replaceWith(button);
+      return button;
+    });
+    function selectFragment(key) {
+      for (const note of notes) note.hidden = note.dataset.note !== key;
+      for (const control of controls)
+        control.setAttribute("aria-pressed", String(control.dataset.fragment === key));
+    }
+    for (const control of controls)
+      control.addEventListener("click", () => selectFragment(control.dataset.fragment));
+    selectFragment(controls[0].dataset.fragment);
+    excerpt.querySelector(".fragment-hint").hidden = false;
+  }
+
+  const request = document.getElementById("request-controls");
+  if (request) {
+    const pages = request.querySelector("#request-pages");
+    const action = request.querySelector("#request-action");
+    const result = request.querySelector("output");
+    const limit = Number(request.dataset.limit);
+    function evaluateRequest() {
+      const reasons = [];
+      if (!pages.validity.valid || !Number.isSafeInteger(pages.valueAsNumber)) {
+        result.dataset.state = "empty";
+        result.textContent = label("Enter a positive whole number of pages.", "Saisissez un nombre entier de pages supérieur à zéro.");
+        return;
+      }
+      if (pages.valueAsNumber > limit)
+        reasons.push(label(`The limit is ${limit} pages.`, `Le plafond est de ${limit} pages.`));
+      if (request.dataset.report !== "true")
+        reasons.push(label("A report is outside the offer.", "Le rapport dépasse la portée de l’offre."));
+      if (action.value === "production" && request.dataset.production !== "true")
+        reasons.push(label("Deployment is excluded.", "Le déploiement est exclu."));
+      result.dataset.state = reasons.length ? "outside" : "within";
+      result.textContent = reasons.length
+        ? label("Outside the stated scope. ", "Hors du périmètre déclaré. ") + reasons.join(" ")
+        : label("The request meets both conditions tested here.", "La demande respecte les deux conditions testées ici.");
+    }
+    pages.addEventListener("input", evaluateRequest);
+    action.addEventListener("change", evaluateRequest);
+    evaluateRequest();
+    request.hidden = false;
+  }
+
   const toc = document.querySelector(".toc");
   if (toc && window.matchMedia("(min-width: 65.01rem)").matches)
     toc.open = true;
 
   const query = document.querySelector("#query");
+  const searchLink = document.querySelector(".search-link");
+  if (searchLink) {
+    const shortcut = document.createElement("kbd");
+    shortcut.textContent = /Mac|iPhone|iPad/.test(navigator.platform) ? "⌘ K" : "Ctrl K";
+    shortcut.setAttribute("aria-hidden", "true");
+    searchLink.append(shortcut);
+    document.addEventListener("keydown", (event) => {
+      if (!(event.ctrlKey || event.metaKey) || event.altKey || event.shiftKey || event.key.toLowerCase() !== "k") return;
+      event.preventDefault();
+      if (query) query.focus();
+      else location.assign(searchLink.href + "#query");
+    });
+  }
   if (query) {
     const results = Array.from(
       document.querySelectorAll("[data-search]"),
@@ -39,6 +106,7 @@
     query.addEventListener("input", filter);
     document.querySelector("[data-search-ui]").hidden = false;
     filter();
+    if (location.hash === "#query") query.focus();
   }
 
   const check = document.querySelector("#check-case");

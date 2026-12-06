@@ -8,6 +8,8 @@ import unicodedata
 from html import escape
 from pathlib import Path
 
+from site_example import annotated_excerpt, demonstration, workshop_outline
+
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://interpretive-seo.org"
 LOCALES = {"en": "en", "fr": "fr-CA"}
@@ -178,46 +180,29 @@ def bibliography(lang):
 
 
 def group_nav(lang, key):
-    links = [
-        page_link(g, lang, GROUP_LABELS[lang][i], current=g == key)
-        for i, g in enumerate(GROUPS)
-    ]
-    return (
-        '<nav aria-label="'
-        + tr(lang, "Documentation topics", "Pôles documentaires")
-        + '">'
-        + "".join(links)
+    links = []
+    for group, label in zip(GROUPS, GROUP_LABELS[lang]):
+        css = "parent-topic" if group == PAGES[key]["group"] and group != key else ""
+        links.append(page_link(group, lang, label, css, current=group == key))
+    contents = tr(lang, "Contents", "Sommaire")
+    nav = (
+        f'<nav aria-label="{contents}">'
+        + page_link("home", lang, tr(lang, "Home", "Accueil"), current=key == "home")
+        + '<div class="rail-topics">' + "".join(links) + "</div>"
+        + page_link("demo", lang, tr(lang, "Reading workshop", "Atelier de lecture"), current=key == "demo")
+        + page_link("observations", lang, tr(lang, "Published observations", "Observations publiées"), current=key == "observations")
         + "</nav>"
+    )
+    return (
+        f'<aside class="rail"><div class="desktop-nav"><p class="rail-title">{contents}</p>{nav}</div>'
+        f'<details class="mobile-nav"><summary>{contents}</summary>{nav}</details></aside>'
     )
 
 
 def home(lang):
-    example = route("demo", lang)
-    a = tr(
-        lang,
-        "A catalog review across three sources",
-        "Un diagnostic de catalogue dans trois sources",
-    )
-    spec = tr(lang, "Offer specification", "Fiche de l’offre")
-    terms = {row["id"]: row["value"] for row in EXAMPLE["assertions"]}
-    limit = terms["offer.scope.pages"]
-    language = {"fr": ("French", "français"), "en": ("English", "anglais")}[
-        terms["offer.scope.language"]
-    ]
-    line = tr(
-        lang,
-        f"Up to {limit} pages in {language[0]}",
-        f"Jusqu’à {limit} pages en {language[1]}",
-    )
-    registry = tr(lang, "Assertion record", "Registre d’affirmations")
-    condition = tr(lang, "Declared exclusion", "Exclusion déclarée")
-    outcome = (
-        tr(lang, "Production changes included", "Modifications en production incluses")
-        if terms["offer.includes.production"]
-        else tr(
-            lang, "Production changes excluded", "Modifications en production exclues"
-        )
-    )
+    title = escape(PAGES["home"][lang]["title"])
+    first, _, last = title.rpartition(" ")
+    display = f'{first} <em>{last}</em>' if lang == "fr" else f'<em>{first}</em> {last}'
     doors = (
         page_link(
             "overview",
@@ -236,11 +221,9 @@ def home(lang):
         )
     )
     hero = (
-        f'<section class="hero"><div><p class="byline">Gautier Dorval</p><h1>{PAGES["home"][lang]["title"]}</h1>'
+        f'<section class="hero"><div class="cover"><p class="byline">Gautier Dorval</p><h1>{display}</h1>'
         f'<p class="lead">{escape(PAGES["home"][lang]["summary"])}</p><div class="actions">{doors}</div></div>'
-        f'<figure class="specimen"><figcaption>{a}</figcaption><dl><dt>{spec}</dt><dd>{line}</dd>'
-        f"<dt>{registry}</dt><dd><code>offer.scope.pages ≤ {limit}</code></dd><dt>{condition}</dt><dd>{outcome}</dd></dl>"
-        f'<a href="{example}">{tr(lang, "Examine the fictional case", "Consulter le cas fictif")} →</a></figure></section>'
+        + annotated_excerpt(lang, EXAMPLE, route("demo", lang)) + "</section>"
     )
     directory = []
     for i, key in enumerate(GROUPS):
@@ -271,14 +254,15 @@ def nav_head(key, lang):
         f'<img src="/assets/logo.svg" alt="" width="32" height="32">{tr(lang, "Interpretive SEO", "SEO interprétatif")}</a>'
         f'<nav aria-label="{tr(lang, "Main navigation", "Navigation principale")}" id="primary-nav">'
         f"{page_link('definition', lang, tr(lang, 'Definition', 'Définition'), current=key == 'definition')}"
-        f"{page_link('search', lang, tr(lang, 'Search', 'Recherche'), current=key == 'search')}"
-        f'<a lang="{other}" hreflang="{LOCALES[other]}" href="{route(key, other)}">{switch}</a></nav></div></header>'
+        f'<a class="search-link" href="{route("search", lang)}"'
+        + (' aria-current="page"' if key == "search" else '')
+        + f'>{tr(lang, "Search", "Recherche")}</a>'
+        + f'<a lang="{other}" hreflang="{LOCALES[other]}" href="{route(key, other)}" aria-label="{switch}">'
+        f'<span class="lang-name">{switch}</span><span class="lang-short" aria-hidden="true">{other.upper()}</span></a></nav></div></header>'
     )
 
 
 def document(key, lang, version):
-    from site_example import demonstration
-
     doc = PAGES[key]
     loc = doc[lang]
     section_links = "".join(
@@ -293,10 +277,12 @@ def document(key, lang, version):
         body += bibliography(lang)
     if key == "demo":
         body += demonstration(lang, EXAMPLE)
+        section_links += "".join(
+            f'<a href="#{fragment}">{label}</a>' for fragment, label in workshop_outline(lang)
+        )
     if key == "search":
         body += search_page(lang)
     kind = tr(lang, *KINDS[doc["kind"]])
-    nav = group_nav(lang, key)
     home_title = tr(lang, "Home", "Accueil")
     toc_title = tr(lang, "On this page", "Dans cette page")
     toc = (
@@ -311,12 +297,10 @@ def document(key, lang, version):
             doc["group"], lang, GROUP_LABELS[lang][GROUPS.index(doc["group"])]
         )
     return (
-        f'<div class="layout"><aside><div class="desktop-nav">{nav}</div><details class="mobile-nav">'
-        f"<summary>{tr(lang, 'Browse topics', 'Parcourir les pôles')}</summary>{nav}</details></aside><article>"
+        f'<div class="layout"><aside class="toc-col">{toc}</aside><article>'
         f'<nav class="crumb" aria-label="{tr(lang, "Breadcrumb", "Fil d’Ariane")}">{trail}</nav>'
         f'<p class="byline">{kind} · {version}</p><h1>{escape(loc["title"])}</h1><p class="lead">{escape(loc["summary"])}</p>'
-        f'{body}<footer class="next"><h2>{tr(lang, "Continue reading", "Poursuivre la lecture")}</h2><ul>{related}</ul></footer></article>'
-        f'<aside class="toc-col">{toc}</aside></div>'
+        f'{body}<footer class="next"><h2>{tr(lang, "Continue reading", "Poursuivre la lecture")}</h2><ul>{related}</ul></footer></article></div>'
     )
 
 
@@ -355,7 +339,7 @@ def render(key, lang, version, edition):
 <link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/assets/style.css"><script defer src="/assets/site.js"></script>
 <script type="application/ld+json">{json_html(graph)}</script></head>
 <body><a class="skip" href="#main">{tr(lang, "Skip to content", "Aller au contenu")}</a>{nav_head(key, lang)}
-<main id="main" tabindex="-1">{main}</main><footer class="site-footer"><div>Gautier Dorval · {tr(lang, "Documentation edition", "Édition documentaire")} {edition}</div>
+<div class="shell">{group_nav(lang, key)}<main id="main" tabindex="-1">{main}</main></div><footer class="site-footer"><div>Gautier Dorval · {tr(lang, "Documentation edition", "Édition documentaire")} {edition}</div>
 <nav aria-label="{tr(lang, "Related references", "Références associées")}">{page_link("versions", lang)}<a href="https://interpretive-governance.org/">Interpretive Governance</a>
 <a href="https://inferenslab.org/">InferensLab</a><a href="/doctrine-index.json">{tr(lang, "Machine index", "Index machine")}</a></nav></footer></body></html>
 """

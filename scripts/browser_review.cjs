@@ -20,6 +20,7 @@ async function main() {
     ".png": "image/png",
     ".json": "application/json",
     ".svg": "image/svg+xml",
+    ".woff2": "font/woff2",
   };
   const server = http.createServer((req, res) => {
     const url = new URL(req.url, "http://localhost");
@@ -101,8 +102,22 @@ async function main() {
       assert.equal(await page.locator(":focus").getAttribute("href"), "#main");
       await page.keyboard.press("Enter");
       assert.equal(await page.locator(":focus").getAttribute("id"), "main");
-      await page.goto(origin + "/fr/recherche/");
-      await page.locator("#query").focus();
+      const fragments = page.locator(".excerpt button");
+      assert.equal(await fragments.count(), 3);
+      for (const fragment of await fragments.all()) {
+        await fragment.focus();
+        await page.keyboard.press("Enter");
+        const key = await fragment.getAttribute("data-fragment");
+        assert.equal(await fragment.getAttribute("aria-pressed"), "true");
+        assert.equal(await page.locator(".scope-note:visible a").getAttribute("href"), "/fr/demonstrateur/#claim-" + key);
+      }
+      if (device === "mobile") {
+        await page.locator(".mobile-nav summary").click();
+        assert.equal(await page.locator(".mobile-nav [href='/fr/dual-web/']").isVisible(), true);
+      }
+      await page.keyboard.press("ControlOrMeta+k");
+      await page.waitForURL(origin + "/fr/recherche/#query");
+      assert.equal(await page.locator(":focus").getAttribute("id"), "query");
       await page.keyboard.type("GEO");
       assert.ok((await page.locator("#results li:visible").count()) > 0);
       await page.keyboard.press("ControlOrMeta+A");
@@ -110,6 +125,22 @@ async function main() {
       assert.equal(await page.locator("#results li:visible").count(), 0);
       assert.equal(await page.locator("#empty-results").isVisible(), true);
       await page.goto(origin + "/fr/demonstrateur/");
+      const result = page.locator(".request-result");
+      assert.equal(await result.getAttribute("data-state"), "within");
+      await page.locator("#request-pages").fill("31");
+      assert.match(await result.textContent(), /30 pages/);
+      await page.locator("#request-action").selectOption("production");
+      assert.match(await result.textContent(), /30 pages.*déploiement est exclu/);
+      await page.locator("#atelier").evaluate((section) => section.scrollIntoView());
+      await page.screenshot({ path: path.join(destination, device + "-fr-demande.png") });
+      await page.locator("#request-pages").fill("1");
+      assert.equal(await result.getAttribute("data-state"), "outside");
+      await page.locator("#request-action").selectOption("report");
+      assert.equal(await result.getAttribute("data-state"), "within");
+      for (const invalid of ["0", "-1", "1.5", ""]) {
+        await page.locator("#request-pages").fill(invalid);
+        assert.equal(await result.getAttribute("data-state"), "empty");
+      }
       await page.locator("#view-dual-web summary").focus();
       await page.keyboard.press("Enter");
       assert.equal(
@@ -143,6 +174,8 @@ async function main() {
           .textContent.includes("divergent"),
       );
       await page.goto(origin + "/demonstrator/");
+      await page.locator("#request-action").selectOption("production");
+      assert.match(await page.locator(".request-result").textContent(), /Deployment is excluded/);
       await page.locator("#check-case").focus();
       await page.keyboard.press("Enter");
       await page.waitForFunction(() => document.querySelector("#check-result").textContent.includes("10/10"));
@@ -176,6 +209,12 @@ async function main() {
       viewport: { width: 360, height: 800 },
     });
     const page = await plain.newPage();
+    await page.goto(origin + "/fr/");
+    assert.equal(await page.locator(".scope-note:visible").count(), 3);
+    await page.locator(".excerpt a").nth(1).click();
+    assert.equal(new URL(page.url()).pathname, "/fr/demonstrateur/");
+    assert.equal(new URL(page.url()).hash, "#claim-offer.scope.language");
+    assert.equal(await page.locator("#request-controls").isVisible(), false);
     await page.goto(origin + "/demonstrator/");
     assert.equal(await page.locator("[data-assertion]").count(), 10);
     assert.equal(await page.locator("#check-case").isVisible(), false);
@@ -188,6 +227,16 @@ async function main() {
     await page.goto(origin + "/search/");
     assert.ok((await page.locator("#results li:visible").count()) > 10);
     await plain.close();
+    for (const width of [320, 768, 1024]) {
+      const narrow = await browser.newContext({ viewport: { width, height: 850 } });
+      const page = await narrow.newPage();
+      for (const route of ["/", "/fr/", "/demonstrator/", "/fr/demonstrateur/"]) {
+        await page.goto(origin + route);
+        await page.evaluate(() => document.fonts.ready);
+        assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width, route + " at " + width);
+      }
+      await narrow.close();
+    }
     fs.writeFileSync(
       path.join(destination, "browser-review.json"),
       JSON.stringify(
@@ -197,6 +246,9 @@ async function main() {
           observations,
           interactions: [
             "keyboard skip",
+            "three keyboard annotations and direct source links without JavaScript",
+            "mobile contents and keyboard search shortcut",
+            "request scope, boundary, invalid input and combined exclusions",
             "search success and empty",
             "case disclosure and claim link",
             "local check match, mismatch and unavailable",
