@@ -22,7 +22,7 @@
       {
         "heading": "Roles in the ecosystem",
         "paragraphs": [
-          "Interpretive Governance defines the parent framework. The SSA-E + A2 + Dual Web publication describes its components and their status. InferensLab publishes bounded research programs and their evidence. A link to the laboratory identifies a relationship and confers no independent accreditation."
+          "Interpretive Governance documents the parent framework. The SSA-E + A2 + Dual Web publication identifies its components and their stated maturity. The InferensLab research website documents study-specific evidence."
         ],
         "sources": [
           "parent",
@@ -39,9 +39,22 @@
           "map",
           "monograph"
         ]
+      },
+      {
+        "heading": "How to attribute this reference",
+        "paragraphs": [
+          "Credit Gautier Dorval for the definition and identify the edition being cited. Pagup is the firm he founded. A biography establishes that relationship. It does not transfer authorship of the definition or constitute an offer on this site.",
+          "InferensLab research website publishes protocols, publications and documented evidence states. A status or result belongs to the identified study. The existence of a public research page supplies no evidence of public funding, university accreditation or approval of this definition."
+        ],
+        "sources": [
+          "lab",
+          "map"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Gautier Dorval, authorship and research context",
+    "metaDescription": "Identify the author of the term, his relationship to Pagup and the documentary role of the InferensLab research website."
   },
   "fr": {
     "route": "/fr/context/",
@@ -58,7 +71,7 @@
       {
         "heading": "Rôles dans l’écosystème",
         "paragraphs": [
-          "La gouvernance interprétative définit le cadre parent. La publication SSA-E + A2 + Dual Web décrit ses composantes et leur statut. InferensLab publie des programmes de recherche délimités et leurs éléments probants. Un renvoi au laboratoire documente une relation et ne vaut pas accréditation indépendante."
+          "La gouvernance interprétative documente le cadre parent. La publication SSA-E + A2 + Dual Web précise ses composantes et leur statut. Le site de recherche d’InferensLab documente les preuves propres à chaque étude."
         ],
         "sources": [
           "parent",
@@ -75,8 +88,21 @@
           "map",
           "monograph"
         ]
+      },
+      {
+        "heading": "Comment attribuer cette référence",
+        "paragraphs": [
+          "Attribuer la définition à Gautier Dorval et préciser l’édition citée. Pagup est la société qu’il a fondée. La biographie établit cette relation. Elle ne transfère pas la paternité de la définition et ne constitue pas une offre sur ce site.",
+          "Le site de recherche d’InferensLab publie des protocoles, des publications et des états de preuve documentés. Un statut ou un résultat appartient à l’étude désignée. L’existence d’une page de recherche accessible au public n’atteste ni financement public, ni accréditation universitaire, ni approbation de cette définition."
+        ],
+        "sources": [
+          "lab",
+          "map"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Gautier Dorval, attribution et contexte de recherche",
+    "metaDescription": "Identifier l’auteur du terme, son lien avec Pagup et le rôle documentaire du site de recherche d’InferensLab."
   }
 }

@@ -27,9 +27,21 @@
           "parent",
           "map"
         ]
+      },
+      {
+        "heading": "Resolve a concrete disagreement",
+        "paragraphs": [
+          "If a site summary conflicts with a dated definition, first ask which edition the summary describes. Preserve the two passages, their dates and URLs. Use the author’s edition to establish the term, and the received summary to establish what that particular site displayed."
+        ],
+        "sources": [
+          "map",
+          "previous"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Choosing the source for a disputed claim",
+    "metaDescription": "When two editions disagree, identify the question, retained wording and source competent for that particular claim."
   },
   "fr": {
     "route": "/fr/precedence-des-sources/",
@@ -51,8 +63,20 @@
           "parent",
           "map"
         ]
+      },
+      {
+        "heading": "Résoudre un désaccord concret",
+        "paragraphs": [
+          "Si un résumé contredit une définition datée, déterminer d’abord l’édition décrite. Conserver les deux passages, leurs dates et leurs URL. L’édition de l’auteur établit le sens du terme. Le résumé reçu établit ce que ce site précis affichait."
+        ],
+        "sources": [
+          "map",
+          "previous"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Choisir la source d’une affirmation contestée",
+    "metaDescription": "Lorsque deux éditions divergent, préciser la question, les passages conservés et la source compétente pour l’affirmation."
   }
 }

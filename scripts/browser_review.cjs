@@ -150,6 +150,38 @@ async function main() {
         await languageLink.click();
         assert.equal(new URL(page.url()).pathname, definition.startsWith("/fr/") ? "/definition/" : "/fr/definition/");
       }
+      for (const [lang, lookup] of [["en", "/search/"], ["fr", "/fr/recherche/"]]) {
+        const pageRegistry = JSON.parse(fs.readFileSync(path.join(__dirname, "../content/pages/applications.json"), "utf8"));
+        await page.goto(origin + pageRegistry[lang].route);
+        const code = page.locator(".code-example pre").first();
+        await code.focus();
+        await code.scrollIntoViewIfNeeded();
+        assert.equal(await code.evaluate(el => el === document.activeElement), true);
+        await page.screenshot({path: path.join(destination, device + "-case-code-" + lang + ".png")});
+        assert.equal(await page.locator(".code-example script").count(), 0);
+        const comparison = JSON.parse(fs.readFileSync(path.join(__dirname, "../content/pages/comparison.json"), "utf8"));
+        await page.goto(origin + comparison[lang].route);
+        const table = page.locator(".table-scroll").first();
+        await table.focus();
+        await table.scrollIntoViewIfNeeded();
+        await page.screenshot({path: path.join(destination, device + "-comparison-table-" + lang + ".png")});
+        if (await table.evaluate(el => el.scrollWidth > el.clientWidth)) {
+          await page.keyboard.press("ArrowRight");
+          await page.waitForFunction(() => document.activeElement.scrollLeft > 0);
+          assert.ok(await table.evaluate(el => el.scrollLeft > 0));
+        }
+        await page.goto(origin + lookup);
+        const field = page.locator("#query");
+        await field.fill(lang === "fr" ? "admissibilité" : "eligibility");
+        const matching = await page.locator("#results li:visible h2").allTextContents();
+        assert.ok(matching.length > 0);
+        if (lang === "fr") {
+          await field.fill("admissibilite");
+          assert.deepEqual(await page.locator("#results li:visible h2").allTextContents(), matching);
+        }
+        await field.fill("");
+        assert.ok((await page.locator("#results li:visible").count()) > 10);
+      }
       assert.deepEqual(errors, []);
       await context.close();
     }
@@ -168,11 +200,17 @@ async function main() {
     }
     await page.goto(origin + "/search/");
     assert.ok((await page.locator("#results li:visible").count()) > 10);
+    for (const lang of ["en", "fr"]) {
+      const doc = JSON.parse(fs.readFileSync(path.join(__dirname, "../content/pages/applications.json"), "utf8"));
+      await page.goto(origin + doc[lang].route);
+      assert.equal(await page.locator("figure pre code").count(), 2);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 360);
+    }
     await plain.close();
-    for (const width of [320, 768, 1024]) {
+    for (const width of [320, 720, 768, 1024]) {
       const narrow = await browser.newContext({ viewport: { width, height: 850 } });
       const page = await narrow.newPage();
-      for (const route of ["/", "/fr/", "/definition/", "/fr/definition/"]) {
+      for (const route of paths) {
         await page.goto(origin + route);
         await page.evaluate(() => document.fonts.ready);
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width, route + " at " + width);

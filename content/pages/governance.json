@@ -36,9 +36,24 @@
           "eac-en",
           "monograph"
         ]
+      },
+      {
+        "heading": "Who can establish this claim?",
+        "paragraphs": [
+          "For a term’s meaning, trace the author’s edition. For a search platform’s treatment of directives, consult that platform’s documentation. For a measured outcome, identify the dataset and protocol. A single source can be competent for one of these questions and silent on the others.",
+          "Record the claim, the source entitled to speak to it and the smallest statement the evidence supports. External Authority Control identifies where an external authority must be consulted. A link to that authority does not document its approval.",
+          "An operator can declare that its index excludes a search page, or show a test result against its generated sitemap. To describe indexing by an external engine, retain a dated observation of that engine. If the trace is missing, document the unanswered question."
+        ],
+        "sources": [
+          "parent",
+          "qlayer",
+          "map"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Source authority in Interpretive SEO",
+    "metaDescription": "Match each claim to an author, platform or empirical record and distinguish publication, executed checks and external observations."
   },
   "fr": {
     "route": "/fr/gouvernance-interpretative/",
@@ -69,8 +84,23 @@
           "eac-fr",
           "monograph"
         ]
+      },
+      {
+        "heading": "Qui peut établir cette affirmation ?",
+        "paragraphs": [
+          "Pour le sens d’un terme, remonter à l’édition de l’auteur. Pour le traitement d’une directive par un moteur, consulter sa documentation. Pour un résultat mesuré, identifier le jeu de données et le protocole. Une source peut être compétente sur la première question et silencieuse sur les deux autres.",
+          "Consigner l’affirmation, la source compétente et l’énoncé précis que les pièces soutiennent. External Authority Control indique quand consulter une autorité extérieure. Un lien vers cette autorité ne documente pas son approbation.",
+          "L’exploitant peut déclarer que sa page de recherche est exclue du sitemap ou montrer le résultat d’un test sur le fichier généré. Décrire l’indexation par un moteur tiers exige une observation datée de ce moteur. Si la trace manque, laisser la question ouverte."
+        ],
+        "sources": [
+          "parent",
+          "qlayer",
+          "map"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Sources compétentes en SEO interprétatif",
+    "metaDescription": "Associer chaque affirmation à son auteur, à la plateforme ou au relevé empirique et distinguer déclaration, exécution et observation."
   }
 }

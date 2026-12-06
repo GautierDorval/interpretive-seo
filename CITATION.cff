@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Cite this versioned bilingual documentation and its definition of Interpretive SEO."
 title: "Interpretive SEO / SEO interprétatif"
-type: dataset
+type: software
 authors:
   - family-names: Dorval
     given-names: Gautier
@@ -10,7 +10,7 @@ repository-code: "https://github.com/GautierDorval/interpretive-seo"
 url: "https://interpretive-seo.org/definition/"
 abstract: "Bilingual definition and application documentation connecting SEO foundations, Dual Web and Interpretive Governance."
 license: CC-BY-NC-SA-4.0
-version: "0.5.0"
+version: "0.6.0"
 date-released: "2026-12-06"
 preferred-citation:
   type: website
@@ -19,5 +19,5 @@ preferred-citation:
     - family-names: Dorval
       given-names: Gautier
   year: 2026
-  version: "0.5.0"
+  version: "0.6.0"
   url: "https://interpretive-seo.org/definition/"

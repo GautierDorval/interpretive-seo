@@ -23,7 +23,7 @@
     "output_constraints_json": "https://interpretive-seo.org/output-constraints.json",
     "qlayer_json": "https://interpretive-seo.org/qlayer.json",
     "distributed_authority_map": "https://gautierdorval.com/distributed-authority-map.json",
-    "authority_map_scope": "The distributed authority map v2.3.0 assigns public.canonical-definitions to the definitions registry of gautierdorval.com. It has no term-specific allocation for Interpretive SEO. Within this corpus the author maintains the specialized definition. For cross-property attribution, consult the published seo-interpretatif entry in https://gautierdorval.com/concept-registry.json. Changing its destination requires an admitted registry revision. Documenting applications grants no cross-site operational authority."
+    "authority_map_scope": "Gautier Dorval’s concept registry indexes definitions across the sites. Its seo-interpretatif entry points to this author’s bilingual definition. In authority-map edition 2.4.0, public.interpretive-seo-definition-history is the allocation for this definition and its history alone. Check the registryVersion actually served before citing the allocation as effective. Platform behaviour, third-party results and operational decisions retain their own competent sources."
   },
   "mirror": {
     "repository_fr_slug": "https://github.com/GautierDorval/seo-interpretatif"
@@ -47,7 +47,8 @@
     "distributed_authority_map": "https://gautierdorval.com/distributed-authority-map.json",
     "public_research_laboratory": "https://inferenslab.org/",
     "ssa_e_a2_doctrine": "https://github.com/GautierDorval/ssa-e-a2-doctrine/tree/944608145eebdfa8ca5e6f1c6aa7a3c0be777886",
-    "q_layer": "https://github.com/GautierDorval/ssa-e-a2-doctrine/blob/944608145eebdfa8ca5e6f1c6aa7a3c0be777886/layers/q-layer.md"
+    "q_layer": "https://github.com/GautierDorval/ssa-e-a2-doctrine/blob/944608145eebdfa8ca5e6f1c6aa7a3c0be777886/layers/q-layer.md",
+    "research_context": "https://inferenslab.org/"
   },
   "doctrinal_network": {
     "interpretive_governance": {
@@ -56,7 +57,7 @@
     },
     "inferenslab": {
       "url": "https://inferenslab.org/",
-      "role": "Public research laboratory. Its publications document investigations within their stated scope."
+      "role": "InferensLab research website. Its protocols and evidence states concern the identified research programs."
     },
     "gautier_dorval": {
       "url": "https://gautierdorval.com/",
@@ -72,7 +73,7 @@
     "citations_fidelite_interpretative_framework": "https://gautierdorval.com/frameworks/citations-fidelite-interpretative/",
     "context_fr": "https://interpretive-seo.org/fr/context/",
     "context_en": "https://interpretive-seo.org/context/",
-    "distributed_authority_governance_fr_definition": "https://gautierdorval.com/definitions/gouvernance-d-autorite-interpretative-distribuee/"
+    "distributed_authority_governance_fr_definition": "https://gautierdorval.com/definitions/gouvernance-autorite-interpretative-distribuee/"
   },
   "clarifications": {
     "seo_interpretatif_vs_entity_seo_geo_aeo": {
@@ -96,7 +97,8 @@
   "machine": {
     "jsonldDefinedTerm": "https://interpretive-seo.org/interpretive-seo.jsonld",
     "entityGraph": "https://interpretive-seo.org/entity-graph.jsonld",
-    "datasetDeclaration": "https://interpretive-seo.org/datasets.jsonld"
+    "datasetDeclaration": "https://interpretive-seo.org/datasets.jsonld",
+    "documentCollection": "https://interpretive-seo.org/datasets.jsonld"
   },
   "professional_context": {
     "name": "Pagup",

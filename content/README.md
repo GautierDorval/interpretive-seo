@@ -5,3 +5,11 @@ Each file in `pages/` represents one document with an explicit English and Canad
 Run `python scripts/build_artifacts.py` and `python scripts/verify_consistency.py` at the repository root. The build writes both the root compatibility surfaces and the published files in `public/`. The sitemap and language links use the same registered pages. The deploy build can also record the exact Git revision after checkout.
 
 Change `VERSION` and add a dated changelog entry when the definition or its exclusions change. Set the documentation edition in `edition.json`. Keep historical editions, external identifiers and the component rights of cited works intact.
+
+## Versioned normative content
+
+The concept ledger is `content/normative-history.json`. For 0.5.0, `scripts/normative_history.py` reads the summary and the ordered paragraph arrays of the five definition sections from the published source `c0a4d18ed34ea2325cb3b9b638febd659aea387a`. For later editions, each language contributes its summary and the ordered paragraphs of the sections marked `formulation`, `objects` and `scope`. Links, headings, illustrations, tables, metadata and navigation fall outside these hashes. Changes to their wording can receive a documentary revision in the form YYYY.MM.DD.N.
+
+The recipe parses JSON before hashing. The canonical JSON serializer sorts object keys, preserves array order and Unicode code points, writes UTF-8 without a BOM, and uses no inter-token whitespace or trailing newline. Line endings in source formatting are immaterial. Embedded line breaks and typographically distinct characters remain significant. SHA-256 is computed per language and over the object keyed by both languages. A release adds one entry and a dated changelog section. A retained entry must match the target branch or the previous push commit. To check locally, run `python scripts/normative_history.py --base <full-base-sha>` with full history.
+
+`researchContext` (or `research_context` in the snake-case links document) names the InferensLab research website. The earlier publicResearchLaboratory and public_research_laboratory keys remain deprecated URL aliases. Read documentCollection for the policy collection. The older datasetDeclaration URL remains a compatibility alias. /datasets.jsonld and its historical identifier retain their addresses.

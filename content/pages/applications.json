@@ -10,18 +10,50 @@
   "en": {
     "route": "/applications/",
     "title": "Applications and evaluation",
-    "summary": "How does a summary change a source? Two short examples illustrate attribution and scope. Both can be checked against the wording on the original page.",
+    "summary": "Work through three cases. Follow the document a reader receives, resolve the attribution of a research website and compare HTML with the structured conditions of a fictional service.",
     "sections": [
       {
-        "heading": "The right document, the wrong author",
+        "heading": "Case A. Which definition did the reader receive?",
         "paragraphs": [
-          "Suppose an article quotes a historian. A search summary attributes the quotation to the journalist whose byline appears on the page. The summary has located the article but changed the speaker. Compare the two attributions against the passage and its citation."
+          "At source e15a569, definition.html contained an immediate HTML refresh to /definition/. The historical sitemap announced /definition without the slash. A reader that received the short HTML could miss the definition. A December 5 reading was reported later. Its raw transaction is unavailable here, so its redirect handling and any intermediary cache remain undetermined.",
+          "Commit 40165f5 removed the competing HTML file. On December 6, with source c0a4d18 deployed, both /definition and /definition.html returned a 301 to /definition/. The final 200 body contained the English definition. The retained SHA-256 of that final response was 11c01ebd68f4d306e36af26ba0ec36761fdeaa3d75fe96059031d7136e40ecb0.",
+          "To repeat the check, preserve each response and Location before following it, then compare the final body and language. The historical source and the December 6 HTTP transaction answer two different questions. Neither establishes how an external answer changed."
+        ],
+        "sources": [
+          "route-old",
+          "sitemap-old",
+          "route-fix",
+          "v050"
         ]
       },
       {
-        "heading": "When a summary drops an exception",
+        "heading": "Case B. Who publishes the research?",
         "paragraphs": [
-          "Fictional example. A museum says its galleries open on Sundays except during exhibition installations. A summary repeats the opening hours and drops the exception. Check the dated notice, then confirm that the exception accompanies the hours on the page and in its structured data. Counting citations to the museum would miss the omission."
+          "In 0.5.0 the entity graph called InferensLab a “public research laboratory”. The adjective can describe access to material or suggest a public institution. The evidence at issue is the wording in the publisher’s documents. No third-party answer is attached to this case.",
+          "The current description is “InferensLab research website”. The website publishes protocols and documented evidence states. Attribute an individual result to its identified study. Compare the visible wording, the site entity and the link registry. Inferring funding, university affiliation, accreditation or commercial status would require independent evidence for each claim."
+        ],
+        "sources": [
+          "v050",
+          "lab"
+        ]
+      },
+      {
+        "heading": "Constructed example. Eligibility for a B2B service",
+        "paragraphs": [
+          "This invented example uses example.org and illustrates a fictional inspection service. A supplier serves only Québec during June 2026, after written site approval. In the draft, the structured record said Canada and omitted the expiry. The corrected representations below retain the narrower territory, both dates and the manual condition.",
+          "Compare the service identifier and the three conditions in both excerpts. The prose condition belongs in the offer description because an approval decision is not a territory or a date. A separate registry would duplicate all four fields in this example. The comparison shows what the publisher expresses. It cannot demonstrate availability, eligibility of a real buyer or extraction by an outside engine."
+        ],
+        "examples": [
+          {
+            "label": "Visible HTML, fictional supplier",
+            "language": "html",
+            "text": "<article id=\"offer\" lang=\"en\">\n  <h2><a href=\"https://example.org/inspection#service\">Workshop inspection</a></h2>\n  <p>Québec only. Written site approval is required.</p>\n  <p><time datetime=\"2026-06-01T00:00:00-04:00\">June 1</time>\n     through <time datetime=\"2026-06-30T23:59:59-04:00\">June 30, 2026</time>.</p>\n</article>"
+          },
+          {
+            "label": "Corresponding JSON-LD, inert code example",
+            "language": "json",
+            "text": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Offer\",\n  \"@id\": \"https://example.org/inspection#offer\",\n  \"itemOffered\": {\n    \"@type\": \"Service\",\n    \"@id\": \"https://example.org/inspection#service\",\n    \"name\": \"Workshop inspection\"\n  },\n  \"eligibleRegion\": {\n    \"@type\": \"AdministrativeArea\",\n    \"name\": \"Québec\"\n  },\n  \"validFrom\": \"2026-06-01T00:00:00-04:00\",\n  \"validThrough\": \"2026-06-30T23:59:59-04:00\",\n  \"description\": \"Written site approval is required.\"\n}"
+          }
         ]
       },
       {
@@ -35,23 +67,57 @@
         ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Interpretive SEO in practice | Three worked cases",
+    "metaDescription": "Examine a definition redirect, a research-site attribution and a constructed B2B example with visible HTML and JSON-LD."
   },
   "fr": {
     "route": "/fr/applications/",
     "title": "Applications et évaluation",
-    "summary": "Comment un résumé peut-il changer le sens d’une source ? Deux exemples courts illustrent l’attribution et la portée. Dans chaque cas, la vérification part du texte de la page d’origine.",
+    "summary": "Trois cas pour suivre le document reçu, préciser l’attribution d’un site de recherche et comparer le HTML aux conditions structurées d’un service fictif.",
     "sections": [
       {
-        "heading": "Le bon document attribué à la mauvaise personne",
+        "heading": "Cas A. Quelle définition le lecteur a-t-il reçue ?",
         "paragraphs": [
-          "Un article cite une historienne. Imaginons qu’un résumé attribue la citation au journaliste dont le nom figure en tête de page. Le résumé a retrouvé l’article, puis changé la personne qui parle. Les deux attributions peuvent se vérifier dans le passage cité et sa référence."
+          "Au commit e15a569, definition.html contenait un rafraîchissement HTML immédiat vers /definition/. Le sitemap historique annonçait /definition sans barre finale. Un lecteur recevant le document court pouvait manquer la définition. Une lecture du 5 décembre a été rapportée après coup. La transaction brute manque au dossier. Le traitement de la redirection et l’intervention éventuelle d’un cache restent indéterminés.",
+          "Le commit 40165f5 a retiré le fichier HTML concurrent. Le 6 décembre, avec la source c0a4d18 déployée, /definition et /definition.html répondaient par une 301 vers /definition/. Le corps final en 200 contenait la définition anglaise. Son empreinte SHA-256 conservée est 11c01ebd68f4d306e36af26ba0ec36761fdeaa3d75fe96059031d7136e40ecb0.",
+          "Pour répéter le contrôle, conserver chaque réponse et son en-tête Location avant de suivre la redirection, puis comparer le corps final et sa langue. Le fichier historique et la transaction du 6 décembre répondent à deux questions différentes. Aucun des deux ne mesure une évolution des réponses d’IA."
+        ],
+        "sources": [
+          "route-old",
+          "sitemap-old",
+          "route-fix",
+          "v050"
         ]
       },
       {
-        "heading": "Quand un résumé fait disparaître une exception",
+        "heading": "Cas B. Qui publie la recherche ?",
         "paragraphs": [
-          "Exemple fictif. Un musée indique que ses galeries sont ouvertes le dimanche, sauf pendant le montage d’une exposition. Un résumé reprend l’horaire et perd cette exception. Relisez l’avis daté, puis vérifiez que l’exception accompagne aussi l’horaire dans la page et ses données structurées. Compter les citations du musée ne révélerait pas cette omission."
+          "En 0.5.0, le graphe d’entités qualifiait InferensLab de « public research laboratory ». L’adjectif peut qualifier l’accès à des documents ou évoquer un établissement du secteur public. La pièce examinée est la formulation de l’éditeur. Aucune réponse tierce n’est jointe au cas.",
+          "La formulation retenue est « site de recherche d’InferensLab ». Le site publie des protocoles et des états de preuve documentés. Un résultat appartient à l’étude identifiée. Comparer le texte visible, l’entité du site et le registre de liens. Un financement, une affiliation universitaire, une accréditation ou un statut commercial exigeraient chacun une pièce distincte."
+        ],
+        "sources": [
+          "v050",
+          "lab"
+        ]
+      },
+      {
+        "heading": "Exemple construit. Admissibilité à un service B2B",
+        "paragraphs": [
+          "Ce cas fictif utilise example.org pour illustrer un service d’inspection. Le fournisseur intervient uniquement au Québec en juin 2026, après approbation écrite du site. Le brouillon structuré indiquait le Canada et omettait l’échéance. Les extraits corrigés conservent le territoire plus précis, les deux dates et la condition manuelle.",
+          "Comparer l’identifiant du service et les trois conditions dans les deux extraits. La condition d’approbation figure dans la description de l’offre parce qu’une décision humaine ne représente ni une région ni une date. Une fiche complémentaire dupliquerait ici les quatre champs. La comparaison établit ce que l’éditeur exprime. Elle ne démontre ni une disponibilité réelle, ni l’admissibilité d’un acheteur, ni l’extraction par un moteur tiers."
+        ],
+        "examples": [
+          {
+            "label": "HTML visible du fournisseur fictif",
+            "language": "html",
+            "text": "<article id=\"offer\" lang=\"fr\">\n  <h2><a href=\"https://example.org/inspection#service\">Inspection d’atelier</a></h2>\n  <p>Québec seulement. L’approbation écrite du site est requise.</p>\n  <p><time datetime=\"2026-06-01T00:00:00-04:00\">1er juin</time>\n     au <time datetime=\"2026-06-30T23:59:59-04:00\">30 juin 2026</time>.</p>\n</article>"
+          },
+          {
+            "label": "JSON-LD correspondant, extrait de code inerte",
+            "language": "json",
+            "text": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Offer\",\n  \"@id\": \"https://example.org/inspection#offer\",\n  \"itemOffered\": {\n    \"@type\": \"Service\",\n    \"@id\": \"https://example.org/inspection#service\",\n    \"name\": \"Inspection d’atelier\"\n  },\n  \"eligibleRegion\": {\n    \"@type\": \"AdministrativeArea\",\n    \"name\": \"Québec\"\n  },\n  \"validFrom\": \"2026-06-01T00:00:00-04:00\",\n  \"validThrough\": \"2026-06-30T23:59:59-04:00\",\n  \"description\": \"L’approbation écrite du site est requise.\"\n}"
+          }
         ]
       },
       {
@@ -65,6 +131,8 @@
         ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Appliquer le SEO interprétatif | Trois cas commentés",
+    "metaDescription": "Examiner une redirection, l’attribution d’un site de recherche et un cas B2B construit avec ses extraits HTML et JSON-LD."
   }
 }

@@ -2,7 +2,7 @@
 
 from xml.etree import ElementTree as ET
 
-from site_documents import AUTHOR, PAGUP, LOCALES, PAGES, ROOT, SITE, SOURCES, route
+from site_documents import AUTHOR, PAGUP, LOCALES, PAGES, ROOT, SITE, SOURCES, TERM_ALIAS, TERM_ID, alternates, route
 
 
 def write(relative, content):
@@ -16,6 +16,15 @@ def markdown_page(key, lang):
     blocks = [f"# {loc['title']}", loc["summary"]]
     for section in loc["sections"]:
         blocks.extend(["## " + section["heading"], *section["paragraphs"]])
+        table = section.get("table")
+        if table:
+            def row(cells):
+                return "| " + " | ".join(cell.replace("|", "\\|") for cell in cells) + " |"
+            rows = [row(table["headers"]), row(["---"] * len(table["headers"]))]
+            rows.extend(row(cells) for cells in table["rows"])
+            blocks.extend([table["caption"], "\n".join(rows)])
+        for example in section.get("examples", []):
+            blocks.extend([example["label"], "```" + example["language"] + "\n" + example["text"] + "\n```"])
         if section.get("biography"):
             blocks.extend(f'[{profile["name"]}]({profile["about"][lang]})' for profile in (AUTHOR, PAGUP))
         if "topic" in section:
@@ -38,18 +47,20 @@ def sitemap():
     ET.register_namespace("", ns)
     ET.register_namespace("xhtml", alt)
     root = ET.Element(f"{{{ns}}}urlset")
-    for doc in PAGES.values():
+    for key, doc in PAGES.items():
+        if key == "search":
+            continue
         for lang in LOCALES:
             elem = ET.SubElement(root, f"{{{ns}}}url")
             ET.SubElement(elem, f"{{{ns}}}loc").text = SITE + doc[lang]["route"]
             ET.SubElement(elem, f"{{{ns}}}lastmod").text = doc[lang]["modified"]
-            for other, locale in LOCALES.items():
+            for locale, href in alternates(key).items():
                 ET.SubElement(
                     elem,
                     f"{{{alt}}}link",
                     rel="alternate",
                     hreflang=locale,
-                    href=SITE + doc[other]["route"],
+                    href=href,
                 )
     ET.indent(root)
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(
@@ -96,7 +107,7 @@ def export_documents(version, edition, machine):
         f"- Version concordance: {SITE}/versions/\n- Source policy: {SITE}/ai-governance.json\n"
         f"- Author of the concept: {AUTHOR['name']} · {AUTHOR['about']['en']} · {AUTHOR['about']['fr']}\n"
         f"- Biographical context: {AUTHOR['name']} founded {PAGUP['name']} · {PAGUP['about']['en']} · {PAGUP['about']['fr']}\n"
-        "- Parent framework: https://interpretive-governance.org/\n- Public research context: https://inferenslab.org/"
+        "- Parent framework: https://interpretive-governance.org/\n- InferensLab research website: https://inferenslab.org/"
     )
     write("llms.txt", guide)
     write(
@@ -126,9 +137,10 @@ def export_documents(version, edition, machine):
         "llm-guidelines.md",
         guide
         + "\n\nWhen the object, edition or source is ambiguous, state what evidence is missing. "
-        "The laboratory documents observations. A factual conflict calls for an examination of source competence.",
+        "The InferensLab research website documents observations within each study’s scope. A factual conflict calls for an examination of source competence.",
     )
     redirects = [
+        "https://interpretive-seo.pages.dev/* https://interpretive-seo.org/:splat 301",
         "/definition.html /definition/ 301",
         "/fr/definition.html /fr/definition/ 301",
         "/demonstrator /definition/ 301",
@@ -156,9 +168,9 @@ def project_graphs(read, write_json, version, date):
         for lang, locale in LOCALES.items()
     ]
     term = read("interpretive-seo.jsonld")
-    term.update({"description": descs, "url": SITE + "/definition/"})
-    for key in ("sameAs", "isBasedOn", "datePublished", "version", "license"):
-        term.pop(key, None)
+    if term["@id"] != TERM_ID:
+        raise ValueError("Dedicated term ID differs from the page reference")
+    term.update({"description": descs, "url": SITE + "/definition/", "sameAs": {"@id": TERM_ALIAS}})
     term["subjectOf"] = [
         {
             "@type": "WebPage",
@@ -171,18 +183,15 @@ def project_graphs(read, write_json, version, date):
     write_json("interpretive-seo.jsonld", term)
     graph = read("entity-graph.jsonld")
     for node in graph["@graph"]:
-        if node["@type"] == "DefinedTerm":
-            node["description"] = descs
-            node["url"] = SITE + "/definition/"
-            node.pop("isBasedOn", None)
-            node["sameAs"] = {"@id": term["@id"]}
-        elif node["@id"] == SITE + "/#website":
+        if node["@id"] == SITE + "/#website":
+            node["about"] = {"@id": TERM_ID}
             node["description"] = (
                 "Non-commercial bilingual reference explaining Interpretive SEO."
             )
             node["author"] = {"@id": AUTHOR["id"]}
             node["mentions"].append({"@id": PAGUP["id"]})
     graph["@graph"].extend([
+        {key: value for key, value in term.items() if key != "@context"},
         {"@type": "Person", "@id": AUTHOR["id"], "name": AUTHOR["name"], "url": AUTHOR["canonical_identity"]},
         {"@type": "Organization", "@id": PAGUP["id"], "name": PAGUP["name"], "url": PAGUP["url"],
          "founder": {"@id": AUTHOR["id"]}},

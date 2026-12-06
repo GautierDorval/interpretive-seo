@@ -11,6 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://interpretive-seo.org"
 LOCALES = {"en": "en", "fr": "fr-CA"}
+TERM_ID = SITE + "/interpretive-seo.jsonld#interpretive-seo"
+TERM_ALIAS = SITE + "/#term"
 GROUPS = (
     "overview",
     "foundations",
@@ -68,6 +70,19 @@ def route(key, lang):
     return PAGES[key][lang]["route"]
 
 
+def alternates(key):
+    return {code: SITE + route(key, lang) for code, lang in
+            (("en", "en"), ("fr", "fr"), ("fr-CA", "fr"), ("x-default", "en"))}
+
+
+def breadcrumbs(key, lang):
+    group = PAGES[key]["group"]
+    items = [("home", tr(lang, "Home", "Accueil"))]
+    if group and group != key:
+        items.append((group, GROUP_LABELS[lang][GROUPS.index(group)]))
+    return items + [(key, PAGES[key][lang]["title"])]
+
+
 def page_link(key, lang, label=None, css="", current=False):
     attrs = f' class="{css}"' if css else ""
     if current:
@@ -95,14 +110,27 @@ def json_html(obj):
     )
 
 
+def section_text(section):
+    yield section["heading"]
+    yield from section["paragraphs"]
+    table = section.get("table")
+    if table:
+        yield table["caption"]
+        yield from table["headers"]
+        for row in table["rows"]:
+            yield from row
+    for code in section.get("examples", []):
+        yield code["label"]
+        yield code["text"]
+
+
 def text_for_search(key, lang):
     page = PAGES[key][lang]
     return " ".join(
         [
             page["title"],
             page["summary"],
-            *[s["heading"] for s in page["sections"]],
-            *[p for s in page["sections"] for p in s["paragraphs"]],
+            *[text for section in page["sections"] for text in section_text(section)],
         ]
     )
 
@@ -140,6 +168,21 @@ def search_page(lang):
 
 def paragraphs(section, lang):
     body = "".join(f"<p>{escape(p)}</p>" for p in section["paragraphs"])
+    table = section.get("table")
+    if table:
+        headers = "".join(f'<th scope="col">{escape(cell)}</th>' for cell in table["headers"])
+        rows = []
+        for first, *rest in table["rows"]:
+            rows.append('<tr><th scope="row">' + escape(first) + '</th>' +
+                        "".join(f"<td>{escape(cell)}</td>" for cell in rest) + "</tr>")
+        caption = escape(table["caption"])
+        hint = tr(lang, "Scroll across to read every column.", "Faites défiler le tableau pour lire toutes les colonnes.")
+        body += (f'<p class="table-hint">{hint}</p><div class="table-scroll" tabindex="0" role="region" aria-label="{caption}"><table>'
+                 f'<caption>{caption}</caption><thead><tr>{headers}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
+    for example in section.get("examples", []):
+        label = escape(example["label"])
+        body += (f'<figure class="code-example"><figcaption>{label}</figcaption>'
+                 f'<pre tabindex="0" aria-label="{label}"><code>{escape(example["text"])}</code></pre></figure>')
     refs = [profile_link(profile, lang) for profile in (AUTHOR, PAGUP)] if section.get("biography") else []
     for key in section.get("sources", []):
         ref = SOURCES[key]
@@ -279,11 +322,10 @@ def document(key, lang, version):
         else ""
     )
     related = "".join(f"<li>{page_link(r, lang)}</li>" for r in doc["related"])
-    trail = page_link("home", lang, home_title)
-    if doc["group"] and doc["group"] != key:
-        trail += ' <span aria-hidden="true">/</span> ' + page_link(
-            doc["group"], lang, GROUP_LABELS[lang][GROUPS.index(doc["group"])]
-        )
+    trail = ' <span aria-hidden="true">/</span> '.join(
+        page_link(item, lang, label) if item != key else f'<span aria-current="page">{escape(label)}</span>'
+        for item, label in breadcrumbs(key, lang)
+    )
     return (
         f'<div class="layout"><div class="toc-col">{toc}</div><article>'
         f'<nav class="crumb" aria-label="{tr(lang, "Breadcrumb", "Fil d’Ariane")}">{trail}</nav>'
@@ -294,13 +336,14 @@ def document(key, lang, version):
 
 def render(key, lang, version, edition):
     loc = PAGES[key][lang]
-    other = tr(lang, "fr", "en")
     url = SITE + loc["route"]
-    title = (
-        loc["title"]
-        if key == "home"
-        else loc["title"] + " | " + PAGES["home"][lang]["title"]
-    )
+    title = loc["seoTitle"]
+    description = escape(loc["metaDescription"])
+    language_links = "".join(f'<link rel="alternate" hreflang="{code}" href="{href}">'
+                             for code, href in alternates(key).items())
+    indexing = '<meta name="robots" content="noindex, follow">' if key == "search" else ""
+    alt = tr(lang, "Interpretive SEO, definition by Gautier Dorval", "SEO interprétatif, définition de Gautier Dorval")
+    social_image = f"{SITE}/assets/og-{lang}-060.png"
     graph = {
         "@context": "https://schema.org",
         "@type": "WebPage",
@@ -310,8 +353,9 @@ def render(key, lang, version, edition):
         "description": loc["summary"],
         "inLanguage": LOCALES[lang],
         "version": version,
-        "isPartOf": {"@id": SITE + "/#website"},
-        "about": {"@id": SITE + "/interpretive-seo.jsonld#interpretive-seo"},
+        "dateModified": loc["modified"],
+        "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "Interpretive SEO"},
+        "about": {"@id": TERM_ID},
         "author": {
             "@type": "Person",
             "@id": AUTHOR["id"],
@@ -319,6 +363,11 @@ def render(key, lang, version, edition):
             "url": AUTHOR["about"][lang],
         },
     }
+    if key != "home":
+        graph["breadcrumb"] = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
+                               "itemListElement": [
+                                   {"@type": "ListItem", "position": i, "name": label, "item": SITE + route(item, lang)}
+                                   for i, (item, label) in enumerate(breadcrumbs(key, lang), start=1)]}
     if key in ("home", "context"):
         graph["mentions"] = {"@type": "Organization", "@id": PAGUP["id"], "name": PAGUP["name"],
                              "url": PAGUP["about"][lang], "founder": {"@id": AUTHOR["id"]}}
@@ -327,9 +376,11 @@ def render(key, lang, version, edition):
     main = home(lang, version) if key == "home" else document(key, lang, version)
     return f"""<!doctype html>
 <html lang="{LOCALES[lang]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(title)}</title><meta name="description" content="{escape(loc["summary"])}"><link rel="canonical" href="{url}">
-<link rel="alternate" hreflang="{LOCALES[lang]}" href="{url}"><link rel="alternate" hreflang="{LOCALES[other]}" href="{SITE}{route(key, other)}">
-<meta property="og:type" content="website"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(loc["summary"])}"><meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/og.png"><meta property="og:locale" content="{tr(lang, "en_US", "fr_CA")}"><meta name="twitter:card" content="summary_large_image">
+<title>{escape(title)}</title><meta name="description" content="{description}"><link rel="canonical" href="{url}">{indexing}
+{language_links}
+<meta property="og:type" content="website"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{description}"><meta property="og:url" content="{url}">
+<meta property="og:image" content="{social_image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{alt}"><meta property="og:locale" content="{tr(lang, "en_US", "fr_CA")}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(title)}"><meta name="twitter:description" content="{description}"><meta name="twitter:image" content="{social_image}"><meta name="twitter:image:alt" content="{alt}">
 <link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/assets/style.css"><script defer src="/assets/site.js"></script>
 <script type="application/ld+json">{json_html(graph)}</script></head>
 <body><a class="skip" href="#main">{tr(lang, "Skip to content", "Aller au contenu")}</a>{nav_head(key, lang)}

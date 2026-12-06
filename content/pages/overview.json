@@ -34,9 +34,21 @@
           "doctrine",
           "study"
         ]
+      },
+      {
+        "heading": "Choose a starting point for the question",
+        "paragraphs": [
+          "If an expected passage is missing, start with the received document and its redirect chain. If the text is present but attributed to the wrong party, compare entity roles in the article and its structured projection.",
+          "To investigate a generated answer, keep the exact question, answer, date and edition before scoring anything. The applications chapter shows how a route and a research-site description yield two different kinds of evidence. The observations chapter explains how to choose a denominator."
+        ],
+        "sources": [
+          "study"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "A reading guide to Interpretive SEO",
+    "metaDescription": "Choose a starting point for a missing document, conflicting entity roles or an answer that may have changed a claim."
   },
   "fr": {
     "route": "/fr/comprendre/",
@@ -65,8 +77,20 @@
           "doctrine",
           "study"
         ]
+      },
+      {
+        "heading": "Choisir un parcours selon la question",
+        "paragraphs": [
+          "Si un passage attendu manque, commencer par le document reçu et ses redirections. Si le passage est présent mais attribué à la mauvaise personne, comparer les rôles dans l’article et sa projection structurée.",
+          "Pour examiner une réponse générée, conserver la question exacte, la réponse, la date et l’édition avant toute évaluation. Les applications montrent pourquoi une route et une description de site de recherche produisent deux preuves différentes. Les observations expliquent comment choisir le dénominateur."
+        ],
+        "sources": [
+          "study"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Parcours de lecture du SEO interprétatif",
+    "metaDescription": "Choisir un parcours selon le problème rencontré : document absent, attribution ambiguë ou réponse qui transforme une affirmation."
   }
 }

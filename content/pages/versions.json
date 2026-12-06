@@ -10,7 +10,7 @@
   "en": {
     "route": "/versions/",
     "title": "Definition history and concordance",
-    "summary": "Concept version 0.5.0 records a change in scope. Earlier definitions already addressed attribution, entities, Dual Web and drift. This edition expressly includes technical and documentary SEO foundations and public applications.",
+    "summary": "Follow the wording from the earlier sources to the 0.5.0 and 0.6.0 editions. The concordance identifies the scope of the definition, the status of its applications and the evidence needed to cite a revision.",
     "sections": [
       {
         "heading": "Which earlier state?",
@@ -51,19 +51,31 @@
       {
         "heading": "Who maintains the definition?",
         "paragraphs": [
-          "Gautier Dorval maintains the bilingual definition on this site. The public authority map v2.3.0 assigns the shared definitions registry to gautierdorval.com. The concept registry on the author’s site identifies the reference it cites for Interpretive SEO."
+          "The gautierdorval.com registry indexes definitions and points to both authored Interpretive SEO pages. Authority map 2.3.0 assigned the generic index to that registry. Edition 2.4.0 reserves this definition and its history for the specialized site. Check the map version actually served before citing that allocation as effective."
         ],
         "sources": [
           "map"
         ]
+      },
+      {
+        "heading": "From 0.5.0 to 0.6.0",
+        "paragraphs": [
+          "In 0.5.0 the definition connected SEO foundations, Dual Web and Interpretive Governance. Edition 0.6.0 makes four objects explicit: document received, documentary and semantic quality, correspondence among representations and observed reuse. The first three can be examined at the publisher. The fourth requires an identified observation.",
+          "Cite the version, language, URL and exact source revision when available. A documentary correction to navigation, metadata or an example can change the documentation edition without changing the normative wording. The normative ledger records the two languages and their combined digest."
+        ],
+        "sources": [
+          "v050"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Interpretive SEO edition history and citation",
+    "metaDescription": "Trace the wording from archived sources to versions 0.5.0 and 0.6.0, and distinguish concept version, documentation edition and source commit."
   },
   "fr": {
     "route": "/fr/versions/",
     "title": "Historique de la définition et concordance",
-    "summary": "La version 0.5.0 du concept consigne une révision de portée. Les états antérieurs traitaient déjà de l’attribution, des entités, du Dual Web et des dérives. La nouvelle édition explicite les fondations techniques et documentaires du SEO et ouvre la documentation aux applications publiques.",
+    "summary": "Suivre la formulation des sources antérieures jusqu’aux éditions 0.5.0 et 0.6.0. La concordance précise le périmètre de la définition, le statut des applications et les pièces nécessaires pour citer une révision.",
     "sections": [
       {
         "heading": "Quel état antérieur comparer ?",
@@ -104,13 +116,25 @@
       {
         "heading": "Qui maintient la définition ?",
         "paragraphs": [
-          "Gautier Dorval maintient la définition bilingue sur ce site. La carte publique d’autorité v2.3.0 attribue le registre commun des définitions à gautierdorval.com. Le registre des concepts du site de l’auteur indique la référence qu’il cite pour le SEO interprétatif."
+          "Le registre de gautierdorval.com indexe les définitions et renvoie aux deux pages d’auteur du SEO interprétatif. La carte 2.3.0 attribuait au registre la compétence générique. L’édition 2.4.0 réserve la définition et son historique au site spécialisé. Pour constater l’entrée en vigueur, vérifier la version de la carte effectivement servie."
         ],
         "sources": [
           "map"
         ]
+      },
+      {
+        "heading": "De 0.5.0 à 0.6.0",
+        "paragraphs": [
+          "La définition 0.5.0 articulait les fondations du SEO, le Dual Web et la gouvernance interprétative. L’édition 0.6.0 précise quatre objets : document reçu, qualité documentaire et sémantique, correspondance des représentations et réutilisation observée. Les trois premiers s’examinent chez l’éditeur. Le quatrième exige une observation identifiée.",
+          "Pour citer, indiquer la version, la langue, l’URL et la révision source exacte si elle est connue. Une correction de navigation, de métadonnées ou d’exemple peut changer l’édition documentaire sans modifier la formulation normative. Le registre consigne une empreinte par langue et une empreinte commune."
+        ],
+        "sources": [
+          "v050"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Historique des éditions du SEO interprétatif et citation",
+    "metaDescription": "Suivre la formulation des archives aux versions 0.5.0 et 0.6.0 et distinguer version du concept, édition documentaire et révision source."
   }
 }

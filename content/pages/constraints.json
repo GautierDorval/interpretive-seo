@@ -23,9 +23,20 @@
         "paragraphs": [
           "Check the fields you generate, label teaching illustrations and keep private calibration material out of public examples. Retain any observed external answer separately with its provenance. Enforcing a rule requires a system within the operator’s control."
         ]
+      },
+      {
+        "heading": "What must survive a short answer?",
+        "paragraphs": [
+          "Suppose eligibility is limited to Québec through June. Under a tight word limit, keep the territory and expiry next to the offer. If they cannot fit, omit the offer or link the reader to the conditions. Comparing the short output with the source proves what the operator published in that output."
+        ],
+        "sources": [
+          "runtime"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Output constraints and qualified claims",
+    "metaDescription": "Work through a short answer and determine which qualifications must stay next to the claim as the output changes."
   },
   "fr": {
     "route": "/fr/contraintes-de-sortie/",
@@ -43,8 +54,19 @@
         "paragraphs": [
           "Vérifiez les champs que vous produisez, identifiez les illustrations pédagogiques et gardez la calibration privée hors des exemples. Si vous observez une réponse externe, conservez-la séparément avec sa provenance. L’exécution d’une contrainte demande un système sous le contrôle de l’exploitant."
         ]
+      },
+      {
+        "heading": "Que faut-il conserver dans une réponse courte ?",
+        "paragraphs": [
+          "Supposons que l’admissibilité se limite au Québec jusqu’en juin. Sous une contrainte de longueur, garder le territoire et l’échéance près de l’offre. Si ces précisions ne tiennent pas, omettre l’offre ou renvoyer le lecteur aux conditions. La comparaison avec la source établit ce que l’exploitant a publié dans cette sortie."
+        ],
+        "sources": [
+          "runtime"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Contraintes de sortie et conditions d’une affirmation",
+    "metaDescription": "Examiner une réponse courte et déterminer quelles conditions doivent accompagner l’affirmation lorsque la longueur change."
   }
 }

@@ -16,7 +16,7 @@ Complete English and French monographs, evidence dossiers and reproduction archi
 
 ## Documentation and citation
 
-Concept version **0.5.0**, documentation edition **2026.12**. The [English definition](https://interpretive-seo.org/definition/) and [définition française](https://interpretive-seo.org/fr/definition/) describe how SEO foundations, Dual Web and Interpretive Governance apply to source design and reuse. The [concordance](https://interpretive-seo.org/versions/) identifies changes to earlier exclusions.
+Concept version **0.6.0**, documentation edition **2026.12.06.1**. The [English definition](https://interpretive-seo.org/definition/) and [définition française](https://interpretive-seo.org/fr/definition/) describe how SEO foundations, Dual Web and Interpretive Governance apply to source design and reuse. The [concordance](https://interpretive-seo.org/versions/) identifies changes to earlier exclusions.
 
 Edit [paired documents and publication sources](content/README.md). Build with `python scripts/build_artifacts.py` and check with `python scripts/verify_consistency.py`. The root HTML and `public/` are generated compatibility and distribution surfaces. Files in `content/governance/` supply the editable contract fields. The DOI above belongs to the monograph. Use [CITATION.cff](CITATION.cff) for this repository.
 

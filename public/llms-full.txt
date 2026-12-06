@@ -1,8 +1,8 @@
-# Interpretive SEO · v0.5.0 · 2026-12-06
+# Interpretive SEO · v0.6.0 · 2026-12-06
 
-Interpretive SEO is an evolution of SEO that brings its technical, documentary and quality foundations together with Dual Web and Interpretive Governance. It addresses the conditions under which search engines, AI systems and agents discover, connect, interpret and reuse published information.
+Interpretive SEO is an evolution of SEO that organizes a website’s technical, documentary and semantic quality with regard to how search engines, AI systems and agents may discover, connect, interpret and reuse its information. It combines crawlability and content quality with entity identification, consistency across published representations, and explicit sources, conditions and limits for claims.
 
-Le SEO interprétatif désigne une évolution du référencement qui articule ses fondations techniques, documentaires et qualitatives avec le Dual Web et la gouvernance interprétative. Il porte sur les conditions dans lesquelles les moteurs de recherche, les systèmes d’IA et les agents découvrent, relient, interprètent et réutilisent les informations publiées.
+Le SEO interprétatif est une évolution du SEO qui organise la qualité technique, documentaire et sémantique d’un site en tenant compte de la manière dont les moteurs de recherche, les systèmes d’IA et les agents peuvent découvrir, relier, interpréter et réutiliser ses informations. Il associe l’explorabilité et la qualité des contenus à l’identification des entités, à la cohérence des représentations publiées et à l’explicitation des sources, des conditions et des limites des affirmations.
 
 The paired definition pages govern the term. This non-commercial reference explains the concept through its SEO foundations, Dual Web, Interpretive Governance and versioned sources. Use the relevant edition for a source claim, platform documentation for platform behaviour and observations for empirical results. Claims of external adoption require evidence from the system concerned.
 
@@ -14,15 +14,36 @@ The paired definition pages govern the term. This non-commercial reference expla
 - Author of the concept: Gautier Dorval · https://gautierdorval.com/en/about/ · https://gautierdorval.com/a-propos/
 - Biographical context: Gautier Dorval founded Pagup · https://pagup.com/en/about/ · https://pagup.com/a-propos/
 - Parent framework: https://interpretive-governance.org/
-- Public research context: https://inferenslab.org/
+- InferensLab research website: https://inferenslab.org/
 
 # Definition of Interpretive SEO
 
-Interpretive SEO is an evolution of SEO that brings its technical, documentary and quality foundations together with Dual Web and Interpretive Governance. It addresses the conditions under which search engines, AI systems and agents discover, connect, interpret and reuse published information.
+Interpretive SEO is an evolution of SEO that organizes a website’s technical, documentary and semantic quality with regard to how search engines, AI systems and agents may discover, connect, interpret and reuse its information. It combines crawlability and content quality with entity identification, consistency across published representations, and explicit sources, conditions and limits for claims.
 
-## What the discipline covers
+## How the components connect
+
+This approach connects SEO foundations with Dual Web, which organizes correspondence across published representations, and Interpretive Governance, which identifies competent sources and the conclusions those sources can support.
 
 The subject can be a single claim, a page or the relations among several sources. When a passage is quoted or summarized, its meaning depends on who said it, what it describes and the conditions that qualify it.
+
+## What the discipline examines
+
+Which document was received? Follow the requested URL through each redirect. Identify the final status, language, canonical URL and the passage actually returned.
+
+What does the source establish? Identify the entity, its role, the responsible source, the edition and the conditions or exclusions that qualify the claim.
+
+Do the published representations agree? Compare the same claim, identities and qualifiers in the visible text, structured data and any documentary export.
+
+What did an external system do? For an archived response, examine attribution, factual support and reconstruction fidelity separately. Name the system, date, question and trace.
+
+Examples of the four checks
+
+| Object | Example and retained evidence |
+| --- | --- |
+| Received document | Compare the body returned by /definition with the archived redirect page. |
+| Source quality | Distinguish the author of a definition from the company the author founded. |
+| Correspondence | Compare the eligible territory in a paragraph and in its structured record. |
+| Observed reuse | Quote the part of one saved answer that retained or omitted an exception. |
 
 ## SEO foundations
 
@@ -52,13 +73,42 @@ An author can declare a rule. A site operator can execute a check on its own out
 
 [Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md)
 
+## Scope and limits
+
+The author’s definition covers source design, maintenance and the examination of reuse. Technical SEO, entity SEO, AEO and GEO may examine some of the same objects. Their questions, interventions and evidence depend on the work cited.
+
+A declaration states the publisher’s position. An executed check can establish what happened inside an operated perimeter. A conclusion about an external system requires evidence from that system under identified conditions.
+
+A machine file, a citation or increased visibility alone establishes neither source quality, use, commercial effect nor adoption. A faithful answer can repeat a false claim. An application or teaching example has the status of an illustration.
+
 # Définition du SEO interprétatif
 
-Le SEO interprétatif désigne une évolution du référencement qui articule ses fondations techniques, documentaires et qualitatives avec le Dual Web et la gouvernance interprétative. Il porte sur les conditions dans lesquelles les moteurs de recherche, les systèmes d’IA et les agents découvrent, relient, interprètent et réutilisent les informations publiées.
+Le SEO interprétatif est une évolution du SEO qui organise la qualité technique, documentaire et sémantique d’un site en tenant compte de la manière dont les moteurs de recherche, les systèmes d’IA et les agents peuvent découvrir, relier, interpréter et réutiliser ses informations. Il associe l’explorabilité et la qualité des contenus à l’identification des entités, à la cohérence des représentations publiées et à l’explicitation des sources, des conditions et des limites des affirmations.
 
-## Le périmètre de la discipline
+## Comment les composantes s’articulent
+
+Cette approche articule les fondations du SEO avec le Dual Web, qui organise les correspondances entre les représentations publiées, et la gouvernance interprétative, qui précise les sources compétentes et les conclusions qu’elles permettent de soutenir.
 
 La discipline peut porter sur une affirmation, une page ou les relations entre plusieurs sources. Lorsqu’un passage est cité ou résumé, son sens dépend de la personne qui parle, de l’objet décrit et des conditions qui accompagnent le propos.
+
+## Ce que la discipline examine
+
+Quel document a été reçu ? Suivre l’URL demandée à travers les redirections. Relever le statut final, la langue, l’URL canonique et le passage effectivement reçu.
+
+Que permet d’établir la source ? Identifier l’entité, son rôle, la source compétente, l’édition et les conditions ou exclusions qui encadrent l’affirmation.
+
+Les représentations publiées concordent-elles ? Comparer une même affirmation, ses identités et ses conditions dans le texte visible, les données structurées et les éventuels exports documentaires.
+
+Que fait un système tiers ? Pour une réponse conservée, examiner séparément l’attribution, le soutien factuel et la fidélité de reconstruction. Identifier le système, la date, la question et la trace.
+
+Exemples pour les quatre contrôles
+
+| Objet | Exemple et pièce à conserver |
+| --- | --- |
+| Document reçu | Comparer le corps reçu à /definition avec l’ancienne page de redirection archivée. |
+| Qualité de la source | Distinguer l’auteur d’une définition de la société qu’il a fondée. |
+| Correspondance | Comparer le territoire admissible dans le paragraphe et sa fiche structurée. |
+| Réutilisation observée | Isoler le passage d’une réponse conservée qui reprend ou omet une exception. |
 
 ## Les fondations du SEO
 
@@ -88,17 +138,82 @@ L’auteur peut déclarer une règle. L’exploitant peut contrôler ses propres
 
 [Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md)
 
+## Périmètre et limites
+
+La définition d’auteur couvre la conception des sources, leur entretien et l’examen des réutilisations. Le SEO technique, le SEO des entités, l’AEO et le GEO peuvent examiner certains des mêmes objets. Leurs questions, interventions et preuves dépendent du travail cité.
+
+Une déclaration expose la position de l’éditeur. Un contrôle exécuté permet d’établir ce qui s’est produit dans un périmètre exploité. Une conclusion sur un système tiers exige une trace de ce système dans des conditions identifiées.
+
+Un fichier machine, une citation ou un gain de visibilité ne suffit à établir ni la qualité des sources, ni leur utilisation, ni un effet commercial, ni une adoption. Une réponse fidèle peut reprendre une affirmation fausse. Une application ou un exemple pédagogique conserve son statut d’illustration.
+
 # Applications and evaluation
 
-How does a summary change a source? Two short examples illustrate attribution and scope. Both can be checked against the wording on the original page.
+Work through three cases. Follow the document a reader receives, resolve the attribution of a research website and compare HTML with the structured conditions of a fictional service.
 
-## The right document, the wrong author
+## Case A. Which definition did the reader receive?
 
-Suppose an article quotes a historian. A search summary attributes the quotation to the journalist whose byline appears on the page. The summary has located the article but changed the speaker. Compare the two attributions against the passage and its citation.
+At source e15a569, definition.html contained an immediate HTML refresh to /definition/. The historical sitemap announced /definition without the slash. A reader that received the short HTML could miss the definition. A December 5 reading was reported later. Its raw transaction is unavailable here, so its redirect handling and any intermediary cache remain undetermined.
 
-## When a summary drops an exception
+Commit 40165f5 removed the competing HTML file. On December 6, with source c0a4d18 deployed, both /definition and /definition.html returned a 301 to /definition/. The final 200 body contained the English definition. The retained SHA-256 of that final response was 11c01ebd68f4d306e36af26ba0ec36761fdeaa3d75fe96059031d7136e40ecb0.
 
-Fictional example. A museum says its galleries open on Sundays except during exhibition installations. A summary repeats the opening hours and drops the exception. Check the dated notice, then confirm that the exception accompanies the hours on the page and in its structured data. Counting citations to the museum would miss the omission.
+To repeat the check, preserve each response and Location before following it, then compare the final body and language. The historical source and the December 6 HTTP transaction answer two different questions. Neither establishes how an external answer changed.
+
+[Historical redirect document and source tree](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.html)
+
+[Historical sitemap](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/sitemap.xml)
+
+[Bilingual route correction](https://github.com/GautierDorval/interpretive-seo/commit/40165f50d4ca1c142b055ede2be90586c5a074f6)
+
+[Interpretive SEO, deployed source v0.5.0](https://github.com/GautierDorval/interpretive-seo/tree/c0a4d18ed34ea2325cb3b9b638febd659aea387a)
+
+## Case B. Who publishes the research?
+
+In 0.5.0 the entity graph called InferensLab a “public research laboratory”. The adjective can describe access to material or suggest a public institution. The evidence at issue is the wording in the publisher’s documents. No third-party answer is attached to this case.
+
+The current description is “InferensLab research website”. The website publishes protocols and documented evidence states. Attribute an individual result to its identified study. Compare the visible wording, the site entity and the link registry. Inferring funding, university affiliation, accreditation or commercial status would require independent evidence for each claim.
+
+[Interpretive SEO, deployed source v0.5.0](https://github.com/GautierDorval/interpretive-seo/tree/c0a4d18ed34ea2325cb3b9b638febd659aea387a)
+
+[InferensLab research website](https://inferenslab.org/)
+
+## Constructed example. Eligibility for a B2B service
+
+This invented example uses example.org and illustrates a fictional inspection service. A supplier serves only Québec during June 2026, after written site approval. In the draft, the structured record said Canada and omitted the expiry. The corrected representations below retain the narrower territory, both dates and the manual condition.
+
+Compare the service identifier and the three conditions in both excerpts. The prose condition belongs in the offer description because an approval decision is not a territory or a date. A separate registry would duplicate all four fields in this example. The comparison shows what the publisher expresses. It cannot demonstrate availability, eligibility of a real buyer or extraction by an outside engine.
+
+Visible HTML, fictional supplier
+
+```html
+<article id="offer" lang="en">
+  <h2><a href="https://example.org/inspection#service">Workshop inspection</a></h2>
+  <p>Québec only. Written site approval is required.</p>
+  <p><time datetime="2026-06-01T00:00:00-04:00">June 1</time>
+     through <time datetime="2026-06-30T23:59:59-04:00">June 30, 2026</time>.</p>
+</article>
+```
+
+Corresponding JSON-LD, inert code example
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Offer",
+  "@id": "https://example.org/inspection#offer",
+  "itemOffered": {
+    "@type": "Service",
+    "@id": "https://example.org/inspection#service",
+    "name": "Workshop inspection"
+  },
+  "eligibleRegion": {
+    "@type": "AdministrativeArea",
+    "name": "Québec"
+  },
+  "validFrom": "2026-06-01T00:00:00-04:00",
+  "validThrough": "2026-06-30T23:59:59-04:00",
+  "description": "Written site approval is required."
+}
+```
 
 ## Record one question per measure
 
@@ -110,15 +225,72 @@ Document access with a dated request. Indexing requires evidence from the releva
 
 # Applications et évaluation
 
-Comment un résumé peut-il changer le sens d’une source ? Deux exemples courts illustrent l’attribution et la portée. Dans chaque cas, la vérification part du texte de la page d’origine.
+Trois cas pour suivre le document reçu, préciser l’attribution d’un site de recherche et comparer le HTML aux conditions structurées d’un service fictif.
 
-## Le bon document attribué à la mauvaise personne
+## Cas A. Quelle définition le lecteur a-t-il reçue ?
 
-Un article cite une historienne. Imaginons qu’un résumé attribue la citation au journaliste dont le nom figure en tête de page. Le résumé a retrouvé l’article, puis changé la personne qui parle. Les deux attributions peuvent se vérifier dans le passage cité et sa référence.
+Au commit e15a569, definition.html contenait un rafraîchissement HTML immédiat vers /definition/. Le sitemap historique annonçait /definition sans barre finale. Un lecteur recevant le document court pouvait manquer la définition. Une lecture du 5 décembre a été rapportée après coup. La transaction brute manque au dossier. Le traitement de la redirection et l’intervention éventuelle d’un cache restent indéterminés.
 
-## Quand un résumé fait disparaître une exception
+Le commit 40165f5 a retiré le fichier HTML concurrent. Le 6 décembre, avec la source c0a4d18 déployée, /definition et /definition.html répondaient par une 301 vers /definition/. Le corps final en 200 contenait la définition anglaise. Son empreinte SHA-256 conservée est 11c01ebd68f4d306e36af26ba0ec36761fdeaa3d75fe96059031d7136e40ecb0.
 
-Exemple fictif. Un musée indique que ses galeries sont ouvertes le dimanche, sauf pendant le montage d’une exposition. Un résumé reprend l’horaire et perd cette exception. Relisez l’avis daté, puis vérifiez que l’exception accompagne aussi l’horaire dans la page et ses données structurées. Compter les citations du musée ne révélerait pas cette omission.
+Pour répéter le contrôle, conserver chaque réponse et son en-tête Location avant de suivre la redirection, puis comparer le corps final et sa langue. Le fichier historique et la transaction du 6 décembre répondent à deux questions différentes. Aucun des deux ne mesure une évolution des réponses d’IA.
+
+[Historical redirect document and source tree](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.html)
+
+[Historical sitemap](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/sitemap.xml)
+
+[Bilingual route correction](https://github.com/GautierDorval/interpretive-seo/commit/40165f50d4ca1c142b055ede2be90586c5a074f6)
+
+[Interpretive SEO, deployed source v0.5.0](https://github.com/GautierDorval/interpretive-seo/tree/c0a4d18ed34ea2325cb3b9b638febd659aea387a)
+
+## Cas B. Qui publie la recherche ?
+
+En 0.5.0, le graphe d’entités qualifiait InferensLab de « public research laboratory ». L’adjectif peut qualifier l’accès à des documents ou évoquer un établissement du secteur public. La pièce examinée est la formulation de l’éditeur. Aucune réponse tierce n’est jointe au cas.
+
+La formulation retenue est « site de recherche d’InferensLab ». Le site publie des protocoles et des états de preuve documentés. Un résultat appartient à l’étude identifiée. Comparer le texte visible, l’entité du site et le registre de liens. Un financement, une affiliation universitaire, une accréditation ou un statut commercial exigeraient chacun une pièce distincte.
+
+[Interpretive SEO, deployed source v0.5.0](https://github.com/GautierDorval/interpretive-seo/tree/c0a4d18ed34ea2325cb3b9b638febd659aea387a)
+
+[InferensLab research website](https://inferenslab.org/)
+
+## Exemple construit. Admissibilité à un service B2B
+
+Ce cas fictif utilise example.org pour illustrer un service d’inspection. Le fournisseur intervient uniquement au Québec en juin 2026, après approbation écrite du site. Le brouillon structuré indiquait le Canada et omettait l’échéance. Les extraits corrigés conservent le territoire plus précis, les deux dates et la condition manuelle.
+
+Comparer l’identifiant du service et les trois conditions dans les deux extraits. La condition d’approbation figure dans la description de l’offre parce qu’une décision humaine ne représente ni une région ni une date. Une fiche complémentaire dupliquerait ici les quatre champs. La comparaison établit ce que l’éditeur exprime. Elle ne démontre ni une disponibilité réelle, ni l’admissibilité d’un acheteur, ni l’extraction par un moteur tiers.
+
+HTML visible du fournisseur fictif
+
+```html
+<article id="offer" lang="fr">
+  <h2><a href="https://example.org/inspection#service">Inspection d’atelier</a></h2>
+  <p>Québec seulement. L’approbation écrite du site est requise.</p>
+  <p><time datetime="2026-06-01T00:00:00-04:00">1er juin</time>
+     au <time datetime="2026-06-30T23:59:59-04:00">30 juin 2026</time>.</p>
+</article>
+```
+
+JSON-LD correspondant, extrait de code inerte
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Offer",
+  "@id": "https://example.org/inspection#offer",
+  "itemOffered": {
+    "@type": "Service",
+    "@id": "https://example.org/inspection#service",
+    "name": "Inspection d’atelier"
+  },
+  "eligibleRegion": {
+    "@type": "AdministrativeArea",
+    "name": "Québec"
+  },
+  "validFrom": "2026-06-01T00:00:00-04:00",
+  "validThrough": "2026-06-30T23:59:59-04:00",
+  "description": "L’approbation écrite du site est requise."
+}
+```
 
 ## Associer une question à chaque mesure
 
@@ -128,13 +300,23 @@ Un accès se documente par une requête datée. L’indexation exige une pièce 
 
 [Evolving role of the index: From ranking pages to supporting answers](https://blogs.bing.com/search/2026/5/Evolving-role-of-the-index-From-ranking-pages-to-supporting-answers/)
 
-# SEO, Entity SEO, GEO and AEO
+# Comparing five approaches to SEO and generated answers
 
 The same page can answer several professional questions. Compare approaches by the object changed, the reference used and the outcome actually evaluated.
 
 ## Different questions about the same page
 
-Technical SEO can identify a crawl failure. Entity SEO can distinguish a person from the institution that publishes their work. Answer Engine Optimization (AEO) can make a specific answer easier to extract. GEO examines how sources appear in generated results. Interpretive SEO asks whether a claim retains its meaning, attribution and scope when it is reused. These questions can overlap.
+Interpretive SEO connects the quality of the received document, its entity descriptions and the correspondence of published representations. External reuse becomes examinable when there is a trace. The approaches below can overlap. Each row names what is measured.
+
+Five questions about the same source
+
+| Approach or work | Object | Possible change | Result evaluated | Evidence and limit |
+| --- | --- | --- | --- | --- |
+| Technical SEO | Received document | Fix a redirect or a canonical link | Correct destination and readable content | Save the redirect and body. Indexing needs separate evidence. |
+| Entity SEO | Entity and role | Separate author and publisher identifiers | Consistent identity in text and graph | Compare by role and edition. Disambiguation alone does not measure ranking. |
+| AEO, illustrative answer task | A specific question | Move the answer and exception together | Completeness of an extracted answer | Keep the question, extraction conditions and answer. Results depend on the reader. |
+| GEO, Aggarwal et al. | Visibility of sources in generated answers | Apply a content intervention tested in GEO-bench | Visibility in the study’s generative-engine setting | Use the paper’s benchmark and metric. Transfer to a different engine requires testing. |
+| Interpretive SEO | Document, entities, projections and observed reuse | Correct a source and regenerate dependent representations | Correspondence of the qualified claim and, with a trace, fidelity of one reuse | Check the source and each output. External reuse and factual truth each need evidence. |
 
 [GEO: Generative Engine Optimization](https://arxiv.org/abs/2311.09735)
 
@@ -158,13 +340,23 @@ Wen and colleagues examine concentration, disclosure and auditability. Microsoft
 
 [Evolving role of the index: From ranking pages to supporting answers](https://blogs.bing.com/search/2026/5/Evolving-role-of-the-index-From-ranking-pages-to-supporting-answers/)
 
-# SEO, SEO des entités, GEO et AEO
+# Comparer cinq approches du SEO et des réponses générées
 
 Une même page soulève plusieurs questions professionnelles. Comparez les approches selon l’objet modifié, la référence retenue et le résultat effectivement évalué.
 
 ## Plusieurs questions sur une même page
 
-Le SEO technique peut repérer une rupture d’exploration. Le SEO des entités peut distinguer une personne de l’institution qui publie ses travaux. L’optimisation pour les moteurs de réponse (AEO) peut faciliter l’extraction d’une réponse ciblée. Le GEO étudie la représentation des sources dans les résultats générés. Le SEO interprétatif examine si une affirmation conserve son sens, son attribution et sa portée lorsqu’elle est reprise. Ces questions peuvent se recouper.
+Le SEO interprétatif articule la qualité du document reçu, la description de ses entités et la correspondance des représentations. La réutilisation par un tiers devient examinable lorsqu’une trace existe. Les approches peuvent se recouper. Chaque ligne précise ce qui est mesuré.
+
+Cinq questions sur une même source
+
+| Approche ou travail | Objet | Modification possible | Résultat évalué | Preuve et limite |
+| --- | --- | --- | --- | --- |
+| SEO technique | Document reçu | Corriger une redirection ou une canonique | Bonne destination et contenu lisible | Conserver la chaîne et le corps. L’indexation exige sa propre preuve. |
+| SEO des entités | Entité et rôle | Distinguer les identifiants de l’auteur et de l’éditeur | Identité cohérente dans le texte et le graphe | Comparer le rôle et l’édition. La désambiguïsation seule ne mesure pas le classement. |
+| AEO, exemple de tâche de réponse | Question précise | Rapprocher la réponse et l’exception | Complétude d’une réponse extraite | Conserver la question, les conditions d’extraction et la réponse. Le résultat dépend du lecteur. |
+| GEO, Aggarwal et coll. | Visibilité des sources dans des réponses générées | Appliquer une intervention de contenu étudiée dans GEO-bench | Visibilité dans le dispositif génératif de l’étude | Reprendre le banc et la mesure de l’article. Le transfert à un autre moteur exige un essai. |
+| SEO interprétatif | Document, entités, projections et réutilisation observée | Corriger la source et régénérer les représentations | Correspondance de l’affirmation qualifiée et, avec une trace, fidélité d’une reprise | Vérifier la source et chaque sortie. La réutilisation externe et la vérité factuelle exigent leurs propres preuves. |
 
 [GEO: Generative Engine Optimization](https://arxiv.org/abs/2311.09735)
 
@@ -200,6 +392,12 @@ An observation of a single response supports a statement about that response. A 
 
 Check the fields you generate, label teaching illustrations and keep private calibration material out of public examples. Retain any observed external answer separately with its provenance. Enforcing a rule requires a system within the operator’s control.
 
+## What must survive a short answer?
+
+Suppose eligibility is limited to Québec through June. Under a tight word limit, keep the territory and expiry next to the offer. If they cannot fit, omit the offer or link the reader to the conditions. Comparing the short output with the source proves what the operator published in that output.
+
+[Governed Context Runtime: Reference runtime, contracts and context pack verification](https://doi.org/10.5281/zenodo.24659373)
+
 # Contraintes de sortie
 
 Quelle réserve doit survivre à une réponse courte ? Repérez la condition dont l’omission changerait matériellement la décision du lecteur.
@@ -211,6 +409,12 @@ L’observation d’une réponse permet de décrire cette réponse précise. Éc
 ## Contrôler sa propre publication
 
 Vérifiez les champs que vous produisez, identifiez les illustrations pédagogiques et gardez la calibration privée hors des exemples. Si vous observez une réponse externe, conservez-la séparément avec sa provenance. L’exécution d’une contrainte demande un système sous le contrôle de l’exploitant.
+
+## Que faut-il conserver dans une réponse courte ?
+
+Supposons que l’admissibilité se limite au Québec jusqu’en juin. Sous une contrainte de longueur, garder le territoire et l’échéance près de l’offre. Si ces précisions ne tiennent pas, omettre l’offre ou renvoyer le lecteur aux conditions. La comparaison avec la source établit ce que l’exploitant a publié dans cette sortie.
+
+[Governed Context Runtime: Reference runtime, contracts and context pack verification](https://doi.org/10.5281/zenodo.24659373)
 
 # Author and provenance
 
@@ -226,13 +430,13 @@ Gautier Dorval publishes his definitions and research on his own site. His biogr
 
 ## Roles in the ecosystem
 
-Interpretive Governance defines the parent framework. The SSA-E + A2 + Dual Web publication describes its components and their status. InferensLab publishes bounded research programs and their evidence. A link to the laboratory identifies a relationship and confers no independent accreditation.
+Interpretive Governance documents the parent framework. The SSA-E + A2 + Dual Web publication identifies its components and their stated maturity. The InferensLab research website documents study-specific evidence.
 
 [Interpretive Governance](https://interpretive-governance.org/)
 
 [SSA-E + A2 + Dual Web doctrine: doctrinal foundations and bounded governance modules](https://doi.org/10.5281/zenodo.24789241)
 
-[InferensLab](https://inferenslab.org/)
+[InferensLab research website](https://inferenslab.org/)
 
 ## Choosing a citation
 
@@ -241,6 +445,16 @@ For an authorial term cite its versioned definition. For a result cite the relev
 [Distributed authority map](https://gautierdorval.com/distributed-authority-map.json)
 
 [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
+
+## How to attribute this reference
+
+Credit Gautier Dorval for the definition and identify the edition being cited. Pagup is the firm he founded. A biography establishes that relationship. It does not transfer authorship of the definition or constitute an offer on this site.
+
+InferensLab research website publishes protocols, publications and documented evidence states. A status or result belongs to the identified study. The existence of a public research page supplies no evidence of public funding, university accreditation or approval of this definition.
+
+[InferensLab research website](https://inferenslab.org/)
+
+[Distributed authority map](https://gautierdorval.com/distributed-authority-map.json)
 
 # Auteur et provenance
 
@@ -256,13 +470,13 @@ Gautier Dorval publie ses définitions et ses travaux sur son site personnel. Sa
 
 ## Rôles dans l’écosystème
 
-La gouvernance interprétative définit le cadre parent. La publication SSA-E + A2 + Dual Web décrit ses composantes et leur statut. InferensLab publie des programmes de recherche délimités et leurs éléments probants. Un renvoi au laboratoire documente une relation et ne vaut pas accréditation indépendante.
+La gouvernance interprétative documente le cadre parent. La publication SSA-E + A2 + Dual Web précise ses composantes et leur statut. Le site de recherche d’InferensLab documente les preuves propres à chaque étude.
 
 [Interpretive Governance](https://interpretive-governance.org/)
 
 [SSA-E + A2 + Dual Web doctrine: doctrinal foundations and bounded governance modules](https://doi.org/10.5281/zenodo.24789241)
 
-[InferensLab](https://inferenslab.org/)
+[InferensLab research website](https://inferenslab.org/)
 
 ## Choisir une citation
 
@@ -271,6 +485,16 @@ Pour un terme d’auteur, citez la définition versionnée. Pour un résultat, c
 [Distributed authority map](https://gautierdorval.com/distributed-authority-map.json)
 
 [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
+
+## Comment attribuer cette référence
+
+Attribuer la définition à Gautier Dorval et préciser l’édition citée. Pagup est la société qu’il a fondée. La biographie établit cette relation. Elle ne transfère pas la paternité de la définition et ne constitue pas une offre sur ce site.
+
+Le site de recherche d’InferensLab publie des protocoles, des publications et des états de preuve documentés. Un statut ou un résultat appartient à l’étude désignée. L’existence d’une page de recherche accessible au public n’atteste ni financement public, ni accréditation universitaire, ni approbation de cette définition.
+
+[InferensLab research website](https://inferenslab.org/)
+
+[Distributed authority map](https://gautierdorval.com/distributed-authority-map.json)
 
 # Dual Web in site design
 
@@ -291,6 +515,18 @@ Publish the author and edition date from the same editorial record in the readab
 ## Handle a disagreement
 
 If a page and its metadata credit different authors, identify the edition and consult the relevant source. Correct every representation derived from that record and document any remaining uncertainty.
+
+[Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744)
+
+## When does another representation earn its place?
+
+Start with the HTML. A heading, a dated paragraph and a link to a named source already give a machine a readable document. Add a projection when you can name its reader, its task and who maintains its relationship to the source.
+
+For an application that compares eligibility across editions, publish a structured record derived from the same fields as the visible example. Compare the entity, territory, period and exception. Equal byte hashes establish identical files. Two different formats can express the same conditions while having different hashes.
+
+When the records disagree, retain both received editions, identify the field owner and correct that source. Regenerate and compare each representation. The resulting receipt establishes what the publisher served. Demonstrating reuse by a third party still requires a separate observation.
+
+[Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684)
 
 [Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744)
 
@@ -316,6 +552,18 @@ Si la page et ses métadonnées attribuent un texte à deux auteurs différents,
 
 [Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744)
 
+## À quel besoin répond une représentation complémentaire ?
+
+Commencer par le HTML. Un titre, un paragraphe daté et un lien vers une source nommée donnent déjà un document lisible par une machine. Ajouter une projection lorsqu’on peut en nommer le lecteur, la tâche et le responsable de la correspondance avec la source.
+
+Pour un outil qui compare l’admissibilité entre éditions, produire une fiche à partir des mêmes champs que l’exemple visible. Vérifier l’entité, le territoire, la période et l’exception. Des empreintes identiques attestent des octets identiques. Deux formats peuvent exprimer les mêmes conditions avec des empreintes différentes.
+
+En cas d’écart, conserver les éditions reçues, identifier le responsable du champ et corriger la source. Régénérer et confronter chaque représentation. Le reçu établit ce que l’éditeur a servi. Une réutilisation par un tiers exige sa propre observation.
+
+[Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684)
+
+[Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744)
+
 # Content and entities
 
 An author, a work and the institution that hosts it are different entities. Naming their roles makes it possible to check an attribution even when a passage is quoted on its own.
@@ -332,6 +580,16 @@ Keep the subject, scope, source and edition with the assertion. A revision date 
 
 When an author corrects an attribution, date the correction and connect it to the earlier edition. Update both the page and the structured record so readers can reconstruct what changed.
 
+## Which entity carries the condition?
+
+Write down the subject, role and object of the sentence. A person can author a publication and found a company. A brand may label a product whose offer is issued by a particular seller. A research website can publish a protocol without becoming the institution conducting every study it lists.
+
+Resolve an ambiguous attribution with an identifier, an edition and the responsible source. For a territorial or dated offer, attach the exception to the offer that carries it. If it appears only in a footer, a shortened copy may silently extend the claim.
+
+Check the visible sentence and the structured record from the same edition. Read the relationship in both directions. If the page identifies a founder and the projection credits the company as author, correct the role at its source and rebuild the dependent records.
+
+[Distributed authority map](https://gautierdorval.com/distributed-authority-map.json)
+
 # Contenus et entités
 
 Une personne, son œuvre et l’institution qui la diffuse sont des entités distinctes. Préciser leur rôle permet de vérifier une attribution même lorsqu’un passage est cité isolément.
@@ -347,6 +605,16 @@ Gardez le sujet, la portée, la source et l’édition avec chaque affirmation. 
 ## Traiter une description périmée
 
 Lorsqu’un auteur corrige une attribution, datez cette correction et reliez-la à l’édition antérieure. Mettez à jour la page et les données structurées pour que le lecteur puisse retrouver ce qui a changé.
+
+## À quelle entité s’applique la condition ?
+
+Relever le sujet, le rôle et l’objet de la phrase. Une personne peut signer une publication et fonder une société. Une marque peut désigner un produit dont l’offre émane d’un vendeur précis. Un site de recherche peut publier un protocole sans devenir l’établissement responsable de chaque étude citée.
+
+Pour lever une ambiguïté d’attribution, associer un identifiant, une édition et une source compétente. Rattacher les limites de territoire et de validité à l’offre concernée. Une réserve reléguée au pied de page peut disparaître d’une reprise courte et élargir la portée du propos.
+
+Comparer la phrase visible et la fiche structurée de la même édition. Relire la relation dans les deux sens. Si la page nomme un fondateur et que la projection attribue l’ouvrage à sa société, corriger le rôle à la source puis régénérer les fiches dépendantes.
+
+[Distributed authority map](https://gautierdorval.com/distributed-authority-map.json)
 
 # SEO foundations
 
@@ -376,6 +644,18 @@ Place dates and limitations beside the claims they qualify. If a control reveals
 
 [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/)
 
+## What came back for the URL?
+
+Request the address as a new reader. Save the redirect chain and final HTML, then compare the main heading, language and defining passage with the intended source. A 200 is compatible with an empty application shell or a short redirect notice.
+
+Next, render the saved document with scripting enabled and disabled. If a condition appears only after interaction, record which reader can actually reach it. Compare the canonical and reciprocal language links with the destination reached from the site navigation.
+
+A practical freshness check starts at a dated source change. Follow a link from a chapter, inspect the new passage on its destination, then compare the page’s modification date with its sitemap record. Index eligibility is a property to inspect separately from an actual appearance in search.
+
+[Serving Pages](https://developers.cloudflare.com/pages/configuration/serving-pages/)
+
+[Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+
 # Les fondations du SEO
 
 L’accès aux pages, la navigation et la qualité éditoriale rendent une source utilisable. Vérifiez ce qu’un lecteur ou un robot peut atteindre avant de conclure sur l’indexation ou l’interprétation.
@@ -404,6 +684,18 @@ Placez les dates et les limites près des affirmations qu’elles qualifient. Si
 
 [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/)
 
+## Quel document l’URL a-t-elle livré ?
+
+Demander l’adresse comme un nouveau lecteur. Conserver la chaîne des redirections et le HTML final, puis comparer le titre principal, la langue et le passage définitoire à la source attendue. Un statut 200 convient aussi à une coquille d’application ou à un simple avis de redirection.
+
+Examiner ensuite le document avec et sans JavaScript. Si une condition apparaît seulement après une interaction, noter quel lecteur peut l’atteindre. Comparer la canonique et les liens de langue réciproques à la destination atteinte depuis le sommaire.
+
+Pour contrôler la fraîcheur, partir d’une modification datée. Suivre le lien depuis un chapitre, retrouver le passage modifié et rapprocher la date de la page de celle du sitemap. L’admissibilité à l’indexation et la présence constatée dans un résultat se vérifient séparément.
+
+[Serving Pages](https://developers.cloudflare.com/pages/configuration/serving-pages/)
+
+[Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+
 # Interpretive Governance in SEO
 
 The decision about who can support a claim begins while a source is being written. It affects the evidence to keep, the conditions to publish and the conclusions a reader can draw.
@@ -426,6 +718,20 @@ External Authority Control (EAC) concerns the authority relevant to an external 
 
 [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
+## Who can establish this claim?
+
+For a term’s meaning, trace the author’s edition. For a search platform’s treatment of directives, consult that platform’s documentation. For a measured outcome, identify the dataset and protocol. A single source can be competent for one of these questions and silent on the others.
+
+Record the claim, the source entitled to speak to it and the smallest statement the evidence supports. External Authority Control identifies where an external authority must be consulted. A link to that authority does not document its approval.
+
+An operator can declare that its index excludes a search page, or show a test result against its generated sitemap. To describe indexing by an external engine, retain a dated observation of that engine. If the trace is missing, document the unanswered question.
+
+[Interpretive Governance](https://interpretive-governance.org/)
+
+[Q-Layer](https://github.com/GautierDorval/ssa-e-a2-doctrine/blob/944608145eebdfa8ca5e6f1c6aa7a3c0be777886/layers/q-layer.md)
+
+[Distributed authority map](https://gautierdorval.com/distributed-authority-map.json)
+
 # La gouvernance interprétative appliquée au SEO
 
 La compétence pour soutenir une affirmation se décide dès la rédaction de sa source. Elle détermine les preuves à conserver, les conditions à publier et les conclusions accessibles au lecteur.
@@ -447,6 +753,20 @@ External Authority Control (EAC) concerne l’autorité pertinente pour une affi
 [External Authority Control](https://gautierdorval.com/definitions/external-authority-control/)
 
 [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
+
+## Qui peut établir cette affirmation ?
+
+Pour le sens d’un terme, remonter à l’édition de l’auteur. Pour le traitement d’une directive par un moteur, consulter sa documentation. Pour un résultat mesuré, identifier le jeu de données et le protocole. Une source peut être compétente sur la première question et silencieuse sur les deux autres.
+
+Consigner l’affirmation, la source compétente et l’énoncé précis que les pièces soutiennent. External Authority Control indique quand consulter une autorité extérieure. Un lien vers cette autorité ne documente pas son approbation.
+
+L’exploitant peut déclarer que sa page de recherche est exclue du sitemap ou montrer le résultat d’un test sur le fichier généré. Décrire l’indexation par un moteur tiers exige une observation datée de ce moteur. Si la trace manque, laisser la question ouverte.
+
+[Interpretive Governance](https://interpretive-governance.org/)
+
+[Q-Layer](https://github.com/GautierDorval/ssa-e-a2-doctrine/blob/944608145eebdfa8ca5e6f1c6aa7a3c0be777886/layers/q-layer.md)
+
+[Distributed authority map](https://gautierdorval.com/distributed-authority-map.json)
 
 # Interpretive SEO
 
@@ -472,6 +792,12 @@ The Q-Layer reference describes conditions for a response. An implementation may
 
 [Governed Context Runtime: Reference runtime, contracts and context pack verification](https://doi.org/10.5281/zenodo.24659373)
 
+## Which wording can the evidence support?
+
+A saved request to a file supports a statement about access within the capture’s scope. To state that an answer used the file, look for a trace linking the answer, retrieval and relevant passage. If the publication supplies only requests, report the requests and leave reuse unresolved.
+
+[Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744)
+
 # Légitimité de réponse
 
 Quelle partie d’une demande les sources permettent-elles de traiter ? Rattachez la réponse à un objet, à une portée, à une source compétente et aux conditions applicables.
@@ -488,57 +814,93 @@ La référence publique du Q-Layer décrit les conditions de réponse. Une impl�
 
 [Governed Context Runtime: Reference runtime, contracts and context pack verification](https://doi.org/10.5281/zenodo.24659373)
 
+## Quelle formulation la pièce permet-elle ?
+
+Une requête conservée vers un fichier permet de décrire un accès dans le périmètre de la capture. Pour affirmer qu’une réponse l’a utilisé, chercher une trace reliant la réponse, la récupération et le passage pertinent. Si la publication ne fournit que des requêtes, les décrire et laisser la réutilisation indéterminée.
+
+[Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744)
+
 # Reading the published observations
 
 What is the unit in the archive? The available evidence includes HTTP events, collected answers and deterministic scenarios. Keep their denominators, versions and purposes separate.
 
-## Two editions of an observation corpus
+## Which population does an HTTP count describe?
 
-Dual Web Reference records 245 M1 units and 223 M2 units under distinct inclusion contracts. The selected /llms.txt evidence contains six HTTP accesses in M1 r2 and six in M2 r1. Each describes an access under that edition’s rules. Neither group identifies what information a model used in an answer.
+Dual Web Reference covers gautierdorval.com, pagup.com and better-robots.com in one author’s ecosystem. M1 r2 and M2 r1 identify successive observation editions with different selection contracts. A retained unit is a request included by that edition’s selection rule. Multiple requests can concern a single site/path resource.
+
+Both editions report partial coverage. M1 includes automated requests and user-initiated fetches. M2’s selection is automated only, with four dates unavailable. For /llms.txt, each edition retains six HTTP accesses. An access, a successful HTTP response, bot attribution, reading and use in an answer require different evidence. These selections establish neither a growth rate nor adoption.
+
+Published observation windows, UTC
+
+| Edition and window | Selected requests | Distinct site/path resources | Source and limitation |
+| --- | --- | --- | --- |
+| M1 r2 · September 15 to October 14, 2026 | 245, including 230 automated and 15 user-initiated fetches | 174 | Corpus note, monthly selection. Retained requests only. |
+| M2 r1 · October 15 to November 14, 2026 | 223 automated | 135 | 27 of 31 dates observed. Partial coverage; the contract differs from M1. |
 
 [Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744)
 
 [Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684)
 
-## Collected answers and a separate case
+## Twelve archived answer files and one distinct case
 
-The doctrinal pilot contains 12 French and English answers. Eleven are exact copies and one masks a technical URL. The monograph preserves a separate, actually collected response to a separate scenario in sources/t3/reponse.txt. Its result belongs to that question and does not enlarge the pilot.
+The October 15, 2026 Claude pilot compared three questions in French and English, each with and without supplied context. Six pairs yielded twelve retained answers. Eleven published answer files reproduce their own respective source files byte-for-byte. The twelfth masks one technical address. This is an archive integrity comparison; agreement among respondents was not its unit.
+
+On October 27, a separate recorded answer examined the eligibility of the fictional Atelier Boréal technical service in Québec. The source required a favourable, project-specific written assessment. Five lists containing eleven items in one answer can be compared with the separately derived expected lists. A matching list does not settle the truth of the service or confer permission to act.
+
+In the monograph package, consult donnees/claude/claude_pilot_projection/README_EN.md for the pilot and sources/t3/reponse.txt with sources/t3/listes_attendues.json for the distinct case. The retained answer is not a thirteenth pilot response.
 
 [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
-## Deterministic tests and unavailable material
+## What a deterministic pair measures
 
-The admission bench contains 32 paired deterministic scenarios. The checked property is local admission under specified inputs. A separate set of 560 private items is unavailable for public reproduction. Rights and redactions follow the notices for each component.
+The admission bench executes two conditions on each of 32 scenarios, yielding 64 episodes. Its unit is a paired scenario at a controlled local boundary. Replaying another software revision on those inputs tests that revision on the same cases. Consult REPRODUCTION.md in the monograph package for the exact inclusion and replay conditions.
+
+The separately reported GCR campaign concerns 560 answers. Neither its unit nor its selection matches the 245 and 223 HTTP requests. Keep the three populations separate. A reproducible count of received bytes is insufficient evidence of greater visibility or a changed third-party answer.
+
+[Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
 [Governed Context Runtime: Reference runtime, contracts and context pack verification](https://doi.org/10.5281/zenodo.24659373)
-
-[Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
 # Lire les observations publiées
 
 Quelle est l’unité conservée dans l’archive ? Les pièces disponibles comprennent des événements HTTP, des réponses recueillies et des scénarios déterministes. Leurs dénominateurs, leurs versions et leurs objets diffèrent.
 
-## Deux éditions d’un corpus d’observation
+## Quelle population compte-t-on dans un relevé HTTP ?
 
-Dual Web Reference conserve 245 unités M1 et 223 unités M2 avec des contrats d’inclusion distincts. Le relevé sélectionné de /llms.txt comprend six accès HTTP dans M1 r2 et six dans M2 r1. Chaque événement documente un accès selon les règles de son édition. L’usage de l’information dans une réponse de modèle reste inconnu.
+Dual Web Reference couvre gautierdorval.com, pagup.com et better-robots.com, trois sites du même écosystème d’auteur. M1 r2 et M2 r1 désignent des éditions d’observation successives dont les règles de sélection diffèrent. L’unité retenue est une requête incluse selon la règle de son édition. Plusieurs requêtes peuvent viser un même couple site/chemin.
+
+Les deux éditions déclarent une couverture partielle. M1 inclut des requêtes automatisées et des récupérations déclenchées par un utilisateur. M2 retient uniquement des accès automatisés et quatre dates y sont indisponibles. Chaque édition retient six accès HTTP à /llms.txt. Un accès, une réponse réussie, l’attribution d’un robot, la lecture et l’utilisation dans une réponse exigent des preuves distinctes. Ces sélections ne permettent d’établir ni croissance ni adoption.
+
+Fenêtres publiées en UTC
+
+| Édition et période | Requêtes retenues | Couples site/chemin | Source et limite |
+| --- | --- | --- | --- |
+| M1 r2 · du 15 septembre au 14 octobre 2026 | 245, dont 230 automatisées et 15 déclenchées par un utilisateur | 174 | Note du corpus, sélection mensuelle. Uniquement les requêtes retenues. |
+| M2 r1 · du 15 octobre au 14 novembre 2026 | 223 automatisées | 135 | 27 dates observées sur 31. Couverture partielle et contrat différent de M1. |
 
 [Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744)
 
 [Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684)
 
-## Des réponses recueillies et un cas distinct
+## Douze fichiers de réponses et un cas distinct
 
-Le pilote doctrinal conserve 12 réponses en français et en anglais. Onze sont des copies exactes et une masque une URL technique. La monographie conserve séparément, dans sources/t3/reponse.txt, une réponse réellement obtenue sur un scénario distinct. Elle appartient à cette question et laisse l’effectif du pilote à douze.
+Le pilote Claude du 15 octobre 2026 compare trois questions en français et en anglais, chacune avec et sans contexte fourni. Six paires donnent douze réponses conservées. Onze fichiers de réponses publiés sont des copies octet pour octet de leurs fichiers sources respectifs. Le douzième masque une adresse technique. La comparaison porte sur l’intégrité de l’archive. Elle ne mesure pas un accord entre répondants.
+
+Le 27 octobre, une réponse conservée séparément examine l’admissibilité du service technique fictif Atelier Boréal au Québec. La source exige une évaluation écrite, favorable et propre au projet. Cinq listes contenant onze éléments dans une seule réponse se comparent aux listes attendues dérivées indépendamment. Leur concordance ne permet de conclure ni à la réalité du service ni à une permission d’agir.
+
+Dans la monographie, consulter donnees/claude/claude_pilot_projection/README_EN.md pour le pilote, puis sources/t3/reponse.txt et sources/t3/listes_attendues.json pour le cas distinct. Cette réponse ne porte pas l’effectif du pilote à treize.
 
 [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
-## Contrôles déterministes et matière inaccessible
+## Que mesure une paire déterministe ?
 
-Le banc d’admission comprend 32 scénarios appariés déterministes. La propriété vérifiée est l’admission locale pour des entrées définies. Un autre ensemble de 560 éléments privés est inaccessible à la reproduction publique. Les droits et les masquages suivent les notices propres aux pièces.
+Le banc d’admission exécute deux conditions sur chacun des 32 scénarios, soit 64 épisodes. L’unité est un scénario apparié, examiné à une frontière locale contrôlée. Rejouer une nouvelle révision logicielle sur ces entrées teste cette révision sur les mêmes cas. Le fichier REPRODUCTION.md de la monographie précise les conditions d’inclusion et de rejeu.
+
+La campagne GCR décrite séparément porte sur 560 réponses. Son unité et sa sélection diffèrent des 245 et 223 requêtes HTTP. Garder les trois populations distinctes. Un décompte reproductible d’octets reçus ne permet pas de conclure à un gain de visibilité ou à un changement de réponse chez un tiers.
+
+[Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
 [Governed Context Runtime: Reference runtime, contracts and context pack verification](https://doi.org/10.5281/zenodo.24659373)
-
-[Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
 # Understanding the framework
 
@@ -559,6 +921,14 @@ Interpretive Governance supplies the parent framework. The SSA-E + A2 + Dual Web
 [Interpretive Governance](https://interpretive-governance.org/)
 
 [SSA-E + A2 + Dual Web doctrine: doctrinal foundations and bounded governance modules](https://doi.org/10.5281/zenodo.24789241)
+
+[Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684)
+
+## Choose a starting point for the question
+
+If an expected passage is missing, start with the received document and its redirect chain. If the text is present but attributed to the wrong party, compare entity roles in the article and its structured projection.
+
+To investigate a generated answer, keep the exact question, answer, date and edition before scoring anything. The applications chapter shows how a route and a research-site description yield two different kinds of evidence. The observations chapter explains how to choose a denominator.
 
 [Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684)
 
@@ -584,6 +954,14 @@ La gouvernance interprétative fournit le cadre parent. L’édition SSA-E + A2 
 
 [Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684)
 
+## Choisir un parcours selon la question
+
+Si un passage attendu manque, commencer par le document reçu et ses redirections. Si le passage est présent mais attribué à la mauvaise personne, comparer les rôles dans l’article et sa projection structurée.
+
+Pour examiner une réponse générée, conserver la question exacte, la réponse, la date et l’édition avant toute évaluation. Les applications montrent pourquoi une route et une description de site de recherche produisent deux preuves différentes. Les observations expliquent comment choisir le dénominateur.
+
+[Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684)
+
 # Handling plausible but unsupported claims
 
 A detail can be plausible and still lack evidence. Check what the source establishes before repeating it in a definition, a profile or a summary.
@@ -596,6 +974,12 @@ A claim can be supported by the source, contradicted by it, undocumented or inap
 
 Name the missing evidence. Several people repeating an attribution without identifying its source does not establish who first used the term. Keep that uncertainty visible in summaries and exports.
 
+## How do you document an unverified affiliation?
+
+When a website publishes a protocol, cite the protocol and its named author. If no competent source establishes university affiliation or funding, record that those questions remain open. An apparently plausible institutional label adds a new claim requiring its own source.
+
+[InferensLab research website](https://inferenslab.org/)
+
 # Traiter une affirmation plausible sans preuve
 
 Un détail vraisemblable peut rester sans preuve. Vérifiez ce que la source établit avant de le reprendre dans une définition, une biographie ou un résumé.
@@ -607,6 +991,12 @@ Une affirmation peut être étayée par la source, contredite, inconnue ou sans 
 ## Rendre la lacune visible
 
 Nommez la pièce manquante. Une attribution reprise par plusieurs personnes sans source identifiable laisse ouverte la question de l’origine du terme. Conservez cette incertitude dans les résumés et les exports.
+
+## Comment documenter une affiliation non vérifiée ?
+
+Lorsqu’un site publie un protocole, citer ce protocole et son auteur déclaré. Si aucune source compétente n’établit une affiliation universitaire ou un financement, consigner que ces questions restent ouvertes. Une étiquette institutionnelle plausible ajoute une affirmation qui exige sa propre source.
+
+[InferensLab research website](https://inferenslab.org/)
 
 # Source precedence
 
@@ -624,6 +1014,14 @@ Record both values, dates and origins. Trace them to the editorial source. Until
 
 [Distributed authority map](https://gautierdorval.com/distributed-authority-map.json)
 
+## Resolve a concrete disagreement
+
+If a site summary conflicts with a dated definition, first ask which edition the summary describes. Preserve the two passages, their dates and URLs. Use the author’s edition to establish the term, and the received summary to establish what that particular site displayed.
+
+[Distributed authority map](https://gautierdorval.com/distributed-authority-map.json)
+
+[Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md)
+
 # Préséance des sources
 
 Quel document est compétent pour cette question précise ? Identifiez l’entité, la période et le type d’affirmation avant de comparer deux documents.
@@ -640,9 +1038,31 @@ Consignez les deux valeurs, les dates et les origines. Remontez à la source éd
 
 [Distributed authority map](https://gautierdorval.com/distributed-authority-map.json)
 
+## Résoudre un désaccord concret
+
+Si un résumé contredit une définition datée, déterminer d’abord l’édition décrite. Conserver les deux passages, leurs dates et leurs URL. L’édition de l’auteur établit le sens du terme. Le résumé reçu établit ce que ce site précis affichait.
+
+[Distributed authority map](https://gautierdorval.com/distributed-authority-map.json)
+
+[Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md)
+
 # References and editions
 
 Choose the source for the question. An edition records what its author published, an archived observation supports a bounded finding, and technical documentation describes a platform’s behaviour.
+
+## Choose a source by claim and edition
+
+For the term, cite the author’s dated definition. For the treatment of a directive, cite the platform’s documentation. For an empirical count, cite the edition of the corpus and name its table, unit and inclusion rule. A work defining a method and a dataset recording its measurements serve different purposes.
+
+The Dual Web study and its observation corpus have separate edition DOIs. The monograph and the SSA-E reference each identify a different work. None of those identifiers designates a standalone publication of this term.
+
+[Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684)
+
+[Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744)
+
+[Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
+
+[SSA-E + A2 + Dual Web doctrine: doctrinal foundations and bounded governance modules](https://doi.org/10.5281/zenodo.24789241)
 
 - [Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md) · Gautier Dorval · e15a569 · Prior wording and scope.
 
@@ -670,7 +1090,7 @@ Choose the source for the question. An edition records what its author published
 
 - [Distributed authority map](https://gautierdorval.com/distributed-authority-map.json) · Gautier Dorval · online · Allocation of roles among public sources.
 
-- [InferensLab](https://inferenslab.org/) · InferensLab · online · Public laboratory and research context.
+- [InferensLab research website](https://inferenslab.org/) · InferensLab · online · Research website publishing protocols, publications and documented evidence states. Cite the specific study for its results.
 
 - [External Authority Control](https://gautierdorval.com/en/definitions/external-authority-control/) · Gautier Dorval · online · Author’s definition of external authority.
 
@@ -698,9 +1118,31 @@ Choose the source for the question. An edition records what its author published
 
 - [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) · W3C · 2.2 · Accessibility criteria including keyboard use and reflow.
 
+- [Interpretive SEO, deployed source v0.5.0](https://github.com/GautierDorval/interpretive-seo/tree/c0a4d18ed34ea2325cb3b9b638febd659aea387a) · Gautier Dorval · c0a4d18ed34e · Source of the bilingual definition published on 6 December 2026.
+
+- [Historical redirect document and source tree](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.html) · Gautier Dorval · e15a569ef00e · The archived HTML contains an immediate document refresh.
+
+- [Historical sitemap](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/sitemap.xml) · Gautier Dorval · e15a569ef00e · The sitemap lists the extensionless address without the final slash.
+
+- [Bilingual route correction](https://github.com/GautierDorval/interpretive-seo/commit/40165f50d4ca1c142b055ede2be90586c5a074f6) · Gautier Dorval · 40165f50d4ca · Versioned removal of the shadowing HTML file and generation of localized documents.
+
 # Références et éditions
 
 Choisissez la source selon la question. Une édition fixe ce que son auteur a publié, une observation archivée étaye un constat circonscrit et une documentation technique décrit le fonctionnement d’une plateforme.
+
+## Choisir une source selon l’affirmation et l’édition
+
+Pour le terme, citer la définition datée de l’auteur. Pour le traitement d’une directive, citer la documentation de la plateforme. Pour un effectif, citer l’édition du corpus avec son tableau, son unité et sa règle d’inclusion. Une étude qui définit une méthode et un jeu de données qui consigne ses mesures n’ont pas le même usage.
+
+L’étude Dual Web et son corpus d’observations ont des DOI d’édition distincts. La monographie et le référentiel SSA-E renvoient chacun à une autre œuvre. Aucun de ces identifiants ne désigne une publication autonome de ce terme.
+
+[Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684)
+
+[Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744)
+
+[Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
+
+[SSA-E + A2 + Dual Web doctrine: doctrinal foundations and bounded governance modules](https://doi.org/10.5281/zenodo.24789241)
 
 - [Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md) · Gautier Dorval · e15a569 · Formulation et portée antérieures.
 
@@ -728,7 +1170,7 @@ Choisissez la source selon la question. Une édition fixe ce que son auteur a pu
 
 - [Distributed authority map](https://gautierdorval.com/distributed-authority-map.json) · Gautier Dorval · online · Répartition des rôles entre les sources publiques.
 
-- [InferensLab](https://inferenslab.org/) · InferensLab · online · Laboratoire public et contexte de recherche.
+- [InferensLab research website](https://inferenslab.org/) · InferensLab · online · Site de recherche d’InferensLab qui publie des protocoles, des publications et des états de preuve documentés. Citer l’étude concernée pour ses résultats.
 
 - [External Authority Control](https://gautierdorval.com/en/definitions/external-authority-control/) · Gautier Dorval · online · Définition d’auteur relative à l’autorité externe.
 
@@ -756,13 +1198,21 @@ Choisissez la source selon la question. Une édition fixe ce que son auteur a pu
 
 - [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) · W3C · 2.2 · Critères d’accessibilité, dont le clavier et la redistribution du contenu.
 
+- [Interpretive SEO, deployed source v0.5.0](https://github.com/GautierDorval/interpretive-seo/tree/c0a4d18ed34ea2325cb3b9b638febd659aea387a) · Gautier Dorval · c0a4d18ed34e · Source de la définition bilingue publiée le 6 décembre 2026.
+
+- [Historical redirect document and source tree](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.html) · Gautier Dorval · e15a569ef00e · Le HTML archivé contient un rafraîchissement immédiat du document.
+
+- [Historical sitemap](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/sitemap.xml) · Gautier Dorval · e15a569ef00e · Le sitemap annonce une adresse sans extension ni barre finale.
+
+- [Bilingual route correction](https://github.com/GautierDorval/interpretive-seo/commit/40165f50d4ca1c142b055ede2be90586c5a074f6) · Gautier Dorval · 40165f50d4ca · Retrait versionné du fichier HTML concurrent et génération des documents localisés.
+
 # Search the documentation
 
 Find a definition, an application or a source in the published English documentation.
 
 - [Applications and evaluation](https://interpretive-seo.org/applications/)
 
-- [SEO, Entity SEO, GEO and AEO](https://interpretive-seo.org/seo-geo-aeo/)
+- [Comparing five approaches to SEO and generated answers](https://interpretive-seo.org/seo-geo-aeo/)
 
 - [Output constraints](https://interpretive-seo.org/output-constraints/)
 
@@ -802,7 +1252,7 @@ Retrouvez une définition, une application ou une source dans la documentation f
 
 - [Applications et évaluation](https://interpretive-seo.org/fr/applications/)
 
-- [SEO, SEO des entités, GEO et AEO](https://interpretive-seo.org/fr/seo-geo-aeo/)
+- [Comparer cinq approches du SEO et des réponses générées](https://interpretive-seo.org/fr/seo-geo-aeo/)
 
 - [Contraintes de sortie](https://interpretive-seo.org/fr/contraintes-de-sortie/)
 
@@ -838,7 +1288,7 @@ Retrouvez une définition, une application ou une source dans la documentation f
 
 # Definition history and concordance
 
-Concept version 0.5.0 records a change in scope. Earlier definitions already addressed attribution, entities, Dual Web and drift. This edition expressly includes technical and documentary SEO foundations and public applications.
+Follow the wording from the earlier sources to the 0.5.0 and 0.6.0 editions. The concordance identifies the scope of the definition, the status of its applications and the evidence needed to cite a revision.
 
 ## Which earlier state?
 
@@ -870,13 +1320,21 @@ VERSION identifies the concept. The documentation edition identifies the publish
 
 ## Who maintains the definition?
 
-Gautier Dorval maintains the bilingual definition on this site. The public authority map v2.3.0 assigns the shared definitions registry to gautierdorval.com. The concept registry on the author’s site identifies the reference it cites for Interpretive SEO.
+The gautierdorval.com registry indexes definitions and points to both authored Interpretive SEO pages. Authority map 2.3.0 assigned the generic index to that registry. Edition 2.4.0 reserves this definition and its history for the specialized site. Check the map version actually served before citing that allocation as effective.
 
 [Distributed authority map](https://gautierdorval.com/distributed-authority-map.json)
 
+## From 0.5.0 to 0.6.0
+
+In 0.5.0 the definition connected SEO foundations, Dual Web and Interpretive Governance. Edition 0.6.0 makes four objects explicit: document received, documentary and semantic quality, correspondence among representations and observed reuse. The first three can be examined at the publisher. The fourth requires an identified observation.
+
+Cite the version, language, URL and exact source revision when available. A documentary correction to navigation, metadata or an example can change the documentation edition without changing the normative wording. The normative ledger records the two languages and their combined digest.
+
+[Interpretive SEO, deployed source v0.5.0](https://github.com/GautierDorval/interpretive-seo/tree/c0a4d18ed34ea2325cb3b9b638febd659aea387a)
+
 # Historique de la définition et concordance
 
-La version 0.5.0 du concept consigne une révision de portée. Les états antérieurs traitaient déjà de l’attribution, des entités, du Dual Web et des dérives. La nouvelle édition explicite les fondations techniques et documentaires du SEO et ouvre la documentation aux applications publiques.
+Suivre la formulation des sources antérieures jusqu’aux éditions 0.5.0 et 0.6.0. La concordance précise le périmètre de la définition, le statut des applications et les pièces nécessaires pour citer une révision.
 
 ## Quel état antérieur comparer ?
 
@@ -908,6 +1366,14 @@ VERSION identifie le concept. L’édition documentaire identifie le corpus publ
 
 ## Qui maintient la définition ?
 
-Gautier Dorval maintient la définition bilingue sur ce site. La carte publique d’autorité v2.3.0 attribue le registre commun des définitions à gautierdorval.com. Le registre des concepts du site de l’auteur indique la référence qu’il cite pour le SEO interprétatif.
+Le registre de gautierdorval.com indexe les définitions et renvoie aux deux pages d’auteur du SEO interprétatif. La carte 2.3.0 attribuait au registre la compétence générique. L’édition 2.4.0 réserve la définition et son historique au site spécialisé. Pour constater l’entrée en vigueur, vérifier la version de la carte effectivement servie.
 
 [Distributed authority map](https://gautierdorval.com/distributed-authority-map.json)
+
+## De 0.5.0 à 0.6.0
+
+La définition 0.5.0 articulait les fondations du SEO, le Dual Web et la gouvernance interprétative. L’édition 0.6.0 précise quatre objets : document reçu, qualité documentaire et sémantique, correspondance des représentations et réutilisation observée. Les trois premiers s’examinent chez l’éditeur. Le quatrième exige une observation identifiée.
+
+Pour citer, indiquer la version, la langue, l’URL et la révision source exacte si elle est connue. Une correction de navigation, de métadonnées ou d’exemple peut changer l’édition documentaire sans modifier la formulation normative. Le registre consigne une empreinte par langue et une empreinte commune.
+
+[Interpretive SEO, deployed source v0.5.0](https://github.com/GautierDorval/interpretive-seo/tree/c0a4d18ed34ea2325cb3b9b638febd659aea387a)
