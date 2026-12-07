@@ -1,6 +1,8 @@
 # Dual Web index · v0.6.0
 
 ## Published pages
+- https://interpretive-seo.org/ai-policy/
+- https://interpretive-seo.org/fr/politique-ia/
 - https://interpretive-seo.org/applications/
 - https://interpretive-seo.org/fr/applications/
 - https://interpretive-seo.org/seo-geo-aeo/

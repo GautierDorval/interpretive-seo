@@ -48,6 +48,8 @@
       "rank": 2,
       "scope": "Only the paired definition pages define the term. The remaining pages explain the concept, cite sources or document examples. The ai-manifest.json file lists the two definition routes separately.",
       "surfaces": [
+        "https://interpretive-seo.org/ai-policy/",
+        "https://interpretive-seo.org/fr/politique-ia/",
         "https://interpretive-seo.org/applications/",
         "https://interpretive-seo.org/fr/applications/",
         "https://interpretive-seo.org/seo-geo-aeo/",
@@ -156,5 +158,5 @@
   "precedenceScope": "Ranks describe navigation within this corpus. A factual dispute requires the competent source for the claim, date and entity.",
   "authorityMapScope": "Gautier Dorval’s concept registry indexes definitions across the sites. Its seo-interpretatif entry points to this author’s bilingual definition. In authority-map edition 2.4.0, public.interpretive-seo-definition-history is the allocation for this definition and its history alone. Check the registryVersion actually served before citing the allocation as effective. Platform behaviour, third-party results and operational decisions retain their own competent sources.",
   "doctrineVersion": "0.6.0",
-  "generatedAt": "2026-12-06"
+  "generatedAt": "2026-12-07"
 }

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 import struct
 from datetime import date
 from html.parser import HTMLParser
@@ -17,6 +18,14 @@ class Page(HTMLParser):
         super().__init__()
         self.ids = set()
         self.links = []
+        self.main_links = set()
+        self.footer_links = set()
+        self.resource_paths = []
+        self.in_resource_list = False
+        self.resource_href = None
+        self.path_text = None
+        self.in_main = False
+        self.in_site_footer = False
         self.alternates = {}
         self.canonical = []
         self.meta = {}
@@ -34,6 +43,16 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if tag == "main":
+            self.in_main = True
+        if tag == "ul" and self.in_main and "resource-files" in a.get("class", "").split():
+            self.in_resource_list = True
+        if tag == "a" and self.in_resource_list:
+            self.resource_href = a.get("href")
+        if tag == "code" and self.resource_href is not None:
+            self.path_text = ""
+        if tag == "footer" and "site-footer" in a.get("class", "").split():
+            self.in_site_footer = True
         if tag == "html":
             self.lang = a.get("lang")
         if tag == "meta" and ("name" in a or "property" in a):
@@ -48,6 +67,10 @@ class Page(HTMLParser):
             self.ids.add(a["id"])
         if tag == "a" and a.get("href"):
             self.links.append(a["href"])
+            if self.in_main:
+                self.main_links.add(a["href"])
+            if self.in_site_footer:
+                self.footer_links.add(a["href"])
         if tag == "link" and a.get("rel") == "canonical":
             self.canonical.append(a.get("href"))
         if tag == "link" and a.get("hreflang"):
@@ -61,6 +84,8 @@ class Page(HTMLParser):
             self.quotations[self.quote_source] = ""
 
     def handle_data(self, data):
+        if self.path_text is not None:
+            self.path_text += data
         if self.in_title:
             self.title += data
         if self.quote_source:
@@ -69,6 +94,17 @@ class Page(HTMLParser):
             self.graphs.append(json.loads(data))
 
     def handle_endtag(self, tag):
+        if tag == "code" and self.path_text is not None:
+            self.resource_paths.append((self.path_text, self.resource_href))
+            self.path_text = None
+        if tag == "a":
+            self.resource_href = None
+        if tag == "ul":
+            self.in_resource_list = False
+        if tag == "main":
+            self.in_main = False
+        if tag == "footer":
+            self.in_site_footer = False
         if tag == "title":
             self.in_title = False
         if tag == "blockquote":
@@ -114,6 +150,15 @@ def verify_docs():
             html = (public/path.strip("/")/"index.html").read_text(encoding="utf8")
             page = Page(html)
             pages[path] = page
+            if PAGES["ai-policy"][lang]["route"] not in page.footer_links:
+                raise ValueError(f"Missing localized AI policy in the site footer at {path}")
+            if key == "ai-policy":
+                contracts = {"/.well-known/ai-governance.json", "/llm-policy.json",
+                             "/interpretation-policy.json", "/doctrine-index.json"}
+                if not contracts <= page.main_links:
+                    raise ValueError(f"Missing AI policy resources in the body of {path}")
+                if not {profile["about"][lang] for profile in (AUTHOR, PAGUP)} <= page.main_links:
+                    raise ValueError(f"Missing biographical sources for the Pagup example at {path}")
             if (page.lang, page.h1, page.canonical, page.alternates, page.refresh) != (code, 1, [SITE+path], translations, False):
                 raise ValueError(f"Language, title, canonical, alternate or refresh mismatch on {path}")
             if page.title != loc["seoTitle"] or page.title in titles or loc["metaDescription"] in descriptions:
@@ -201,6 +246,17 @@ def verify_docs():
     if policy["inventory"] != SITE+"/doctrine-index.json" or set(inventory["humanSurfaces"]) != set(pages):
         raise ValueError("Policy, inventory and page coverage differ")
     manifest = json.loads((public / "ai-manifest.json").read_text(encoding="utf8"))
+    entrypoint = urlsplit(manifest["entrypoints"]["wellKnownAIGovernance"]).path
+    file_paths = sorted([entrypoint, *inventory["machineSurfaces"]])
+    full_export = (public / "llms-full.txt").read_text(encoding="utf-8")
+    for lang in LOCALES:
+        guide = PAGES["ai-policy"][lang]
+        if sorted(pages[guide["route"]].resource_paths) != [(path, path) for path in file_paths]:
+            raise ValueError(f"Visible governance paths must link to the matching inventory files at {guide['route']}")
+        policy_text = full_export.partition(f"\n\n# {guide['title']}\n\n")[2].split("\n\n# ", 1)[0]
+        markdown_paths = re.findall(r"\[`([^`\n]+)`\]\(([^)\n]+)\)", policy_text)
+        if sorted(markdown_paths) != [(path, SITE + path) for path in file_paths]:
+            raise ValueError(f"Markdown governance paths differ from the public inventory in {lang}")
     normative = manifest["normativeSeparation"]
     definitions = {SITE + PAGES["definition"][lang]["route"] for lang in LOCALES}
     url_set = {SITE + path for path in pages}
@@ -228,4 +284,12 @@ def verify_docs():
             raise ValueError(f"Undeclared published page {path}")
     if (public / "definition.html").exists() or not (public / "404.html").is_file():
         raise ValueError("Route shadow or absent 404 document")
+    fallback = Page((public / "404.html").read_text(encoding="utf8"))
+    if not {PAGES["ai-policy"][lang]["route"] for lang in LOCALES} <= fallback.footer_links:
+        raise ValueError("The bilingual 404 footer must link to both AI policy pages")
+    general_headers = (public / "_headers").read_text(encoding="utf8").split("\n\n", 1)[0]
+    links = [line.strip() for line in general_headers.splitlines() if line.strip().startswith("Link:")]
+    for relation in ('</.well-known/ai-governance.json>; rel="describedby"', '</doctrine-index.json>; rel="index"'):
+        if not any(relation in line for line in links):
+            raise ValueError(f"Missing HTTP Link relation for governance discovery: {relation}")
     return len(pages)
