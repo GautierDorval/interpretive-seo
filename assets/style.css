@@ -465,6 +465,40 @@ code {
   border-bottom: 1px solid var(--line);
   padding: 0.8rem 0;
 }
+
+.resource-files {
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 0;
+}
+.resource-files li {
+  border-bottom: 1px solid var(--line);
+}
+.resource-files a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.15rem 1rem;
+  padding: 0.65rem 0;
+  text-decoration: none;
+}
+.resource-files span {
+  color: var(--ink);
+}
+.resource-files code {
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.resource-files a:hover code {
+  text-decoration-thickness: 2px;
+}
+@media (max-width: 48rem) {
+  .resource-files a {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 .references small {
   display: block;
 }

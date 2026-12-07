@@ -17,13 +17,13 @@ REQUIRED = [
     'interpretive-seo.jsonld','entity-graph.jsonld','datasets.jsonld','llm-policy.json','readme.llm.txt','llm-guidelines.md','dualweb-index.md',
     '.well-known/ai-governance.json','well-known/ai-governance.json','public/.well-known/ai-governance.json','public/well-known/ai-governance.json',
     'doctrine-index.json','governance-fingerprint.json','public/doctrine-index.json','public/governance-fingerprint.json','public/_headers','public/_redirects','_headers','_redirects',
-    'public/llms.txt','public/llms-full.txt','public/humans.txt'
+    'public/llms.txt','public/llms-full.txt','public/humans.txt','version.json','content/edition.json'
 ]
 HUMAN_PAGES = [page_file(route) for route in HUMAN_FILES]
 REQUIRED.extend(HUMAN_PAGES + ['public/' + rel for rel in HUMAN_PAGES])
 JSON_FILES = [
     'links.json','ai-manifest.json','ai-governance.json','interpretation-policy.json','response-legitimacy.json','anti-plausibility.json','output-constraints.json','qlayer.json',
-    'interpretive-seo.jsonld','entity-graph.jsonld','datasets.jsonld','llm-policy.json','doctrine-index.json','governance-fingerprint.json',
+    'interpretive-seo.jsonld','entity-graph.jsonld','datasets.jsonld','llm-policy.json','doctrine-index.json','governance-fingerprint.json','version.json','content/edition.json',
     '.well-known/ai-governance.json','well-known/ai-governance.json','public/.well-known/ai-governance.json','public/well-known/ai-governance.json'
 ]
 
@@ -80,12 +80,21 @@ def main() -> int:
         if version not in txt and version_v not in txt:
             errors.append(f'Version {version} / {version_v} missing from {rel}')
     release_date = read_release_date(version)
+    edition = json.loads(read('content/edition.json'))
+    stamp = json.loads(read('version.json'))
+    for field, expected in (
+        ('conceptVersion', version),
+        ('documentationEdition', edition['edition']),
+        ('editionDate', edition['date']),
+    ):
+        if stamp.get(field) != expected:
+            errors.append(f'version.json {field} must be {expected}')
     for rel, date_line in (
         ('humans.txt', f'Release date: {release_date}'),
         ('CITATION.cff', f'date-released: "{release_date}"'),
     ):
         if date_line not in read(rel).splitlines():
-            errors.append(f'{rel} must declare the edition date {release_date}')
+            errors.append(f'{rel} must declare the concept release date {release_date}')
     for rel in HUMAN_PAGES:
         txt = read(rel)
         if 'interpretive-governance.org' not in txt:

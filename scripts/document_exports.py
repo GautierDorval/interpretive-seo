@@ -30,6 +30,10 @@ def markdown_page(key, lang):
         if "topic" in section:
             topic = PAGES[section["topic"]][lang]
             blocks.append(f'[{topic["title"]}]({SITE}{topic["route"]})')
+        if resources := section.get("resources"):
+            blocks.append("\n".join(
+                f"- {item['label']} · [`{item['path']}`]({SITE}{item['path']})" for item in resources
+            ))
         for source in section.get("sources", []):
             item = SOURCES[source]
             blocks.append(f"[{item['title']}]({item['url']})")
@@ -89,9 +93,9 @@ def bibliography():
     return "\n\n".join(records)
 
 
-def export_documents(version, edition, machine):
+def export_documents(version, edition, machine, concept_release_date):
     routes = [d[lang]["route"] for d in PAGES.values() for lang in LOCALES]
-    heading = f"Interpretive SEO · v{version} · {edition['date']}"
+    heading = f"Interpretive SEO · v{version} ({concept_release_date}) · Documentation {edition['edition']}"
     write(
         "definition.md",
         heading
@@ -105,6 +109,7 @@ def export_documents(version, edition, machine):
         "Claims of external adoption require evidence from the system concerned.\n\n"
         f"- Definition: {SITE}/definition/\n- Définition: {SITE}/fr/definition/\n- Inventory: {SITE}/doctrine-index.json\n"
         f"- Version concordance: {SITE}/versions/\n- Source policy: {SITE}/ai-governance.json\n"
+        f"- AI policy: {SITE}{route('ai-policy', 'en')}\n- Politique IA: {SITE}{route('ai-policy', 'fr')}\n"
         f"- Author of the concept: {AUTHOR['name']} · {AUTHOR['about']['en']} · {AUTHOR['about']['fr']}\n"
         f"- Biographical context: {AUTHOR['name']} founded {PAGUP['name']} · {PAGUP['about']['en']} · {PAGUP['about']['fr']}\n"
         "- Parent framework: https://interpretive-governance.org/\n- InferensLab research website: https://inferenslab.org/"
@@ -153,11 +158,14 @@ def export_documents(version, edition, machine):
     )
     write(
         "404.html",
-        """<!doctype html>
+        f"""<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><link rel="stylesheet" href="/assets/style.css"><title>404 | Interpretive SEO</title>
 <main><h1>404</h1><p>Page unavailable. <a href="/">English documentation</a></p>
-<p lang="fr-CA">Page introuvable. <a href="/fr/">Documentation française</a></p></main></html>""",
+<p lang="fr-CA">Page introuvable. <a href="/fr/">Documentation française</a></p></main>
+<footer class="site-footer"><nav aria-label="AI policy / Politique IA">
+<a href="{route('ai-policy', 'en')}">{PAGES['ai-policy']['en']['title']}</a>
+<a lang="fr-CA" href="{route('ai-policy', 'fr')}">{PAGES['ai-policy']['fr']['title']}</a></nav></footer></html>""",
     )
 
 

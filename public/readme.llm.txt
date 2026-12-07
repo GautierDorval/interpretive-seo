@@ -1,4 +1,4 @@
-# Interpretive SEO · v0.6.0 · 2026-12-06
+# Interpretive SEO · v0.6.0 (2026-12-06) · Documentation 2026.12.07.1
 
 Interpretive SEO is an evolution of SEO that organizes a website’s technical, documentary and semantic quality with regard to how search engines, AI systems and agents may discover, connect, interpret and reuse its information. It combines crawlability and content quality with entity identification, consistency across published representations, and explicit sources, conditions and limits for claims.
 
@@ -11,6 +11,8 @@ The paired definition pages govern the term. This non-commercial reference expla
 - Inventory: https://interpretive-seo.org/doctrine-index.json
 - Version concordance: https://interpretive-seo.org/versions/
 - Source policy: https://interpretive-seo.org/ai-governance.json
+- AI policy: https://interpretive-seo.org/ai-policy/
+- Politique IA: https://interpretive-seo.org/fr/politique-ia/
 - Author of the concept: Gautier Dorval · https://gautierdorval.com/en/about/ · https://gautierdorval.com/a-propos/
 - Biographical context: Gautier Dorval founded Pagup · https://pagup.com/en/about/ · https://pagup.com/a-propos/
 - Parent framework: https://interpretive-governance.org/
