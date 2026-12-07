@@ -1,5 +1,9 @@
 # Changelog — Interpretive SEO (FR: SEO interprétatif)
 
+## Documentation 2026.12.07.2
+
+- The governance profile identifies this site in documentary network edition 0.1.2 and points to the distributed authority map for its definition and edition history. The normative definition retains concept version 0.6.0.
+
 ## Documentation 2026.12.07.1
 
 - Published the site's AI policy in English and Canadian French. Both pages link to the interpretation rules, reading order and public resource inventory. A localized footer link makes the policy accessible throughout the site.
