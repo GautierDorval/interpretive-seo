@@ -600,3 +600,46 @@ label {
     scroll-behavior: auto !important;
   }
 }
+
+.table-scroll, .code-example pre {
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 1.25rem 0 2rem;
+}
+.table-scroll:focus-visible, .code-example pre:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.table-scroll table {
+  width: 100%;
+  min-width: 32rem;
+  border-collapse: collapse;
+  font-size: .94rem;
+  line-height: 1.45;
+}
+.table-scroll caption, .code-example figcaption {
+  text-align: left;
+  font-weight: 650;
+  padding-bottom: .6rem;
+}
+.table-scroll :is(th, td) {
+  text-align: left;
+  padding: .65rem .75rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+  min-width: 8.5rem;
+}
+.table-scroll thead, .code-example pre { background: var(--sand); }
+.code-example pre {
+  margin-top: 0;
+  padding: 1rem;
+  border-left: 3px solid var(--accent);
+  font: .88rem/1.5 ui-monospace, Consolas, monospace;
+}
+.layout article, .code-example { min-width: 0; }
+
+.table-hint { display: none; }
+@media (max-width: 36rem) {
+  .table-hint { display: block; color: var(--muted); font-size: .85rem; margin: 1rem 0 .25rem; }
+  .table-hint + .table-scroll { margin-top: 0; }
+}

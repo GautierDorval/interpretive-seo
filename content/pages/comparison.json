@@ -9,18 +9,65 @@
   ],
   "en": {
     "route": "/seo-geo-aeo/",
-    "title": "SEO, Entity SEO, GEO and AEO",
+    "title": "Comparing five approaches to SEO and generated answers",
     "summary": "The same page can answer several professional questions. Compare approaches by the object changed, the reference used and the outcome actually evaluated.",
     "sections": [
       {
         "heading": "Different questions about the same page",
         "paragraphs": [
-          "Technical SEO can identify a crawl failure. Entity SEO can distinguish a person from the institution that publishes their work. Answer Engine Optimization (AEO) can make a specific answer easier to extract. GEO examines how sources appear in generated results. Interpretive SEO asks whether a claim retains its meaning, attribution and scope when it is reused. These questions can overlap."
+          "Interpretive SEO connects the quality of the received document, its entity descriptions and the correspondence of published representations. External reuse becomes examinable when there is a trace. The approaches below can overlap. Each row names what is measured."
         ],
         "sources": [
           "geo",
           "google"
-        ]
+        ],
+        "table": {
+          "caption": "Five questions about the same source",
+          "headers": [
+            "Approach or work",
+            "Object",
+            "Possible change",
+            "Result evaluated",
+            "Evidence and limit"
+          ],
+          "rows": [
+            [
+              "Technical SEO",
+              "Received document",
+              "Fix a redirect or a canonical link",
+              "Correct destination and readable content",
+              "Save the redirect and body. Indexing needs separate evidence."
+            ],
+            [
+              "Entity SEO",
+              "Entity and role",
+              "Separate author and publisher identifiers",
+              "Consistent identity in text and graph",
+              "Compare by role and edition. Disambiguation alone does not measure ranking."
+            ],
+            [
+              "AEO, illustrative answer task",
+              "A specific question",
+              "Move the answer and exception together",
+              "Completeness of an extracted answer",
+              "Keep the question, extraction conditions and answer. Results depend on the reader."
+            ],
+            [
+              "GEO, Aggarwal et al.",
+              "Visibility of sources in generated answers",
+              "Apply a content intervention tested in GEO-bench",
+              "Visibility in the study’s generative-engine setting",
+              "Use the paper’s benchmark and metric. Transfer to a different engine requires testing."
+            ],
+            [
+              "Interpretive SEO",
+              "Document, entities, projections and observed reuse",
+              "Correct a source and regenerate dependent representations",
+              "Correspondence of the qualified claim and, with a trace, fidelity of one reuse",
+              "Check the source and each output. External reuse and factual truth each need evidence."
+            ]
+          ]
+        }
       },
       {
         "heading": "Compare the units of evaluation",
@@ -44,22 +91,71 @@
         ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Compare technical SEO, entity SEO, AEO, GEO and Interpretive SEO",
+    "metaDescription": "Compare five approaches by the source changed, the unit evaluated and the evidence required to interpret a result."
   },
   "fr": {
     "route": "/fr/seo-geo-aeo/",
-    "title": "SEO, SEO des entités, GEO et AEO",
+    "title": "Comparer cinq approches du SEO et des réponses générées",
     "summary": "Une même page soulève plusieurs questions professionnelles. Comparez les approches selon l’objet modifié, la référence retenue et le résultat effectivement évalué.",
     "sections": [
       {
         "heading": "Plusieurs questions sur une même page",
         "paragraphs": [
-          "Le SEO technique peut repérer une rupture d’exploration. Le SEO des entités peut distinguer une personne de l’institution qui publie ses travaux. L’optimisation pour les moteurs de réponse (AEO) peut faciliter l’extraction d’une réponse ciblée. Le GEO étudie la représentation des sources dans les résultats générés. Le SEO interprétatif examine si une affirmation conserve son sens, son attribution et sa portée lorsqu’elle est reprise. Ces questions peuvent se recouper."
+          "Le SEO interprétatif articule la qualité du document reçu, la description de ses entités et la correspondance des représentations. La réutilisation par un tiers devient examinable lorsqu’une trace existe. Les approches peuvent se recouper. Chaque ligne précise ce qui est mesuré."
         ],
         "sources": [
           "geo",
           "google"
-        ]
+        ],
+        "table": {
+          "caption": "Cinq questions sur une même source",
+          "headers": [
+            "Approche ou travail",
+            "Objet",
+            "Modification possible",
+            "Résultat évalué",
+            "Preuve et limite"
+          ],
+          "rows": [
+            [
+              "SEO technique",
+              "Document reçu",
+              "Corriger une redirection ou une canonique",
+              "Bonne destination et contenu lisible",
+              "Conserver la chaîne et le corps. L’indexation exige sa propre preuve."
+            ],
+            [
+              "SEO des entités",
+              "Entité et rôle",
+              "Distinguer les identifiants de l’auteur et de l’éditeur",
+              "Identité cohérente dans le texte et le graphe",
+              "Comparer le rôle et l’édition. La désambiguïsation seule ne mesure pas le classement."
+            ],
+            [
+              "AEO, exemple de tâche de réponse",
+              "Question précise",
+              "Rapprocher la réponse et l’exception",
+              "Complétude d’une réponse extraite",
+              "Conserver la question, les conditions d’extraction et la réponse. Le résultat dépend du lecteur."
+            ],
+            [
+              "GEO, Aggarwal et coll.",
+              "Visibilité des sources dans des réponses générées",
+              "Appliquer une intervention de contenu étudiée dans GEO-bench",
+              "Visibilité dans le dispositif génératif de l’étude",
+              "Reprendre le banc et la mesure de l’article. Le transfert à un autre moteur exige un essai."
+            ],
+            [
+              "SEO interprétatif",
+              "Document, entités, projections et réutilisation observée",
+              "Corriger la source et régénérer les représentations",
+              "Correspondance de l’affirmation qualifiée et, avec une trace, fidélité d’une reprise",
+              "Vérifier la source et chaque sortie. La réutilisation externe et la vérité factuelle exigent leurs propres preuves."
+            ]
+          ]
+        }
       },
       {
         "heading": "Comparer les unités évaluées",
@@ -83,6 +179,8 @@
         ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Comparer SEO technique, SEO des entités, AEO, GEO et SEO interprétatif",
+    "metaDescription": "Comparer cinq approches selon la source modifiée, l’unité évaluée et la preuve nécessaire pour interpréter un résultat."
   }
 }

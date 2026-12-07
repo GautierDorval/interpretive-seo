@@ -11,7 +11,8 @@
     "primaryDoctrinalSource": "https://gautierdorval.com/",
     "identityAnchor": "https://github.com/GautierDorval/gautierdorval-identity",
     "distributedAuthorityMap": "https://gautierdorval.com/distributed-authority-map.json",
-    "publicResearchLaboratory": "https://inferenslab.org/"
+    "publicResearchLaboratory": "https://inferenslab.org/",
+    "researchContext": "https://inferenslab.org/"
   },
   "sourcePrecedence": [
     {
@@ -59,7 +60,7 @@
     },
     {
       "rank": 6,
-      "scope": "Public research laboratory and published research context.",
+      "scope": "InferensLab research website and study-specific published evidence.",
       "surfaces": [
         "https://inferenslab.org/"
       ]
@@ -102,5 +103,5 @@
   ],
   "inventory": "https://interpretive-seo.org/doctrine-index.json",
   "precedenceScope": "Ranks describe navigation within this corpus. A factual dispute requires the competent source for the claim, date and entity.",
-  "authorityMapScope": "The distributed authority map v2.3.0 assigns public.canonical-definitions to the definitions registry of gautierdorval.com. It has no term-specific allocation for Interpretive SEO. Within this corpus the author maintains the specialized definition. For cross-property attribution, consult the published seo-interpretatif entry in https://gautierdorval.com/concept-registry.json. Changing its destination requires an admitted registry revision. Documenting applications grants no cross-site operational authority."
+  "authorityMapScope": "Gautier Dorval’s concept registry indexes definitions across the sites. Its seo-interpretatif entry points to this author’s bilingual definition. In authority-map edition 2.4.0, public.interpretive-seo-definition-history is the allocation for this definition and its history alone. Check the registryVersion actually served before citing the allocation as effective. Platform behaviour, third-party results and operational decisions retain their own competent sources."
 }

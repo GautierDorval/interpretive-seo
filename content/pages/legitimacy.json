@@ -27,9 +27,20 @@
           "qlayer",
           "runtime"
         ]
+      },
+      {
+        "heading": "Which wording can the evidence support?",
+        "paragraphs": [
+          "A saved request to a file supports a statement about access within the capture’s scope. To state that an answer used the file, look for a trace linking the answer, retrieval and relevant passage. If the publication supplies only requests, report the requests and leave reuse unresolved."
+        ],
+        "sources": [
+          "corpus"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Response legitimacy and evidence of use",
+    "metaDescription": "Distinguish a recorded access from evidence of reuse and decide what the available trace allows an answer to say."
   },
   "fr": {
     "route": "/fr/legitimite-de-reponse/",
@@ -51,8 +62,19 @@
           "qlayer",
           "runtime"
         ]
+      },
+      {
+        "heading": "Quelle formulation la pièce permet-elle ?",
+        "paragraphs": [
+          "Une requête conservée vers un fichier permet de décrire un accès dans le périmètre de la capture. Pour affirmer qu’une réponse l’a utilisé, chercher une trace reliant la réponse, la récupération et le passage pertinent. Si la publication ne fournit que des requêtes, les décrire et laisser la réutilisation indéterminée."
+        ],
+        "sources": [
+          "corpus"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Légitimité de réponse et preuve d’utilisation",
+    "metaDescription": "Distinguer un accès enregistré d’une preuve de réutilisation et déterminer la formulation que permet la trace disponible."
   }
 }

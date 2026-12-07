@@ -207,7 +207,7 @@ def main() -> None:
         "editionDate": generated,
     }
     content = hashlib.sha256()
-    for file in sorted((ROOT / "content").rglob("*.json")):
+    for file in sorted(p for p in (ROOT / "content").rglob("*") if p.suffix in {".json", ".jsonld"}):
         content.update(
             file.relative_to(ROOT).as_posix().encode() + b"\0" + file.read_bytes()
         )

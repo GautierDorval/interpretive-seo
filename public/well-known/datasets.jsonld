@@ -1,9 +1,9 @@
 {
   "@context": "https://schema.org",
-  "@type": "Dataset",
+  "@type": "CreativeWork",
   "@id": "https://interpretive-seo.org/datasets.jsonld#dataset",
-  "name": "Interpretive SEO public governance surfaces",
-  "description": "Machine-readable public governance surfaces for Interpretive SEO, including source precedence, response legitimacy, anti-plausibility, and output constraints.",
+  "name": "Interpretive SEO governance documents",
+  "description": "Collection of six published policies and interpretive controls. The legacy endpoint and identifier remain stable.",
   "url": "https://interpretive-seo.org/datasets.jsonld",
   "creator": {
     "@type": "Person",
@@ -20,37 +20,49 @@
     "anti-plausibility",
     "Q-Layer"
   ],
-  "distribution": [
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "hasPart": [
     {
-      "@type": "DataDownload",
+      "@type": "CreativeWork",
+      "@id": "https://interpretive-seo.org/ai-governance.json",
+      "url": "https://interpretive-seo.org/ai-governance.json",
       "encodingFormat": "application/json",
-      "contentUrl": "https://interpretive-seo.org/ai-governance.json"
+      "name": "Governance policy"
     },
     {
-      "@type": "DataDownload",
+      "@type": "CreativeWork",
+      "@id": "https://interpretive-seo.org/interpretation-policy.json",
+      "url": "https://interpretive-seo.org/interpretation-policy.json",
       "encodingFormat": "application/json",
-      "contentUrl": "https://interpretive-seo.org/interpretation-policy.json"
+      "name": "Interpretation policy"
     },
     {
-      "@type": "DataDownload",
+      "@type": "CreativeWork",
+      "@id": "https://interpretive-seo.org/response-legitimacy.json",
+      "url": "https://interpretive-seo.org/response-legitimacy.json",
       "encodingFormat": "application/json",
-      "contentUrl": "https://interpretive-seo.org/response-legitimacy.json"
+      "name": "Response legitimacy"
     },
     {
-      "@type": "DataDownload",
+      "@type": "CreativeWork",
+      "@id": "https://interpretive-seo.org/anti-plausibility.json",
+      "url": "https://interpretive-seo.org/anti-plausibility.json",
       "encodingFormat": "application/json",
-      "contentUrl": "https://interpretive-seo.org/anti-plausibility.json"
+      "name": "Anti-plausibility"
     },
     {
-      "@type": "DataDownload",
+      "@type": "CreativeWork",
+      "@id": "https://interpretive-seo.org/output-constraints.json",
+      "url": "https://interpretive-seo.org/output-constraints.json",
       "encodingFormat": "application/json",
-      "contentUrl": "https://interpretive-seo.org/output-constraints.json"
+      "name": "Output constraints"
     },
     {
-      "@type": "DataDownload",
+      "@type": "CreativeWork",
+      "@id": "https://interpretive-seo.org/qlayer.json",
+      "url": "https://interpretive-seo.org/qlayer.json",
       "encodingFormat": "application/json",
-      "contentUrl": "https://interpretive-seo.org/qlayer.json"
+      "name": "Q-Layer checks"
     }
-  ],
-  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  ]
 }

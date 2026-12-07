@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "versions": {
+    "0.5.0": {
+      "recipe": "published-0.5",
+      "sha256": {
+        "en": "5abae915e6f66dc430ef8957dcb841a149eada6a3abf2fd807a739619893338e",
+        "fr": "204a7db8aa7552e9a9dc5928525bcf6d60016027e263d30b2d0aacb984baa0d3",
+        "combined": "8b3f24ed8b48eaa544260ae1d47f118906d119d2e3676a4130b1fecf086ace08"
+      }
+    },
+    "0.6.0": {
+      "recipe": "bilingual-definition-v1",
+      "sha256": {
+        "en": "99603d0f8dd76eefbd004a4550b26af917ed976b4a8eb09b408bf944bf05f6d2",
+        "fr": "8691a3c65999170a66d9d240cf204738367f05ab7721c05ab8e20c63dfe5e6c5",
+        "combined": "498e0ec1e9f6187d19fa49ee91dec96b11600e9ec2b1a0e8b59062b431fcdd10"
+      }
+    }
+  }
+}

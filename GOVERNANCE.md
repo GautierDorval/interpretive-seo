@@ -4,12 +4,12 @@ Gautier Dorval maintains this corpus. Its bilingual definition governs the meani
 
 Select the competent source for each claim. Platform documentation covers that platform. A dated inventory establishes what an archive reports about its holdings. Observations support bounded factual conclusions. When human and machine projections conflict, retain the uncertainty, identify the responsible source and correct the affected projections.
 
-The parent [Interpretive Governance reference](https://interpretive-governance.org/) defines its own framework. [InferensLab](https://inferenslab.org/) documents public research. Registered cross-property roles are recorded in the [authority map](https://gautierdorval.com/distributed-authority-map.json). The machine policy points to a [complete resource inventory](https://interpretive-seo.org/doctrine-index.json).
+The parent [Interpretive Governance reference](https://interpretive-governance.org/) defines its own framework. The [InferensLab research website](https://inferenslab.org/) documents its programs, preregistered protocols and published evidence. Registered cross-property roles are recorded in the [authority map](https://gautierdorval.com/distributed-authority-map.json). The machine policy points to a [complete resource inventory](https://interpretive-seo.org/doctrine-index.json).
 
 The [version concordance](https://interpretive-seo.org/versions/) records the December 2026 revision. Source changes, publication and downstream effects require separate evidence.
 
-## Scope of the December 2026 preview
+## Authorship and current allocation
 
-The distributed authority map v2.3.0 assigns `public.canonical-definitions` to the definitions registry of gautierdorval.com. It has no separate allocation for Interpretive SEO. The author maintains the specialized definition within this corpus. Cross-property attribution follows the `seo-interpretatif` entry in the [published concept registry](https://gautierdorval.com/concept-registry.json). As of the December 5 review, that entry pointed to the author’s pages. The proposed registry change must reach production before those pages can take on the editorial-only role across properties. Documenting applications grants no cross-site operational authority.
+The concept registry on gautierdorval.com designates the English and French definition pages on interpretive-seo.org. The author’s site retains its role as the index of definitions. Consult the versioned distributed authority map for the allocation in force. The allocation concerns this author's definition and its history. Platform behaviour, empirical results and operational decisions require their own competent sources.
 
-At the December 5 review, production Pages served the checked-in public tree using `exit 0`. The active zone rule still described the older definition-only scope. A separate governance pull request failed the branch-admission checks. The preview documents a candidate edition. Changes to production and admission decisions require their respective owners.
+The archived [0.5.0 governance record](https://github.com/GautierDorval/interpretive-seo/blob/c0a4d18ed34ea2325cb3b9b638febd659aea387a/GOVERNANCE.md) records the earlier preview and its deployment assumptions. The deployment stamp at /version.json identifies the revision actually served.

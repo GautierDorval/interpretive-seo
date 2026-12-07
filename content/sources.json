@@ -136,13 +136,13 @@
     "fr": "Répartition des rôles entre les sources publiques."
   },
   "lab": {
-    "title": "InferensLab",
+    "title": "InferensLab research website",
     "url": "https://inferenslab.org/",
     "author": "InferensLab",
     "edition": "online",
     "kind": "reference",
-    "en": "Public laboratory and research context.",
-    "fr": "Laboratoire public et contexte de recherche.",
+    "en": "Research website publishing protocols, publications and documented evidence states. Cite the specific study for its results.",
+    "fr": "Site de recherche d’InferensLab qui publie des protocoles, des publications et des états de preuve documentés. Citer l’étude concernée pour ses résultats.",
     "organizationAuthor": true
   },
   "eac-en": {
@@ -277,5 +277,41 @@
     "en": "Accessibility criteria including keyboard use and reflow.",
     "fr": "Critères d’accessibilité, dont le clavier et la redistribution du contenu.",
     "organizationAuthor": true
+  },
+  "v050": {
+    "kind": "history",
+    "title": "Interpretive SEO, deployed source v0.5.0",
+    "url": "https://github.com/GautierDorval/interpretive-seo/tree/c0a4d18ed34ea2325cb3b9b638febd659aea387a",
+    "author": "Gautier Dorval",
+    "edition": "c0a4d18ed34e",
+    "en": "Source of the bilingual definition published on 6 December 2026.",
+    "fr": "Source de la définition bilingue publiée le 6 décembre 2026."
+  },
+  "route-old": {
+    "kind": "history",
+    "title": "Historical redirect document and source tree",
+    "url": "https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.html",
+    "author": "Gautier Dorval",
+    "edition": "e15a569ef00e",
+    "en": "The archived HTML contains an immediate document refresh.",
+    "fr": "Le HTML archivé contient un rafraîchissement immédiat du document."
+  },
+  "sitemap-old": {
+    "kind": "history",
+    "title": "Historical sitemap",
+    "url": "https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/sitemap.xml",
+    "author": "Gautier Dorval",
+    "edition": "e15a569ef00e",
+    "en": "The sitemap lists the extensionless address without the final slash.",
+    "fr": "Le sitemap annonce une adresse sans extension ni barre finale."
+  },
+  "route-fix": {
+    "kind": "history",
+    "title": "Bilingual route correction",
+    "url": "https://github.com/GautierDorval/interpretive-seo/commit/40165f50d4ca1c142b055ede2be90586c5a074f6",
+    "author": "Gautier Dorval",
+    "edition": "40165f50d4ca",
+    "en": "Versioned removal of the shadowing HTML file and generation of localized documents.",
+    "fr": "Retrait versionné du fichier HTML concurrent et génération des documents localisés."
   }
 }
