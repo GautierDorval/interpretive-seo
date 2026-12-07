@@ -1,5 +1,9 @@
 # Changelog — Interpretive SEO (FR: SEO interprétatif)
 
+## Documentation 2026.12.07.1
+
+- Published the site's AI policy in English and Canadian French. Both pages link to the interpretation rules, reading order and public resource inventory. A localized footer link makes the policy accessible throughout the site.
+
 ## v0.6.0 — 2026-12-06
 
 - Distinguish the received document, documentary and semantic quality, correspondence across representations and observed reuse. Clarify source competence, attribution and limits in both languages.

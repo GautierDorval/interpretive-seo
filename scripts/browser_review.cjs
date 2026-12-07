@@ -151,6 +151,29 @@ async function main() {
         assert.equal(new URL(page.url()).pathname, definition.startsWith("/fr/") ? "/definition/" : "/fr/definition/");
       }
       for (const [lang, lookup] of [["en", "/search/"], ["fr", "/fr/recherche/"]]) {
+        const french = lang === "fr";
+        const home = french ? "/fr/" : "/";
+        const policy = french ? "/fr/politique-ia/" : "/ai-policy/";
+        const translation = french ? "/ai-policy/" : "/fr/politique-ia/";
+        const label = french ? "Politique IA" : "AI policy";
+        await page.goto(origin + home);
+        const footerLink = page.locator(".site-footer").getByRole("link", { name: label, exact: true });
+        await footerLink.focus();
+        await page.screenshot({path: path.join(destination, device + "-footer-" + lang + ".png")});
+        await page.keyboard.press("Enter");
+        await page.waitForURL(origin + policy);
+        assert.equal(await page.getByRole("heading", {level: 1}).innerText(), label);
+        const inventory = page.locator('main a[href="/doctrine-index.json"]');
+        await inventory.scrollIntoViewIfNeeded();
+        await page.screenshot({path: path.join(destination, device + "-policy-resources-" + lang + ".png")});
+        await inventory.click();
+        await page.waitForURL(origin + "/doctrine-index.json");
+        const publicIndex = JSON.parse(await page.locator("body").innerText());
+        assert.ok(publicIndex.humanSurfaces.includes(policy));
+        await page.goBack();
+        await page.locator(`#primary-nav a[href="${translation}"]`).click();
+        await page.waitForURL(origin + translation);
+
         const pageRegistry = JSON.parse(fs.readFileSync(path.join(__dirname, "../content/pages/applications.json"), "utf8"));
         await page.goto(origin + pageRegistry[lang].route);
         const code = page.locator(".code-example pre").first();

@@ -6,6 +6,7 @@ import json
 import os
 import re
 import sys
+from datetime import date
 from pathlib import Path
 from document_exports import export_documents, project_graphs, write
 from site_documents import LOCALES, PAGES, render
@@ -141,8 +142,14 @@ def main() -> None:
     version = read_version()
     generated = read_release_date(version)
     edition = json.loads(read_bytes("content/edition.json"))
+    edition_date = date.fromisoformat(edition["date"])
+    edition_number = re.escape(edition_date.strftime("%Y.%m.%d")) + r"\.[1-9]\d*"
+    if edition_date < date.fromisoformat(generated) or not re.fullmatch(edition_number, edition["edition"]):
+        raise ValueError("The documentary edition must match its date and cannot predate the concept release")
     if edition["date"] != generated:
-        raise ValueError("Edition metadata and changelog disagree on the release date")
+        heading = f"## Documentation {edition['edition']}"
+        if heading not in (ROOT / "CHANGELOG.md").read_text(encoding="utf-8").splitlines():
+            raise ValueError("The documentary revision needs its own changelog entry")
 
     def contract(rel: str):
         return json.loads(read_bytes("content/governance/" + rel))
@@ -162,6 +169,7 @@ def main() -> None:
         elif rel != "datasets.jsonld":
             data.update({"doctrineVersion": version, "generatedAt": generated})
         if rel == "ai-governance.json":
+            data["generatedAt"] = edition["date"]
             human_rank = next(row for row in data["sourcePrecedence"] if row["rank"] == 2)
             human_rank["surfaces"] = [SITE + path for path in HUMAN_FILES]
         if rel == "ai-manifest.json":
@@ -195,7 +203,7 @@ def main() -> None:
     export_documents(version, edition, machine)
     inventory = {
         "site": SITE,
-        "generatedAt": generated,
+        "generatedAt": edition["date"],
         "version": version,
         "documentationEdition": edition["edition"],
         "humanSurfaces": HUMAN_FILES,
@@ -204,7 +212,7 @@ def main() -> None:
     stamp = {
         "conceptVersion": version,
         "documentationEdition": edition["edition"],
-        "editionDate": generated,
+        "editionDate": edition["date"],
     }
     content = hashlib.sha256()
     for file in sorted(p for p in (ROOT / "content").rglob("*") if p.suffix in {".json", ".jsonld"}):
@@ -221,7 +229,7 @@ def main() -> None:
         stamp["sourceCommit"] = sha
     write_json("version.json", stamp)
     write_json("doctrine-index.json", inventory)
-    write_json("governance-fingerprint.json", build_fingerprint(version, generated))
+    write_json("governance-fingerprint.json", build_fingerprint(version, edition["date"]))
     sync_mirrors()
 
 

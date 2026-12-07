@@ -113,6 +113,8 @@ def json_html(obj):
 def section_text(section):
     yield section["heading"]
     yield from section["paragraphs"]
+    for resource in section.get("resources", []):
+        yield resource["label"]
     table = section.get("table")
     if table:
         yield table["caption"]
@@ -195,6 +197,12 @@ def paragraphs(section, lang):
         )
     if "topic" in section:
         body += f'<p class="topic-link">{page_link(section["topic"], lang)}</p>'
+    if resources := section.get("resources"):
+        items = "".join(
+            f'<li><a href="{escape(item["path"])}">{escape(item["label"])}</a></li>'
+            for item in resources
+        )
+        body += f"<ul>{items}</ul>"
     return body
 
 
@@ -385,6 +393,6 @@ def render(key, lang, version, edition):
 <script type="application/ld+json">{json_html(graph)}</script></head>
 <body><a class="skip" href="#main">{tr(lang, "Skip to content", "Aller au contenu")}</a>{nav_head(key, lang)}
 <div class="shell">{group_nav(lang, key)}<main id="main" tabindex="-1">{main}</main></div><footer class="site-footer"><div>Gautier Dorval · {tr(lang, "Documentation edition", "Édition documentaire")} {edition}</div>
-<nav aria-label="{tr(lang, "Related references", "Références associées")}">{page_link("context", lang)}{page_link("versions", lang)}<a href="https://interpretive-governance.org/">Interpretive Governance</a>
+<nav aria-label="{tr(lang, "Related references", "Références associées")}">{page_link("ai-policy", lang, current=key == "ai-policy")}{page_link("context", lang)}{page_link("versions", lang)}<a href="https://interpretive-governance.org/">Interpretive Governance</a>
 <a href="https://inferenslab.org/">InferensLab</a><a href="/doctrine-index.json">{tr(lang, "Machine index", "Index machine")}</a></nav></footer></body></html>
 """
