@@ -178,12 +178,47 @@ A dated answer from an AI assistant can show how it restated the definition on t
 
 ## Files for AI systems
 
-Start with the governance entry point. The reading order and interpretation rules explain how to apply the policy. The inventory lists each resource at its canonical address. The governance entry point serves the same document that the inventory lists as ai-governance.json.
+Each path starts at the root of interpretive-seo.org. The governance entry point and its canonical address open the same document. The inventory lists the public pages and files.
 
-- [Governance entry point (JSON)](https://interpretive-seo.org/.well-known/ai-governance.json)
-- [Reading order for AI systems (JSON)](https://interpretive-seo.org/llm-policy.json)
-- [Interpretation rules (JSON)](https://interpretive-seo.org/interpretation-policy.json)
-- [Public resource inventory (JSON)](https://interpretive-seo.org/doctrine-index.json)
+- Governance entry point · [`/.well-known/ai-governance.json`](https://interpretive-seo.org/.well-known/ai-governance.json)
+- Governance policy at its canonical address · [`/ai-governance.json`](https://interpretive-seo.org/ai-governance.json)
+- Inventory of public pages and files · [`/doctrine-index.json`](https://interpretive-seo.org/doctrine-index.json)
+- Site manifest and reference sources · [`/ai-manifest.json`](https://interpretive-seo.org/ai-manifest.json)
+
+## Reading and response rules
+
+The reading order identifies which documents to consult first. The other files explain how to interpret a source, qualify an answer and handle missing evidence.
+
+- Reading order for AI systems · [`/llm-policy.json`](https://interpretive-seo.org/llm-policy.json)
+- Rules for interpreting sources · [`/interpretation-policy.json`](https://interpretive-seo.org/interpretation-policy.json)
+- Conditions for answering · [`/response-legitimacy.json`](https://interpretive-seo.org/response-legitimacy.json)
+- Rules for unsupported claims · [`/anti-plausibility.json`](https://interpretive-seo.org/anti-plausibility.json)
+- Limits on what an answer can claim · [`/output-constraints.json`](https://interpretive-seo.org/output-constraints.json)
+- Q-Layer checks before answering · [`/qlayer.json`](https://interpretive-seo.org/qlayer.json)
+
+## Identity and provenance
+
+Use these files to identify the concept and its author, trace the sources and check which edition you consulted.
+
+- Canonical links and source relationships · [`/links.json`](https://interpretive-seo.org/links.json)
+- Structured definition of Interpretive SEO · [`/interpretive-seo.jsonld`](https://interpretive-seo.org/interpretive-seo.jsonld)
+- Graph of the site, author and related entities · [`/entity-graph.jsonld`](https://interpretive-seo.org/entity-graph.jsonld)
+- Collection of governance documents · [`/datasets.jsonld`](https://interpretive-seo.org/datasets.jsonld)
+- SHA-256 fingerprint of the listed files · [`/governance-fingerprint.json`](https://interpretive-seo.org/governance-fingerprint.json)
+- Documentation edition and published revision · [`/version.json`](https://interpretive-seo.org/version.json)
+
+## Text editions and references
+
+These files provide the definition, reading guides and sources in formats you can read or cite directly.
+
+- Short reading guide · [`/llms.txt`](https://interpretive-seo.org/llms.txt)
+- Full bilingual documentation · [`/llms-full.txt`](https://interpretive-seo.org/llms-full.txt)
+- Guidance on reading and attribution · [`/llm-guidelines.md`](https://interpretive-seo.org/llm-guidelines.md)
+- Introduction to the reference · [`/readme.llm.txt`](https://interpretive-seo.org/readme.llm.txt)
+- Index of human pages and machine resources · [`/dualweb-index.md`](https://interpretive-seo.org/dualweb-index.md)
+- Bilingual definition in Markdown · [`/definition.md`](https://interpretive-seo.org/definition.md)
+- Site credits and publication information · [`/humans.txt`](https://interpretive-seo.org/humans.txt)
+- Bibliography in BibTeX format · [`/references.bib`](https://interpretive-seo.org/references.bib)
 
 # Politique IA
 
@@ -215,12 +250,47 @@ Une réponse datée d’un assistant d’IA permet de voir comment il a reformul
 
 ## Consulter les fichiers de gouvernance
 
-Commencez par le point d’entrée de gouvernance. L’ordre de lecture et les règles d’interprétation précisent comment appliquer la politique. L’inventaire donne l’adresse canonique de chaque ressource. Le point d’entrée donne accès au document que l’inventaire nomme ai-governance.json.
+Chaque chemin part de la racine d’interpretive-seo.org. Le point d’entrée de gouvernance et son adresse canonique ouvrent le même document. L’inventaire répertorie les pages et les fichiers publics.
 
-- [Point d’entrée de gouvernance (JSON)](https://interpretive-seo.org/.well-known/ai-governance.json)
-- [Ordre de lecture pour les systèmes d’IA (JSON)](https://interpretive-seo.org/llm-policy.json)
-- [Règles d’interprétation (JSON)](https://interpretive-seo.org/interpretation-policy.json)
-- [Inventaire des ressources publiques (JSON)](https://interpretive-seo.org/doctrine-index.json)
+- Point d’entrée de gouvernance · [`/.well-known/ai-governance.json`](https://interpretive-seo.org/.well-known/ai-governance.json)
+- Adresse canonique de la politique de gouvernance · [`/ai-governance.json`](https://interpretive-seo.org/ai-governance.json)
+- Inventaire des pages et fichiers publics · [`/doctrine-index.json`](https://interpretive-seo.org/doctrine-index.json)
+- Manifeste du site et sources de référence · [`/ai-manifest.json`](https://interpretive-seo.org/ai-manifest.json)
+
+## Règles de lecture et de réponse
+
+L’ordre de lecture indique quels documents consulter en premier. Les autres fichiers précisent comment interpréter une source, nuancer une réponse et signaler une preuve manquante.
+
+- Ordre de lecture pour les systèmes d’IA · [`/llm-policy.json`](https://interpretive-seo.org/llm-policy.json)
+- Règles d’interprétation des sources · [`/interpretation-policy.json`](https://interpretive-seo.org/interpretation-policy.json)
+- Conditions de légitimité d’une réponse · [`/response-legitimacy.json`](https://interpretive-seo.org/response-legitimacy.json)
+- Règles applicables aux affirmations sans preuve · [`/anti-plausibility.json`](https://interpretive-seo.org/anti-plausibility.json)
+- Limites des affirmations permises dans une réponse · [`/output-constraints.json`](https://interpretive-seo.org/output-constraints.json)
+- Vérifications Q-Layer avant de répondre · [`/qlayer.json`](https://interpretive-seo.org/qlayer.json)
+
+## Identité et provenance
+
+Ces fichiers permettent d’identifier le concept et son auteur, de retrouver les sources et de vérifier l’édition consultée.
+
+- Liens canoniques et relations entre les sources · [`/links.json`](https://interpretive-seo.org/links.json)
+- Définition structurée du SEO interprétatif · [`/interpretive-seo.jsonld`](https://interpretive-seo.org/interpretive-seo.jsonld)
+- Graphe du site, de l’auteur et des entités associées · [`/entity-graph.jsonld`](https://interpretive-seo.org/entity-graph.jsonld)
+- Collection des documents de gouvernance · [`/datasets.jsonld`](https://interpretive-seo.org/datasets.jsonld)
+- Empreinte SHA-256 des fichiers indiqués · [`/governance-fingerprint.json`](https://interpretive-seo.org/governance-fingerprint.json)
+- Édition documentaire et révision publiée · [`/version.json`](https://interpretive-seo.org/version.json)
+
+## Versions texte et références
+
+Ces fichiers donnent accès à la définition, aux guides de lecture et aux sources dans des formats que vous pouvez lire ou citer directement.
+
+- Guide de lecture abrégé · [`/llms.txt`](https://interpretive-seo.org/llms.txt)
+- Documentation bilingue intégrale · [`/llms-full.txt`](https://interpretive-seo.org/llms-full.txt)
+- Consignes de lecture et d’attribution · [`/llm-guidelines.md`](https://interpretive-seo.org/llm-guidelines.md)
+- Présentation du site de référence · [`/readme.llm.txt`](https://interpretive-seo.org/readme.llm.txt)
+- Index des pages et des ressources machine · [`/dualweb-index.md`](https://interpretive-seo.org/dualweb-index.md)
+- Définition bilingue en Markdown · [`/definition.md`](https://interpretive-seo.org/definition.md)
+- Crédits du site et renseignements de publication · [`/humans.txt`](https://interpretive-seo.org/humans.txt)
+- Bibliographie au format BibTeX · [`/references.bib`](https://interpretive-seo.org/references.bib)
 
 # Applications and evaluation
 

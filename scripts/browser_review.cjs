@@ -54,7 +54,9 @@ async function main() {
       executablePath:
         process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined,
     });
-    const paths = JSON.parse(fs.readFileSync(path.join(root, "doctrine-index.json"), "utf8")).humanSurfaces;
+    const publicInventory = JSON.parse(fs.readFileSync(path.join(root, "doctrine-index.json"), "utf8"));
+    const paths = publicInventory.humanSurfaces;
+    const filePaths = ["/.well-known/ai-governance.json", ...publicInventory.machineSurfaces].sort();
     for (const [device, width, height] of [
       ["mobile", 390, 844],
       ["desktop", 1440, 1000],
@@ -163,13 +165,26 @@ async function main() {
         await page.keyboard.press("Enter");
         await page.waitForURL(origin + policy);
         assert.equal(await page.getByRole("heading", {level: 1}).innerText(), label);
+        const fileLinks = page.locator("main .resource-files a");
+        assert.deepEqual((await fileLinks.locator("code:visible").allInnerTexts()).sort(), filePaths);
+        for (const link of await fileLinks.all()) {
+          assert.equal(await link.locator("code").innerText(), await link.getAttribute("href"));
+        }
         const inventory = page.locator('main a[href="/doctrine-index.json"]');
-        await inventory.scrollIntoViewIfNeeded();
+        await inventory.evaluate(el => el.closest("section").scrollIntoView({block: "start"}));
         await page.screenshot({path: path.join(destination, device + "-policy-resources-" + lang + ".png")});
         await inventory.click();
         await page.waitForURL(origin + "/doctrine-index.json");
         const publicIndex = JSON.parse(await page.locator("body").innerText());
         assert.ok(publicIndex.humanSurfaces.includes(policy));
+        await page.goBack();
+        const qlayer = page.locator('main a[href="/qlayer.json"]');
+        await qlayer.evaluate(el => el.closest("section").scrollIntoView({block: "start"}));
+        await page.screenshot({path: path.join(destination, device + "-policy-rules-" + lang + ".png")});
+        await qlayer.focus();
+        await page.keyboard.press("Enter");
+        await page.waitForURL(origin + "/qlayer.json");
+        assert.ok(JSON.parse(await page.locator("body").innerText()).checks.includes("provenance"));
         await page.goBack();
         await page.locator(`#primary-nav a[href="${translation}"]`).click();
         await page.waitForURL(origin + translation);
@@ -195,6 +210,8 @@ async function main() {
         }
         await page.goto(origin + lookup);
         const field = page.locator("#query");
+        await field.fill("/qlayer.json");
+        assert.equal(await page.locator(`#results li:visible a[href="${policy}"]`).count(), 1);
         await field.fill(lang === "fr" ? "admissibilité" : "eligibility");
         const matching = await page.locator("#results li:visible h2").allTextContents();
         assert.ok(matching.length > 0);
@@ -256,6 +273,7 @@ async function main() {
             "localized author and founder biographies",
             "keyboard path from both home footers to the AI policy and its translation",
             "AI policy link to the machine inventory and localized search result",
+            "visible root-relative path for every file in both AI policy directories",
             "narrow/no JavaScript",
           ],
         },

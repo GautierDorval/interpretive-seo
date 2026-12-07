@@ -32,7 +32,7 @@ def markdown_page(key, lang):
             blocks.append(f'[{topic["title"]}]({SITE}{topic["route"]})')
         if resources := section.get("resources"):
             blocks.append("\n".join(
-                f"- [{item['label']}]({SITE}{item['path']})" for item in resources
+                f"- {item['label']} · [`{item['path']}`]({SITE}{item['path']})" for item in resources
             ))
         for source in section.get("sources", []):
             item = SOURCES[source]

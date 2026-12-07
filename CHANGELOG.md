@@ -4,6 +4,7 @@
 
 - Published the site's AI policy in English and Canadian French. Both pages link to the interpretation rules, reading order and public resource inventory. A localized footer link makes the policy accessible throughout the site.
 - Added both pages to the governance document and its inventory. Their generation date and the governance fingerprint reflect the documentary update. Citation exports identify the concept release date separately from the documentation edition.
+- Both policy pages display the governance entry point and the canonical paths of every file in the public inventory. Each path links directly to its file.
 
 ## v0.6.0 — 2026-12-06
 

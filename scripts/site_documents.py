@@ -22,10 +22,24 @@ GROUPS = (
     "applications",
     "references",
 )
+
+
+def read_page(file):
+    doc = json.loads(file.read_text(encoding="utf-8"))
+    for lang in LOCALES:
+        for section in doc[lang]["sections"]:
+            if group := section.get("resourceGroup"):
+                section["resources"] = [
+                    {"path": path, "label": labels[lang]}
+                    for path, labels in doc["resourceGroups"][group].items()
+                ]
+    return doc
+
+
 PAGES = {
     doc["id"]: doc
     for file in sorted((ROOT / "content/pages").glob("*.json"))
-    if (doc := json.loads(file.read_text(encoding="utf-8")))
+    if (doc := read_page(file))
 }
 SOURCES = json.loads((ROOT / "content/sources.json").read_text(encoding="utf-8"))
 IDENTITY = json.loads((ROOT / "content/governance/links.json").read_text(encoding="utf-8"))
@@ -115,6 +129,7 @@ def section_text(section):
     yield from section["paragraphs"]
     for resource in section.get("resources", []):
         yield resource["label"]
+        yield resource["path"]
     table = section.get("table")
     if table:
         yield table["caption"]
@@ -199,10 +214,11 @@ def paragraphs(section, lang):
         body += f'<p class="topic-link">{page_link(section["topic"], lang)}</p>'
     if resources := section.get("resources"):
         items = "".join(
-            f'<li><a href="{escape(item["path"])}">{escape(item["label"])}</a></li>'
+            f'<li><a href="{escape(item["path"])}"><span>{escape(item["label"])}</span>'
+            f'<code>{escape(item["path"])}</code></a></li>'
             for item in resources
         )
-        body += f"<ul>{items}</ul>"
+        body += f'<ul class="resource-files">{items}</ul>'
     return body
 
 

@@ -8,7 +8,7 @@ Change `VERSION` and add a dated changelog entry when the definition or its excl
 
 ## Versioned normative content
 
-Sections can link to local machine documents through `resources`. Each item provides a root-relative `path` and a localized `label` for the HTML page and Markdown export.
+Sections can link to local machine documents through `resources`. Each item provides a root-relative `path` and a localized `label`. For a bilingual directory, declare each path once in the document’s `resourceGroups` with its English and French labels, then select the group with `resourceGroup` in each translation. HTML and Markdown show the literal path and use it as the link destination. The AI policy’s directory is checked against the published inventory.
 
 The concept ledger is `content/normative-history.json`. For 0.5.0, `scripts/normative_history.py` reads the summary and the ordered paragraph arrays of the five definition sections from the published source `c0a4d18ed34ea2325cb3b9b638febd659aea387a`. For later editions, each language contributes its summary and the ordered paragraphs of the sections marked `formulation`, `objects` and `scope`. Links, headings, illustrations, tables, metadata and navigation fall outside these hashes. Changes to their wording can receive a documentary revision in the form YYYY.MM.DD.N.
 

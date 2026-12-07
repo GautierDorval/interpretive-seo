@@ -7,6 +7,112 @@
     "legitimacy",
     "constraints"
   ],
+  "resourceGroups": {
+    "discovery": {
+      "/.well-known/ai-governance.json": {
+        "en": "Governance entry point",
+        "fr": "Point d’entrée de gouvernance"
+      },
+      "/ai-governance.json": {
+        "en": "Governance policy at its canonical address",
+        "fr": "Adresse canonique de la politique de gouvernance"
+      },
+      "/doctrine-index.json": {
+        "en": "Inventory of public pages and files",
+        "fr": "Inventaire des pages et fichiers publics"
+      },
+      "/ai-manifest.json": {
+        "en": "Site manifest and reference sources",
+        "fr": "Manifeste du site et sources de référence"
+      }
+    },
+    "rules": {
+      "/llm-policy.json": {
+        "en": "Reading order for AI systems",
+        "fr": "Ordre de lecture pour les systèmes d’IA"
+      },
+      "/interpretation-policy.json": {
+        "en": "Rules for interpreting sources",
+        "fr": "Règles d’interprétation des sources"
+      },
+      "/response-legitimacy.json": {
+        "en": "Conditions for answering",
+        "fr": "Conditions de légitimité d’une réponse"
+      },
+      "/anti-plausibility.json": {
+        "en": "Rules for unsupported claims",
+        "fr": "Règles applicables aux affirmations sans preuve"
+      },
+      "/output-constraints.json": {
+        "en": "Limits on what an answer can claim",
+        "fr": "Limites des affirmations permises dans une réponse"
+      },
+      "/qlayer.json": {
+        "en": "Q-Layer checks before answering",
+        "fr": "Vérifications Q-Layer avant de répondre"
+      }
+    },
+    "provenance": {
+      "/links.json": {
+        "en": "Canonical links and source relationships",
+        "fr": "Liens canoniques et relations entre les sources"
+      },
+      "/interpretive-seo.jsonld": {
+        "en": "Structured definition of Interpretive SEO",
+        "fr": "Définition structurée du SEO interprétatif"
+      },
+      "/entity-graph.jsonld": {
+        "en": "Graph of the site, author and related entities",
+        "fr": "Graphe du site, de l’auteur et des entités associées"
+      },
+      "/datasets.jsonld": {
+        "en": "Collection of governance documents",
+        "fr": "Collection des documents de gouvernance"
+      },
+      "/governance-fingerprint.json": {
+        "en": "SHA-256 fingerprint of the listed files",
+        "fr": "Empreinte SHA-256 des fichiers indiqués"
+      },
+      "/version.json": {
+        "en": "Documentation edition and published revision",
+        "fr": "Édition documentaire et révision publiée"
+      }
+    },
+    "reading": {
+      "/llms.txt": {
+        "en": "Short reading guide",
+        "fr": "Guide de lecture abrégé"
+      },
+      "/llms-full.txt": {
+        "en": "Full bilingual documentation",
+        "fr": "Documentation bilingue intégrale"
+      },
+      "/llm-guidelines.md": {
+        "en": "Guidance on reading and attribution",
+        "fr": "Consignes de lecture et d’attribution"
+      },
+      "/readme.llm.txt": {
+        "en": "Introduction to the reference",
+        "fr": "Présentation du site de référence"
+      },
+      "/dualweb-index.md": {
+        "en": "Index of human pages and machine resources",
+        "fr": "Index des pages et des ressources machine"
+      },
+      "/definition.md": {
+        "en": "Bilingual definition in Markdown",
+        "fr": "Définition bilingue en Markdown"
+      },
+      "/humans.txt": {
+        "en": "Site credits and publication information",
+        "fr": "Crédits du site et renseignements de publication"
+      },
+      "/references.bib": {
+        "en": "Bibliography in BibTeX format",
+        "fr": "Bibliographie au format BibTeX"
+      }
+    }
+  },
   "en": {
     "route": "/ai-policy/",
     "title": "AI policy",
@@ -38,26 +144,30 @@
       {
         "heading": "Files for AI systems",
         "paragraphs": [
-          "Start with the governance entry point. The reading order and interpretation rules explain how to apply the policy. The inventory lists each resource at its canonical address. The governance entry point serves the same document that the inventory lists as ai-governance.json."
+          "Each path starts at the root of interpretive-seo.org. The governance entry point and its canonical address open the same document. The inventory lists the public pages and files."
         ],
-        "resources": [
-          {
-            "path": "/.well-known/ai-governance.json",
-            "label": "Governance entry point (JSON)"
-          },
-          {
-            "path": "/llm-policy.json",
-            "label": "Reading order for AI systems (JSON)"
-          },
-          {
-            "path": "/interpretation-policy.json",
-            "label": "Interpretation rules (JSON)"
-          },
-          {
-            "path": "/doctrine-index.json",
-            "label": "Public resource inventory (JSON)"
-          }
-        ]
+        "resourceGroup": "discovery"
+      },
+      {
+        "heading": "Reading and response rules",
+        "paragraphs": [
+          "The reading order identifies which documents to consult first. The other files explain how to interpret a source, qualify an answer and handle missing evidence."
+        ],
+        "resourceGroup": "rules"
+      },
+      {
+        "heading": "Identity and provenance",
+        "paragraphs": [
+          "Use these files to identify the concept and its author, trace the sources and check which edition you consulted."
+        ],
+        "resourceGroup": "provenance"
+      },
+      {
+        "heading": "Text editions and references",
+        "paragraphs": [
+          "These files provide the definition, reading guides and sources in formats you can read or cite directly."
+        ],
+        "resourceGroup": "reading"
       }
     ],
     "modified": "2026-12-07",
@@ -95,26 +205,30 @@
       {
         "heading": "Consulter les fichiers de gouvernance",
         "paragraphs": [
-          "Commencez par le point d’entrée de gouvernance. L’ordre de lecture et les règles d’interprétation précisent comment appliquer la politique. L’inventaire donne l’adresse canonique de chaque ressource. Le point d’entrée donne accès au document que l’inventaire nomme ai-governance.json."
+          "Chaque chemin part de la racine d’interpretive-seo.org. Le point d’entrée de gouvernance et son adresse canonique ouvrent le même document. L’inventaire répertorie les pages et les fichiers publics."
         ],
-        "resources": [
-          {
-            "path": "/.well-known/ai-governance.json",
-            "label": "Point d’entrée de gouvernance (JSON)"
-          },
-          {
-            "path": "/llm-policy.json",
-            "label": "Ordre de lecture pour les systèmes d’IA (JSON)"
-          },
-          {
-            "path": "/interpretation-policy.json",
-            "label": "Règles d’interprétation (JSON)"
-          },
-          {
-            "path": "/doctrine-index.json",
-            "label": "Inventaire des ressources publiques (JSON)"
-          }
-        ]
+        "resourceGroup": "discovery"
+      },
+      {
+        "heading": "Règles de lecture et de réponse",
+        "paragraphs": [
+          "L’ordre de lecture indique quels documents consulter en premier. Les autres fichiers précisent comment interpréter une source, nuancer une réponse et signaler une preuve manquante."
+        ],
+        "resourceGroup": "rules"
+      },
+      {
+        "heading": "Identité et provenance",
+        "paragraphs": [
+          "Ces fichiers permettent d’identifier le concept et son auteur, de retrouver les sources et de vérifier l’édition consultée."
+        ],
+        "resourceGroup": "provenance"
+      },
+      {
+        "heading": "Versions texte et références",
+        "paragraphs": [
+          "Ces fichiers donnent accès à la définition, aux guides de lecture et aux sources dans des formats que vous pouvez lire ou citer directement."
+        ],
+        "resourceGroup": "reading"
       }
     ],
     "modified": "2026-12-07",
