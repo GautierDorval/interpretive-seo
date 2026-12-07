@@ -29,9 +29,22 @@
         "paragraphs": [
           "When an author corrects an attribution, date the correction and connect it to the earlier edition. Update both the page and the structured record so readers can reconstruct what changed."
         ]
+      },
+      {
+        "heading": "Which entity carries the condition?",
+        "paragraphs": [
+          "Write down the subject, role and object of the sentence. A person can author a publication and found a company. A brand may label a product whose offer is issued by a particular seller. A research website can publish a protocol without becoming the institution conducting every study it lists.",
+          "Resolve an ambiguous attribution with an identifier, an edition and the responsible source. For a territorial or dated offer, attach the exception to the offer that carries it. If it appears only in a footer, a shortened copy may silently extend the claim.",
+          "Check the visible sentence and the structured record from the same edition. Read the relationship in both directions. If the page identifies a founder and the projection credits the company as author, correct the role at its source and rebuild the dependent records."
+        ],
+        "sources": [
+          "map"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Entity identity and claim conditions | Interpretive SEO",
+    "metaDescription": "Identify who authored, published or offered what, and keep time, territory and exclusions attached to the right entity."
   },
   "fr": {
     "route": "/fr/contenus-et-entites/",
@@ -55,8 +68,21 @@
         "paragraphs": [
           "Lorsqu’un auteur corrige une attribution, datez cette correction et reliez-la à l’édition antérieure. Mettez à jour la page et les données structurées pour que le lecteur puisse retrouver ce qui a changé."
         ]
+      },
+      {
+        "heading": "À quelle entité s’applique la condition ?",
+        "paragraphs": [
+          "Relever le sujet, le rôle et l’objet de la phrase. Une personne peut signer une publication et fonder une société. Une marque peut désigner un produit dont l’offre émane d’un vendeur précis. Un site de recherche peut publier un protocole sans devenir l’établissement responsable de chaque étude citée.",
+          "Pour lever une ambiguïté d’attribution, associer un identifiant, une édition et une source compétente. Rattacher les limites de territoire et de validité à l’offre concernée. Une réserve reléguée au pied de page peut disparaître d’une reprise courte et élargir la portée du propos.",
+          "Comparer la phrase visible et la fiche structurée de la même édition. Relire la relation dans les deux sens. Si la page nomme un fondateur et que la projection attribue l’ouvrage à sa société, corriger le rôle à la source puis régénérer les fiches dépendantes."
+        ],
+        "sources": [
+          "map"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Identité des entités et conditions des affirmations",
+    "metaDescription": "Identifier qui signe, publie ou propose quoi, puis rattacher les dates, le territoire et les exclusions à l’entité concernée."
   }
 }

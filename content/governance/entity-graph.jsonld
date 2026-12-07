@@ -6,9 +6,6 @@
       "@id": "https://interpretive-seo.org/#website",
       "url": "https://interpretive-seo.org/",
       "name": "Interpretive SEO",
-      "about": {
-        "@id": "https://interpretive-seo.org/#term"
-      },
       "mentions": [
         {
           "@id": "https://interpretive-governance.org/#website"
@@ -25,16 +22,6 @@
       ]
     },
     {
-      "@type": "DefinedTerm",
-      "@id": "https://interpretive-seo.org/#term",
-      "name": "Interpretive SEO",
-      "alternateName": [
-        "SEO interprétatif",
-        "SEO interpretatif"
-      ],
-      "inDefinedTermSet": "https://interpretive-governance.org/"
-    },
-    {
       "@type": "CreativeWork",
       "@id": "https://interpretive-governance.org/#website",
       "name": "Interpretive Governance",
@@ -42,11 +29,11 @@
       "description": "Parent interpretive standard referenced by Interpretive SEO."
     },
     {
-      "@type": "CreativeWork",
+      "@type": "WebSite",
       "@id": "https://inferenslab.org/#website",
       "name": "InferensLab",
       "url": "https://inferenslab.org/",
-      "description": "Website of InferensLab, a public research laboratory (bounded research programs, preregistered protocols, evidence states), related to the Interpretive SEO doctrinal network. It grants no accreditation and does not override the term definition."
+      "description": "InferensLab research website. It publishes research protocols and documented evidence states within the scope of each study."
     },
     {
       "@type": "CreativeWork",

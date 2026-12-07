@@ -1,5 +1,11 @@
 # Changelog — Interpretive SEO (FR: SEO interprétatif)
 
+## v0.6.0 — 2026-12-06
+
+- Distinguish the received document, documentary and semantic quality, correspondence across representations and observed reuse. Clarify source competence, attribution and limits in both languages.
+- Record versioned normative fingerprints, distinguish documentary editions and expand the paired guides with worked cases and their evidence.
+- Align page metadata, term identity, the research-site description, policy documents and language alternates.
+
 ## v0.5.0 — 2026-12-06
 
 - Machine contracts identify InferensLab as a public research laboratory. Current SSA-E + A2 and Q-Layer links point to the immutable v1.4.0 source. The role and edition field names replace their older institutional and v1.2.0 labels.

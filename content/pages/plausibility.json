@@ -23,9 +23,20 @@
         "paragraphs": [
           "Name the missing evidence. Several people repeating an attribution without identifying its source does not establish who first used the term. Keep that uncertainty visible in summaries and exports."
         ]
+      },
+      {
+        "heading": "How do you document an unverified affiliation?",
+        "paragraphs": [
+          "When a website publishes a protocol, cite the protocol and its named author. If no competent source establishes university affiliation or funding, record that those questions remain open. An apparently plausible institutional label adds a new claim requiring its own source."
+        ],
+        "sources": [
+          "lab"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "How to handle plausible claims with missing evidence",
+    "metaDescription": "Use a research affiliation example to distinguish a supported statement, a qualified claim and an unanswered question."
   },
   "fr": {
     "route": "/fr/anti-plausibilite/",
@@ -43,8 +54,19 @@
         "paragraphs": [
           "Nommez la pièce manquante. Une attribution reprise par plusieurs personnes sans source identifiable laisse ouverte la question de l’origine du terme. Conservez cette incertitude dans les résumés et les exports."
         ]
+      },
+      {
+        "heading": "Comment documenter une affiliation non vérifiée ?",
+        "paragraphs": [
+          "Lorsqu’un site publie un protocole, citer ce protocole et son auteur déclaré. Si aucune source compétente n’établit une affiliation universitaire ou un financement, consigner que ces questions restent ouvertes. Une étiquette institutionnelle plausible ajoute une affirmation qui exige sa propre source."
+        ],
+        "sources": [
+          "lab"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Traiter les affirmations plausibles sans pièce suffisante",
+    "metaDescription": "À partir d’un exemple d’affiliation, distinguer l’énoncé étayé, l’affirmation conditionnelle et la question ouverte."
   }
 }

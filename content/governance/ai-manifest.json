@@ -42,17 +42,19 @@
     "authorName": "Gautier Dorval",
     "authorUrl": "https://gautierdorval.com/",
     "canonicalIdentityRepo": "https://github.com/GautierDorval/gautierdorval-identity",
-    "publicResearchLaboratory": "https://inferenslab.org/"
+    "publicResearchLaboratory": "https://inferenslab.org/",
+    "researchContext": "https://inferenslab.org/"
   },
   "normativeSeparation": {
     "notPortfolioSurface": true,
     "notCommercialSurface": true,
     "multisiteConflictResolution": "https://gautierdorval.com/distributed-authority-map.json",
-    "authorityMapScope": "The distributed authority map v2.3.0 assigns public.canonical-definitions to the definitions registry of gautierdorval.com. It has no term-specific allocation for Interpretive SEO. Within this corpus the author maintains the specialized definition. For cross-property attribution, consult the published seo-interpretatif entry in https://gautierdorval.com/concept-registry.json. Changing its destination requires an admitted registry revision. Documenting applications grants no cross-site operational authority."
+    "authorityMapScope": "Gautier Dorval’s concept registry indexes definitions across the sites. Its seo-interpretatif entry points to this author’s bilingual definition. In authority-map edition 2.4.0, public.interpretive-seo-definition-history is the allocation for this definition and its history alone. Check the registryVersion actually served before citing the allocation as effective. Platform behaviour, third-party results and operational decisions retain their own competent sources."
   },
   "machineReferences": {
     "jsonldDefinedTerm": "https://interpretive-seo.org/interpretive-seo.jsonld",
     "entityGraph": "https://interpretive-seo.org/entity-graph.jsonld",
-    "datasetDeclaration": "https://interpretive-seo.org/datasets.jsonld"
+    "datasetDeclaration": "https://interpretive-seo.org/datasets.jsonld",
+    "documentCollection": "https://interpretive-seo.org/datasets.jsonld"
   }
 }

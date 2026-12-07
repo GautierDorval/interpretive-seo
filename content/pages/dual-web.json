@@ -36,9 +36,23 @@
         "sources": [
           "corpus"
         ]
+      },
+      {
+        "heading": "When does another representation earn its place?",
+        "paragraphs": [
+          "Start with the HTML. A heading, a dated paragraph and a link to a named source already give a machine a readable document. Add a projection when you can name its reader, its task and who maintains its relationship to the source.",
+          "For an application that compares eligibility across editions, publish a structured record derived from the same fields as the visible example. Compare the entity, territory, period and exception. Equal byte hashes establish identical files. Two different formats can express the same conditions while having different hashes.",
+          "When the records disagree, retain both received editions, identify the field owner and correct that source. Regenerate and compare each representation. The resulting receipt establishes what the publisher served. Demonstrating reuse by a third party still requires a separate observation."
+        ],
+        "sources": [
+          "study",
+          "corpus"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Dual Web and documentary correspondence",
+    "metaDescription": "Compare HTML with complementary representations, trace field ownership and resolve a disagreement between editions."
   },
   "fr": {
     "route": "/fr/dual-web/",
@@ -69,8 +83,22 @@
         "sources": [
           "corpus"
         ]
+      },
+      {
+        "heading": "À quel besoin répond une représentation complémentaire ?",
+        "paragraphs": [
+          "Commencer par le HTML. Un titre, un paragraphe daté et un lien vers une source nommée donnent déjà un document lisible par une machine. Ajouter une projection lorsqu’on peut en nommer le lecteur, la tâche et le responsable de la correspondance avec la source.",
+          "Pour un outil qui compare l’admissibilité entre éditions, produire une fiche à partir des mêmes champs que l’exemple visible. Vérifier l’entité, le territoire, la période et l’exception. Des empreintes identiques attestent des octets identiques. Deux formats peuvent exprimer les mêmes conditions avec des empreintes différentes.",
+          "En cas d’écart, conserver les éditions reçues, identifier le responsable du champ et corriger la source. Régénérer et confronter chaque représentation. Le reçu établit ce que l’éditeur a servi. Une réutilisation par un tiers exige sa propre observation."
+        ],
+        "sources": [
+          "study",
+          "corpus"
+        ]
       }
     ],
-    "modified": "2026-12-06"
+    "modified": "2026-12-06",
+    "seoTitle": "Dual Web et correspondance documentaire",
+    "metaDescription": "Comparer le HTML et ses représentations complémentaires, retrouver le responsable d’un champ et résoudre un désaccord entre éditions."
   }
 }

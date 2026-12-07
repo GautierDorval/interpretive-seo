@@ -1,4 +1,4 @@
-# Dual Web index · v0.5.0
+# Dual Web index · v0.6.0
 
 ## Published pages
 - https://interpretive-seo.org/applications/

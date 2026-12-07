@@ -8,7 +8,7 @@ Web: https://interpretive-seo.org/
 Name (EN): Interpretive SEO
 Name (FR): SEO interprétatif
 Status: term definition and public application documentation
-Version: 0.5.0
+Version: 0.6.0
 Release date: 2026-12-06
 
 /* AUTHOR AND PROVENANCE */
@@ -21,7 +21,7 @@ Canonical identity (repo): https://github.com/GautierDorval/gautierdorval-identi
 
 /* DOCTRINAL NETWORK */
 Parent framework: https://interpretive-governance.org/
-Related public research laboratory: https://inferenslab.org/
+InferensLab research website: https://inferenslab.org/
 Primary doctrinal source: https://gautierdorval.com/
 Multisite authority arbitration: https://gautierdorval.com/distributed-authority-map.json
 
