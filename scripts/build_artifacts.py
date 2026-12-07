@@ -200,7 +200,7 @@ def main() -> None:
             "version.json",
         ]
     )
-    export_documents(version, edition, machine)
+    export_documents(version, edition, machine, concept_release_date=generated)
     inventory = {
         "site": SITE,
         "generatedAt": edition["date"],

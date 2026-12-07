@@ -254,6 +254,8 @@ async function main() {
             "three component links to canonical sections",
             "mobile contents, keyboard search shortcut, results and no matches",
             "localized author and founder biographies",
+            "keyboard path from both home footers to the AI policy and its translation",
+            "AI policy link to the machine inventory and localized search result",
             "narrow/no JavaScript",
           ],
         },

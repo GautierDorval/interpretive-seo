@@ -25,7 +25,8 @@
           "This site documents what Gautier Dorval means by Interpretive SEO and how his definition has changed. For a claim about a search engine, consult its documentation or a dated observation of its behaviour. To report a research finding, cite the study and state what it examined.",
           "For example, the author’s biography establishes that he founded Pagup. To attribute a particular practice to Pagup, cite a source that documents the organization’s use of that practice."
         ],
-        "topic": "precedence"
+        "topic": "precedence",
+        "biography": true
       },
       {
         "heading": "When evidence is missing",
@@ -37,7 +38,7 @@
       {
         "heading": "Files for AI systems",
         "paragraphs": [
-          "Start with the governance entry point. The reading order and interpretation rules explain how to apply the policy. The inventory lists the public documents and their machine-readable versions."
+          "Start with the governance entry point. The reading order and interpretation rules explain how to apply the policy. The inventory lists each resource at its canonical address. The governance entry point serves the same document that the inventory lists as ai-governance.json."
         ],
         "resources": [
           {
@@ -71,7 +72,7 @@
       {
         "heading": "Citer la définition de Gautier Dorval",
         "paragraphs": [
-          "Consultez la définition dans la langue que vous citez. Nommez son auteur, Gautier Dorval, donnez le lien vers la page et précisez l’édition consultée. Réservez les guillemets à ses mots exacts. Si vous reformulez la définition, indiquez qu’il s’agit de votre résumé."
+          "Consultez la définition dans la langue que vous citez. Nommez son auteur, Gautier Dorval, donnez le lien vers la page et précisez l’édition consultée. Réservez les guillemets à ses mots exacts. Si vous reformulez la définition, précisez que vous employez vos propres mots."
         ],
         "topic": "definition"
       },
@@ -81,7 +82,8 @@
           "Ce site documente le sens que Gautier Dorval donne au SEO interprétatif et l’évolution de sa définition. Pour décrire le fonctionnement d’un moteur de recherche, consultez sa documentation ou une observation datée de son comportement. Pour rapporter un résultat de recherche, citez l’étude et précisez ce qu’elle a examiné.",
           "Par exemple, la biographie de l’auteur établit qu’il a fondé Pagup. Pour attribuer une pratique particulière à Pagup, citez une source qui documente son utilisation par l’entreprise."
         ],
-        "topic": "precedence"
+        "topic": "precedence",
+        "biography": true
       },
       {
         "heading": "Signaler ce qui reste incertain",
@@ -93,7 +95,7 @@
       {
         "heading": "Consulter les fichiers de gouvernance",
         "paragraphs": [
-          "Le point d’entrée de gouvernance indique où commencer. L’ordre de lecture et les règles d’interprétation précisent comment appliquer la politique. L’inventaire recense les documents publics et leurs versions lisibles par les machines."
+          "Commencez par le point d’entrée de gouvernance. L’ordre de lecture et les règles d’interprétation précisent comment appliquer la politique. L’inventaire donne l’adresse canonique de chaque ressource. Le point d’entrée donne accès au document que l’inventaire nomme ai-governance.json."
         ],
         "resources": [
           {

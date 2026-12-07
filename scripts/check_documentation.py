@@ -137,6 +137,8 @@ def verify_docs():
                              "/interpretation-policy.json", "/doctrine-index.json"}
                 if not contracts <= page.main_links:
                     raise ValueError(f"Missing AI policy resources in the body of {path}")
+                if not {profile["about"][lang] for profile in (AUTHOR, PAGUP)} <= page.main_links:
+                    raise ValueError(f"Missing biographical sources for the Pagup example at {path}")
             if (page.lang, page.h1, page.canonical, page.alternates, page.refresh) != (code, 1, [SITE+path], translations, False):
                 raise ValueError(f"Language, title, canonical, alternate or refresh mismatch on {path}")
             if page.title != loc["seoTitle"] or page.title in titles or loc["metaDescription"] in descriptions:

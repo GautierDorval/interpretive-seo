@@ -93,9 +93,9 @@ def bibliography():
     return "\n\n".join(records)
 
 
-def export_documents(version, edition, machine):
+def export_documents(version, edition, machine, concept_release_date):
     routes = [d[lang]["route"] for d in PAGES.values() for lang in LOCALES]
-    heading = f"Interpretive SEO · v{version} · Documentation {edition['edition']}"
+    heading = f"Interpretive SEO · v{version} ({concept_release_date}) · Documentation {edition['edition']}"
     write(
         "definition.md",
         heading
