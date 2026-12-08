@@ -113,6 +113,10 @@ def attribution(lang):
     return tr(lang, f"By {author}, founder of {organization}", f"Par {author}, fondateur de {organization}")
 
 
+def source_title(source, lang):
+    return source.get("titles", {}).get(lang, source["title"])
+
+
 def anchor(text):
     plain = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "-", plain.lower()).strip("-")
@@ -203,7 +207,7 @@ def paragraphs(section, lang):
     refs = [profile_link(profile, lang) for profile in (AUTHOR, PAGUP)] if section.get("biography") else []
     for key in section.get("sources", []):
         ref = SOURCES[key]
-        refs.append(f'<a href="{escape(ref["url"])}">{escape(ref["title"])}</a>')
+        refs.append(f'<a href="{escape(ref["url"])}">{escape(source_title(ref, lang))}</a>')
     if refs:
         body += (
             f'<p class="citations"><strong>{tr(lang, "Sources", "Sources")}</strong> '
@@ -247,7 +251,7 @@ def bibliography(lang):
             if src["kind"] != kind or key == "eac-" + tr(lang, "fr", "en"):
                 continue
             parts.append(
-                f'<li><a href="{escape(src["url"])}">{escape(src["title"])}</a><small>'
+                f'<li><a href="{escape(src["url"])}">{escape(source_title(src, lang))}</a><small>'
                 f"{escape(src['author'])} · {escape(src['edition'])}</small><p>{escape(src[lang])}</p></li>"
             )
         parts.append("</ul></section>")
@@ -303,6 +307,11 @@ def home(lang, version):
         + '<ul>' + "".join(parts) + '</ul></section>'
         + f'<section class="reading"><h2>{tr(lang, "Sources and authorship", "Sources et attribution")}</h2><ul>'
         + "".join(f"<li>{link}</li>" for link in resources) + "</ul></section>"
+        + "".join(
+            f'<section class="reading"><h2 id="{anchor(item["heading"])}">{escape(item["heading"])}</h2>'
+            f'{paragraphs(item, lang)}</section>'
+            for item in PAGES["home"][lang]["sections"]
+        )
     )
 
 

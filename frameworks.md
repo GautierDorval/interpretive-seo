@@ -5,7 +5,7 @@ This file lists contextual and doctrinally related surfaces.
 ## Parent standard
 - Interpretive Governance: https://interpretive-governance.org/
 
-## Public research laboratory
+## InferensLab research website
 
 InferensLab publishes research programs and observations. [InferensLab](https://inferenslab.org/)
 

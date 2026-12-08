@@ -11,8 +11,18 @@
     "route": "/",
     "title": "Interpretive SEO",
     "summary": "Definition of Interpretive SEO by Gautier Dorval. Read the reference wording and explore how SEO foundations, Dual Web and Interpretive Governance fit together.",
-    "sections": [],
-    "modified": "2026-12-06",
+    "sections": [
+      {
+        "heading": "Read the application report",
+        "paragraphs": [
+          "How can a reader check the document they received, the role assigned to an entity and the conditions retained in an answer? Gautier Dorval’s bilingual report examines these questions through documented sources and cases."
+        ],
+        "sources": [
+          "interpretive-seo-report"
+        ]
+      }
+    ],
+    "modified": "2026-12-07",
     "seoTitle": "Interpretive SEO | Definition by Gautier Dorval",
     "metaDescription": "Read Gautier Dorval’s definition and see how SEO foundations, Dual Web and Interpretive Governance work together."
   },
@@ -20,8 +30,18 @@
     "route": "/fr/",
     "title": "Le SEO interprétatif",
     "summary": "Définition du SEO interprétatif par Gautier Dorval. Retrouvez le texte de référence et le rôle des fondations du SEO, du Dual Web et de la gouvernance interprétative.",
-    "sections": [],
-    "modified": "2026-12-06",
+    "sections": [
+      {
+        "heading": "Lire le rapport d’application",
+        "paragraphs": [
+          "Comment vérifier le document reçu, le rôle attribué à une entité et les conditions reprises dans une réponse ? Le rapport bilingue de Gautier Dorval examine ces questions à partir des sources et de cas documentés."
+        ],
+        "sources": [
+          "interpretive-seo-report"
+        ]
+      }
+    ],
+    "modified": "2026-12-07",
     "seoTitle": "SEO interprétatif | Définition de Gautier Dorval",
     "metaDescription": "Lire la définition de Gautier Dorval et comprendre l’articulation des fondations du SEO, du Dual Web et de la gouvernance interprétative."
   }

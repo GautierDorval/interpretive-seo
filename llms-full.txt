@@ -1,4 +1,4 @@
-# Interpretive SEO · v0.6.0 (2026-12-06) · Documentation 2026.12.07.2
+# Interpretive SEO · v0.6.0 (2026-12-06) · Documentation 2026.12.07.3
 
 Interpretive SEO is an evolution of SEO that organizes a website’s technical, documentary and semantic quality with regard to how search engines, AI systems and agents may discover, connect, interpret and reuse its information. It combines crawlability and content quality with entity identification, consistency across published representations, and explicit sources, conditions and limits for claims.
 
@@ -75,6 +75,8 @@ An author can declare a rule. A site operator can execute a check on its own out
 
 [Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md)
 
+[Interpretive SEO: Source quality, Dual Web and interpretive governance](https://doi.org/10.5281/zenodo.24950980)
+
 ## Scope and limits
 
 The author’s definition covers source design, maintenance and the examination of reuse. Technical SEO, entity SEO, AEO and GEO may examine some of the same objects. Their questions, interventions and evidence depend on the work cited.
@@ -139,6 +141,8 @@ L’auteur peut déclarer une règle. L’exploitant peut contrôler ses propres
 [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
 [Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md)
+
+[SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative](https://doi.org/10.5281/zenodo.24950980)
 
 ## Périmètre et limites
 
@@ -300,9 +304,11 @@ Work through three cases. Follow the document a reader receives, resolve the att
 
 At source e15a569, definition.html contained an immediate HTML refresh to /definition/. The historical sitemap announced /definition without the slash. A reader that received the short HTML could miss the definition. A December 5 reading was reported later. Its raw transaction is unavailable here, so its redirect handling and any intermediary cache remain undetermined.
 
-Commit 40165f5 removed the competing HTML file. On December 6, with source c0a4d18 deployed, both /definition and /definition.html returned a 301 to /definition/. The final 200 body contained the English definition. The project kept the final response in its December 6 audit file at 22:03 UTC. That HTTP capture is unpublished. Its SHA-256 was 11c01ebd68f4d306e36af26ba0ec36761fdeaa3d75fe96059031d7136e40ecb0.
+Commit 40165f5 removed the competing HTML file. On December 6, with source c0a4d18 deployed, both /definition and /definition.html returned a 301 to /definition/. The final 200 body contained the English definition. The project kept the final response in its December 6 audit file at 22:03 UTC. The report’s source archive publishes the transaction record and a copy of the final HTML with two analytics tags removed. The raw response has SHA-256 11c01ebd68f4d306e36af26ba0ec36761fdeaa3d75fe96059031d7136e40ecb0. The published copy has SHA-256 9ebbd194e4132636d132cf4e86748b17887e6700dc92c418a535f59ef6ff64bc.
 
 To repeat the check, preserve each response and Location before following it, then compare the final body and language. The historical source and the December 6 HTTP transaction answer two different questions. Neither establishes how an external answer changed.
+
+The report preserves the evidence for case A and distinguishes the dated account from the archived HTTP transaction.
 
 [Historical redirect document and source tree](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.html)
 
@@ -312,21 +318,29 @@ To repeat the check, preserve each response and Location before following it, th
 
 [Interpretive SEO, deployed source v0.5.0](https://github.com/GautierDorval/interpretive-seo/tree/c0a4d18ed34ea2325cb3b9b638febd659aea387a)
 
+[Interpretive SEO: Source quality, Dual Web and interpretive governance](https://doi.org/10.5281/zenodo.24950980)
+
 ## Case B. Who publishes the research?
 
 In 0.5.0 the entity graph called InferensLab a “public research laboratory”. The adjective can describe access to material or suggest a public institution. The evidence at issue is the wording in the publisher’s documents. No third-party answer is attached to this case.
 
 The current description is “InferensLab research website”. The website publishes protocols and documented evidence states. Attribute an individual result to its identified study. Compare the visible wording, the site entity and the link registry. Inferring funding, university affiliation, accreditation or commercial status would require independent evidence for each claim.
 
+Case B in the report compares the role assigned in two documents from the same publishing environment.
+
 [Interpretive SEO, deployed source v0.5.0](https://github.com/GautierDorval/interpretive-seo/tree/c0a4d18ed34ea2325cb3b9b638febd659aea387a)
 
 [InferensLab research website](https://inferenslab.org/)
+
+[Interpretive SEO: Source quality, Dual Web and interpretive governance](https://doi.org/10.5281/zenodo.24950980)
 
 ## Constructed example. Eligibility for a B2B service
 
 This invented example uses example.org and illustrates a fictional inspection service. A supplier serves only Québec during June 2026, after written site approval. In the draft, the structured record said Canada and omitted the expiry. The corrected representations below retain the narrower territory, both dates and the manual condition.
 
 Compare the service identifier and the three conditions in both excerpts. The prose condition belongs in the offer description because an approval decision is not a territory or a date. A separate registry would duplicate all four fields in this example. The comparison shows what the publisher expresses. It cannot demonstrate availability, eligibility of a real buyer or extraction by an outside engine.
+
+The constructed example in the report follows the same territorial, temporal and human approval conditions across two representations.
 
 Visible HTML, fictional supplier
 
@@ -361,6 +375,8 @@ Corresponding JSON-LD, inert code example
 }
 ```
 
+[Interpretive SEO: Source quality, Dual Web and interpretive governance](https://doi.org/10.5281/zenodo.24950980)
+
 ## Record one question per measure
 
 Document access with a dated request. Indexing requires evidence from the relevant index. A visibility measure specifies a set of queries and a sampling window. To examine fidelity, compare individual claims with the source edition. Publish each measure’s denominator and the questions its evidence leaves open.
@@ -377,9 +393,11 @@ Trois cas pour suivre le document reçu, préciser l’attribution d’un site d
 
 Au commit e15a569, definition.html contenait un rafraîchissement HTML immédiat vers /definition/. Le sitemap historique annonçait /definition sans barre finale. Un lecteur recevant le document court pouvait manquer la définition. Une lecture du 5 décembre a été rapportée après coup. La transaction brute manque au dossier. Le traitement de la redirection et l’intervention éventuelle d’un cache restent indéterminés.
 
-Le commit 40165f5 a retiré le fichier HTML concurrent. Le 6 décembre, avec la source c0a4d18 déployée, /definition et /definition.html répondaient par une 301 vers /definition/. Le corps final en 200 contenait la définition anglaise. Le dossier de recette du projet conserve cette réponse reçue le 6 décembre à 22 h 03 UTC. Cette capture HTTP est inédite. Son empreinte SHA-256 est 11c01ebd68f4d306e36af26ba0ec36761fdeaa3d75fe96059031d7136e40ecb0.
+Le commit 40165f5 a retiré le fichier HTML concurrent. Le 6 décembre, avec la source c0a4d18 déployée, /definition et /definition.html répondaient par une 301 vers /definition/. Le corps final en 200 contenait la définition anglaise. Le dossier de recette du projet conserve cette réponse reçue le 6 décembre à 22 h 03 UTC. L’archive de sources du rapport publie le relevé des transactions et une copie du HTML final dont deux balises de mesure d’audience ont été retirées. L’empreinte SHA-256 de la réponse brute est 11c01ebd68f4d306e36af26ba0ec36761fdeaa3d75fe96059031d7136e40ecb0. Celle de la copie publiée est 9ebbd194e4132636d132cf4e86748b17887e6700dc92c418a535f59ef6ff64bc.
 
 Pour répéter le contrôle, conserver chaque réponse et son en-tête Location avant de suivre la redirection, puis comparer le corps final et sa langue. Le fichier historique et la transaction du 6 décembre répondent à deux questions différentes. Aucun des deux ne mesure une évolution des réponses d’IA.
+
+Le rapport conserve les pièces du cas A et distingue le témoignage daté de la transaction HTTP archivée.
 
 [Historical redirect document and source tree](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.html)
 
@@ -389,21 +407,29 @@ Pour répéter le contrôle, conserver chaque réponse et son en-tête Location 
 
 [Interpretive SEO, deployed source v0.5.0](https://github.com/GautierDorval/interpretive-seo/tree/c0a4d18ed34ea2325cb3b9b638febd659aea387a)
 
+[SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative](https://doi.org/10.5281/zenodo.24950980)
+
 ## Cas B. Qui publie la recherche ?
 
 En 0.5.0, le graphe d’entités qualifiait InferensLab de « public research laboratory ». L’adjectif peut qualifier l’accès à des documents ou évoquer un établissement du secteur public. La pièce examinée est la formulation de l’éditeur. Aucune réponse tierce n’est jointe au cas.
 
 La formulation retenue est « site de recherche d’InferensLab ». Le site publie des protocoles et des états de preuve documentés. Un résultat appartient à l’étude identifiée. Comparer le texte visible, l’entité du site et le registre de liens. Un financement, une affiliation universitaire, une accréditation ou un statut commercial exigeraient chacun une pièce distincte.
 
+Le cas B du rapport rapproche les attributions publiées dans deux documents du même environnement éditorial.
+
 [Interpretive SEO, deployed source v0.5.0](https://github.com/GautierDorval/interpretive-seo/tree/c0a4d18ed34ea2325cb3b9b638febd659aea387a)
 
 [InferensLab research website](https://inferenslab.org/)
+
+[SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative](https://doi.org/10.5281/zenodo.24950980)
 
 ## Exemple construit. Admissibilité à un service B2B
 
 Ce cas fictif utilise example.org pour illustrer un service d’inspection. Le fournisseur intervient uniquement au Québec en juin 2026, après approbation écrite du site. Le brouillon structuré indiquait le Canada et omettait l’échéance. Les extraits corrigés conservent le territoire plus précis, les deux dates et la condition manuelle.
 
 Comparer l’identifiant du service et les trois conditions dans les deux extraits. La condition d’approbation figure dans la description de l’offre parce qu’une décision humaine ne représente ni une région ni une date. Une fiche complémentaire dupliquerait ici les quatre champs. La comparaison établit ce que l’éditeur exprime. Elle ne démontre ni une disponibilité réelle, ni l’admissibilité d’un acheteur, ni l’extraction par un moteur tiers.
+
+L’exemple construit du rapport suit les mêmes conditions de territoire, de temps et de décision humaine dans deux représentations.
 
 HTML visible du fournisseur fictif
 
@@ -437,6 +463,8 @@ JSON-LD correspondant, extrait de code inerte
   "description": "L’approbation écrite du site est requise."
 }
 ```
+
+[SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative](https://doi.org/10.5281/zenodo.24950980)
 
 ## Associer une question à chaque mesure
 
@@ -918,9 +946,21 @@ L’exploitant peut déclarer que sa page de recherche est exclue du sitemap ou 
 
 Definition of Interpretive SEO by Gautier Dorval. Read the reference wording and explore how SEO foundations, Dual Web and Interpretive Governance fit together.
 
+## Read the application report
+
+How can a reader check the document they received, the role assigned to an entity and the conditions retained in an answer? Gautier Dorval’s bilingual report examines these questions through documented sources and cases.
+
+[Interpretive SEO: Source quality, Dual Web and interpretive governance](https://doi.org/10.5281/zenodo.24950980)
+
 # Le SEO interprétatif
 
 Définition du SEO interprétatif par Gautier Dorval. Retrouvez le texte de référence et le rôle des fondations du SEO, du Dual Web et de la gouvernance interprétative.
+
+## Lire le rapport d’application
+
+Comment vérifier le document reçu, le rôle attribué à une entité et les conditions reprises dans une réponse ? Le rapport bilingue de Gautier Dorval examine ces questions à partir des sources et de cas documentés.
+
+[SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative](https://doi.org/10.5281/zenodo.24950980)
 
 # Response legitimacy
 
@@ -976,6 +1016,8 @@ Dual Web Reference covers gautierdorval.com, pagup.com and better-robots.com in 
 
 Both editions report partial coverage. M1 includes automated requests and user-initiated fetches. M2’s selection is automated only, with four dates unavailable. For /llms.txt, each edition retains six HTTP accesses. An access, a successful HTTP response, bot attribution, reading and use in an answer require different evidence. These selections establish neither a growth rate nor adoption.
 
+The bilingual report recalculates the two populations separately and documents the resources and dates observed in each edition.
+
 Published observation windows, UTC
 
 | Edition and window | Selected requests | Distinct site/path resources | Source and limitation |
@@ -986,6 +1028,8 @@ Published observation windows, UTC
 [Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744)
 
 [Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684)
+
+[Interpretive SEO: Source quality, Dual Web and interpretive governance](https://doi.org/10.5281/zenodo.24950980)
 
 ## Twelve archived answer files and one distinct case
 
@@ -1017,6 +1061,8 @@ Dual Web Reference couvre gautierdorval.com, pagup.com et better-robots.com, tro
 
 Les deux éditions déclarent une couverture partielle. M1 inclut des requêtes automatisées et des récupérations déclenchées par un utilisateur. M2 retient uniquement des accès automatisés et quatre dates y sont indisponibles. Chaque édition retient six accès HTTP à /llms.txt. Un accès, une réponse réussie, l’attribution d’un robot, la lecture et l’utilisation dans une réponse exigent des preuves distinctes. Ces sélections ne permettent d’établir ni croissance ni adoption.
 
+Le rapport bilingue recalcule séparément les deux populations et documente les ressources et les dates observées dans chaque édition.
+
 Fenêtres publiées en UTC
 
 | Édition et période | Requêtes retenues | Couples site/chemin | Source et limite |
@@ -1027,6 +1073,8 @@ Fenêtres publiées en UTC
 [Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744)
 
 [Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684)
+
+[SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative](https://doi.org/10.5281/zenodo.24950980)
 
 ## Douze fichiers de réponses et un cas distinct
 
@@ -1200,7 +1248,7 @@ Choose the source for the question. An edition records what its author published
 
 For the term, cite the author’s dated definition. For the treatment of a directive, cite the platform’s documentation. For an empirical count, cite the edition of the corpus and name its table, unit and inclusion rule. A work defining a method and a dataset recording its measurements serve different purposes.
 
-The Dual Web study and its observation corpus have separate edition DOIs. The monograph and the SSA-E reference each identify a different work. None of those identifiers designates a standalone publication of this term.
+The Dual Web study and its observation corpus have separate edition DOIs. The monograph and the SSA-E reference each identify a different work.
 
 [Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684)
 
@@ -1209,6 +1257,12 @@ The Dual Web study and its observation corpus have separate edition DOIs. The mo
 [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
 [SSA-E + A2 + Dual Web doctrine: doctrinal foundations and bounded governance modules](https://doi.org/10.5281/zenodo.24789241)
+
+## Interpretive SEO report
+
+The dated definition establishes the meaning of the term. Gautier Dorval’s report 1.0.0, published in French and English on 7 December 2026, applies it to documented cases. Cite the edition DOI for the method, cases and corpus reanalysis.
+
+[Interpretive SEO: Source quality, Dual Web and interpretive governance](https://doi.org/10.5281/zenodo.24950980)
 
 - [Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md) · Gautier Dorval · e15a569 · Prior wording and scope.
 
@@ -1272,6 +1326,8 @@ The Dual Web study and its observation corpus have separate edition DOIs. The mo
 
 - [Bilingual route correction](https://github.com/GautierDorval/interpretive-seo/commit/40165f50d4ca1c142b055ede2be90586c5a074f6) · Gautier Dorval · 40165f50d4ca · Versioned removal of the shadowing HTML file and generation of localized documents.
 
+- [Interpretive SEO: Source quality, Dual Web and interpretive governance](https://doi.org/10.5281/zenodo.24950980) · Gautier Dorval · 1.0.0 · 2026-12-07 · Bilingual report with documented cases, a reanalysis of M1 and M2 observations and a constructed example.
+
 # Références et éditions
 
 Choisissez la source selon la question. Une édition fixe ce que son auteur a publié, une observation archivée étaye un constat circonscrit et une documentation technique décrit le fonctionnement d’une plateforme.
@@ -1280,7 +1336,7 @@ Choisissez la source selon la question. Une édition fixe ce que son auteur a pu
 
 Pour le terme, citer la définition datée de l’auteur. Pour le traitement d’une directive, citer la documentation de la plateforme. Pour un effectif, citer l’édition du corpus avec son tableau, son unité et sa règle d’inclusion. Une étude qui définit une méthode et un jeu de données qui consigne ses mesures n’ont pas le même usage.
 
-L’étude Dual Web et son corpus d’observations ont des DOI d’édition distincts. La monographie et le référentiel SSA-E renvoient chacun à une autre œuvre. Aucun de ces identifiants ne désigne une publication autonome de ce terme.
+L’étude Dual Web et son corpus d’observations ont des DOI d’édition distincts. La monographie et le référentiel SSA-E renvoient chacun à une autre œuvre.
 
 [Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684)
 
@@ -1289,6 +1345,12 @@ L’étude Dual Web et son corpus d’observations ont des DOI d’édition dist
 [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
 [SSA-E + A2 + Dual Web doctrine: doctrinal foundations and bounded governance modules](https://doi.org/10.5281/zenodo.24789241)
+
+## Rapport sur le SEO interprétatif
+
+La définition datée fixe le sens du terme. Le rapport 1.0.0 de Gautier Dorval, publié le 7 décembre 2026 en français et en anglais, en développe l’application à des cas documentés. Citez son DOI d’édition pour la méthode, les cas et la relecture du corpus.
+
+[SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative](https://doi.org/10.5281/zenodo.24950980)
 
 - [Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md) · Gautier Dorval · e15a569 · Formulation et portée antérieures.
 
@@ -1351,6 +1413,8 @@ L’étude Dual Web et son corpus d’observations ont des DOI d’édition dist
 - [Historical sitemap](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/sitemap.xml) · Gautier Dorval · e15a569ef00e · Le sitemap annonce une adresse sans extension ni barre finale.
 
 - [Bilingual route correction](https://github.com/GautierDorval/interpretive-seo/commit/40165f50d4ca1c142b055ede2be90586c5a074f6) · Gautier Dorval · 40165f50d4ca · Retrait versionné du fichier HTML concurrent et génération des documents localisés.
+
+- [SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative](https://doi.org/10.5281/zenodo.24950980) · Gautier Dorval · 1.0.0 · 2026-12-07 · Rapport bilingue. Cas documentés, relecture des observations M1 et M2 et exemple construit.
 
 # Search the documentation
 
@@ -1482,6 +1546,12 @@ Cite the version, language, URL and exact source revision when available. A docu
 
 [Interpretive SEO, deployed source v0.5.0](https://github.com/GautierDorval/interpretive-seo/tree/c0a4d18ed34ea2325cb3b9b638febd659aea387a)
 
+## Publication of report 1.0.0
+
+Documentary edition 2026.12.07.2 adds the report published on 7 December, its citations, links from the cases and the current description of the InferensLab research website. The definition retains its 0.6.0 wording. The report examines documents preserved in edition 2026.12.07.1.
+
+[Interpretive SEO: Source quality, Dual Web and interpretive governance](https://doi.org/10.5281/zenodo.24950980)
+
 # Historique de la définition et concordance
 
 Suivre la formulation des sources antérieures jusqu’aux éditions 0.5.0 et 0.6.0. La concordance précise le périmètre de la définition, le statut des applications et les pièces nécessaires pour citer une révision.
@@ -1527,3 +1597,9 @@ La définition 0.5.0 articulait les fondations du SEO, le Dual Web et la gouvern
 Pour citer, indiquer la version, la langue, l’URL et la révision source exacte si elle est connue. Une correction de navigation, de métadonnées ou d’exemple peut changer l’édition documentaire sans modifier la formulation normative. Le registre consigne une empreinte par langue et une empreinte commune.
 
 [Interpretive SEO, deployed source v0.5.0](https://github.com/GautierDorval/interpretive-seo/tree/c0a4d18ed34ea2325cb3b9b638febd659aea387a)
+
+## Diffusion du rapport 1.0.0
+
+L’édition documentaire 2026.12.07.2 ajoute la référence du rapport publié le 7 décembre, ses citations, les renvois depuis les cas et la désignation du site de recherche InferensLab. La formulation de la définition demeure celle de la version 0.6.0. Le rapport étudie les documents conservés dans l’édition 2026.12.07.1.
+
+[SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative](https://doi.org/10.5281/zenodo.24950980)

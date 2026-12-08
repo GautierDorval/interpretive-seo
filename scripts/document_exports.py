@@ -2,7 +2,7 @@
 
 from xml.etree import ElementTree as ET
 
-from site_documents import AUTHOR, PAGUP, LOCALES, PAGES, ROOT, SITE, SOURCES, TERM_ALIAS, TERM_ID, alternates, route
+from site_documents import AUTHOR, PAGUP, LOCALES, PAGES, ROOT, SITE, SOURCES, TERM_ALIAS, TERM_ID, alternates, route, source_title
 
 
 def write(relative, content):
@@ -36,10 +36,10 @@ def markdown_page(key, lang):
             ))
         for source in section.get("sources", []):
             item = SOURCES[source]
-            blocks.append(f"[{item['title']}]({item['url']})")
+            blocks.append(f"[{source_title(item, lang)}]({item['url']})")
     if key == "references":
         for source in SOURCES.values():
-            blocks.append(f"- [{source['title']}]({source['url']}) · {source['author']} · {source['edition']} · {source[lang]}")
+            blocks.append(f"- [{source_title(source, lang)}]({source['url']}) · {source['author']} · {source['edition']} · {source[lang]}")
     if key == "search":
         blocks.extend(f"- [{doc[lang]['title']}]({SITE}{doc[lang]['route']})" for doc in PAGES.values())
     return "\n\n".join(blocks)

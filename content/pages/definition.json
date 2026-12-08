@@ -84,7 +84,8 @@
         ],
         "sources": [
           "monograph",
-          "previous"
+          "previous",
+          "interpretive-seo-report"
         ]
       },
       {
@@ -97,7 +98,7 @@
         ]
       }
     ],
-    "modified": "2026-12-06",
+    "modified": "2026-12-07",
     "seoTitle": "Interpretive SEO definition, scope and limits",
     "metaDescription": "Four objects of examination, from the document received to observed reuse. Read the author’s wording and the limits of each claim."
   },
@@ -178,7 +179,8 @@
         ],
         "sources": [
           "monograph",
-          "previous"
+          "previous",
+          "interpretive-seo-report"
         ]
       },
       {
@@ -191,7 +193,7 @@
         ]
       }
     ],
-    "modified": "2026-12-06",
+    "modified": "2026-12-07",
     "seoTitle": "Définition, périmètre et limites du SEO interprétatif",
     "metaDescription": "Du document reçu à la réutilisation observée, lire la formulation d’auteur et les limites associées aux quatre objets d’examen."
   }
