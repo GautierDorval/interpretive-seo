@@ -33,6 +33,15 @@
         "sources": [
           "interpretive-seo-report"
         ]
+      },
+      {
+        "heading": "Evidence admission",
+        "paragraphs": [
+          "Discovery of a document, its admission into an answer and its evidential weight are separate questions. This first-party study examines when repeated accounts might be counted as independent confirmations."
+        ],
+        "sources": [
+          "evidence-admission-preprint"
+        ]
       }
     ],
     "modified": "2026-12-07",
@@ -64,6 +73,15 @@
         ],
         "sources": [
           "interpretive-seo-report"
+        ]
+      },
+      {
+        "heading": "L’admission des preuves",
+        "paragraphs": [
+          "La découvrabilité d’un document, son admission dans une réponse et son poids probatoire correspondent à des questions différentes. Cette étude de première partie examine les conditions dans lesquelles plusieurs reprises pourraient être comptées comme des confirmations indépendantes."
+        ],
+        "sources": [
+          "evidence-admission-preprint"
         ]
       }
     ],

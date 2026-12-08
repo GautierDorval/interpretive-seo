@@ -30,11 +30,13 @@
       {
         "heading": "External Authority Control",
         "paragraphs": [
-          "External Authority Control (EAC) concerns the authority relevant to an external claim. Use the author’s specialized definition when interpreting the term. The monograph also uses EAC in a different French context for Ensemble Audit Convergent. Identify the expansion and source when discussing either object."
+          "External Authority Control (EAC) concerns the authority relevant to an external claim. Use the author’s specialized definition when interpreting the term. The monograph also uses EAC in a different French context for Ensemble Audit Convergent. Identify the expansion and source when discussing either object.",
+          "Before treating confirmations as independent, trace the documents to their authors and any shared origin. Gautier Dorval’s preprint examines this question in his own publishing ecosystem."
         ],
         "sources": [
           "eac-en",
-          "monograph"
+          "monograph",
+          "evidence-admission-preprint"
         ]
       },
       {
@@ -78,11 +80,13 @@
       {
         "heading": "External Authority Control",
         "paragraphs": [
-          "External Authority Control (EAC) concerne l’autorité pertinente pour une affirmation externe. Sa définition spécialisée précise le terme. Dans un autre contexte, la monographie utilise aussi EAC pour l’Ensemble Audit Convergent. Indiquez le développement du sigle et la source lorsqu’il peut y avoir ambiguïté."
+          "External Authority Control (EAC) concerne l’autorité pertinente pour une affirmation externe. Sa définition spécialisée précise le terme. Dans un autre contexte, la monographie utilise aussi EAC pour l’Ensemble Audit Convergent. Indiquez le développement du sigle et la source lorsqu’il peut y avoir ambiguïté.",
+          "Avant de qualifier des confirmations comme indépendantes, retracer les documents jusqu’à leur auteur et à leur source commune éventuelle. La prépublication de Gautier Dorval examine ce cas dans son propre écosystème."
         ],
         "sources": [
           "eac-fr",
-          "monograph"
+          "monograph",
+          "evidence-admission-preprint"
         ]
       },
       {

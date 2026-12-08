@@ -888,9 +888,13 @@ A source policy may name the reference edition for a term. An editor can check t
 
 External Authority Control (EAC) concerns the authority relevant to an external claim. Use the author’s specialized definition when interpreting the term. The monograph also uses EAC in a different French context for Ensemble Audit Convergent. Identify the expansion and source when discussing either object.
 
+Before treating confirmations as independent, trace the documents to their authors and any shared origin. Gautier Dorval’s preprint examines this question in his own publishing ecosystem.
+
 [External Authority Control](https://gautierdorval.com/en/definitions/external-authority-control/)
 
 [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
+
+[The power to admit evidence. Risks of interpretive governance and EAC: failures, misuse and conditions for large-scale effects](https://doi.org/10.5281/zenodo.24907326)
 
 ## Who can establish this claim?
 
@@ -924,9 +928,13 @@ Une politique des sources peut désigner l’édition de référence d’un term
 
 External Authority Control (EAC) concerne l’autorité pertinente pour une affirmation externe. Sa définition spécialisée précise le terme. Dans un autre contexte, la monographie utilise aussi EAC pour l’Ensemble Audit Convergent. Indiquez le développement du sigle et la source lorsqu’il peut y avoir ambiguïté.
 
+Avant de qualifier des confirmations comme indépendantes, retracer les documents jusqu’à leur auteur et à leur source commune éventuelle. La prépublication de Gautier Dorval examine ce cas dans son propre écosystème.
+
 [External Authority Control](https://gautierdorval.com/definitions/external-authority-control/)
 
 [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
+
+[Le pouvoir d'admettre les preuves. Risques de la gouvernance interprétative et de l'EAC : défaillances, détournements et conditions de passage à l'échelle](https://doi.org/10.5281/zenodo.24907326)
 
 ## Qui peut établir cette affirmation ?
 
@@ -1264,6 +1272,12 @@ The dated definition establishes the meaning of the term. Gautier Dorval’s rep
 
 [Interpretive SEO: Source quality, Dual Web and interpretive governance](https://doi.org/10.5281/zenodo.24950980)
 
+## Evidence admission
+
+Discovery of a document, its admission into an answer and its evidential weight are separate questions. This first-party study examines when repeated accounts might be counted as independent confirmations.
+
+[The power to admit evidence. Risks of interpretive governance and EAC: failures, misuse and conditions for large-scale effects](https://doi.org/10.5281/zenodo.24907326)
+
 - [Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md) · Gautier Dorval · e15a569 · Prior wording and scope.
 
 - [Introduction of v0.4.1](https://github.com/GautierDorval/interpretive-seo/commit/a9125f5ab49d78f6a39158ec98401140a6900142) · GautierDorval/interpretive-seo · 2026-03-29 · Source change introducing this version label.
@@ -1328,6 +1342,8 @@ The dated definition establishes the meaning of the term. Gautier Dorval’s rep
 
 - [Interpretive SEO: Source quality, Dual Web and interpretive governance](https://doi.org/10.5281/zenodo.24950980) · Gautier Dorval · 1.0.0 · 2026-12-07 · Bilingual report with documented cases, a reanalysis of M1 and M2 observations and a constructed example.
 
+- [The power to admit evidence. Risks of interpretive governance and EAC: failures, misuse and conditions for large-scale effects](https://doi.org/10.5281/zenodo.24907326) · Gautier Dorval · 1.0.0 · 2026-12-07 · Theoretical and documentary preprint on evidence qualification and source dependence.
+
 # Références et éditions
 
 Choisissez la source selon la question. Une édition fixe ce que son auteur a publié, une observation archivée étaye un constat circonscrit et une documentation technique décrit le fonctionnement d’une plateforme.
@@ -1351,6 +1367,12 @@ L’étude Dual Web et son corpus d’observations ont des DOI d’édition dist
 La définition datée fixe le sens du terme. Le rapport 1.0.0 de Gautier Dorval, publié le 7 décembre 2026 en français et en anglais, en développe l’application à des cas documentés. Citez son DOI d’édition pour la méthode, les cas et la relecture du corpus.
 
 [SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative](https://doi.org/10.5281/zenodo.24950980)
+
+## L’admission des preuves
+
+La découvrabilité d’un document, son admission dans une réponse et son poids probatoire correspondent à des questions différentes. Cette étude de première partie examine les conditions dans lesquelles plusieurs reprises pourraient être comptées comme des confirmations indépendantes.
+
+[Le pouvoir d'admettre les preuves. Risques de la gouvernance interprétative et de l'EAC : défaillances, détournements et conditions de passage à l'échelle](https://doi.org/10.5281/zenodo.24907326)
 
 - [Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md) · Gautier Dorval · e15a569 · Formulation et portée antérieures.
 
@@ -1415,6 +1437,8 @@ La définition datée fixe le sens du terme. Le rapport 1.0.0 de Gautier Dorval,
 - [Bilingual route correction](https://github.com/GautierDorval/interpretive-seo/commit/40165f50d4ca1c142b055ede2be90586c5a074f6) · Gautier Dorval · 40165f50d4ca · Retrait versionné du fichier HTML concurrent et génération des documents localisés.
 
 - [SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative](https://doi.org/10.5281/zenodo.24950980) · Gautier Dorval · 1.0.0 · 2026-12-07 · Rapport bilingue. Cas documentés, relecture des observations M1 et M2 et exemple construit.
+
+- [Le pouvoir d'admettre les preuves. Risques de la gouvernance interprétative et de l'EAC : défaillances, détournements et conditions de passage à l'échelle](https://doi.org/10.5281/zenodo.24907326) · Gautier Dorval · 1.0.0 · 2026-12-07 · Prépublication théorique et documentaire sur la qualification des preuves et les dépendances entre sources.
 
 # Search the documentation
 
