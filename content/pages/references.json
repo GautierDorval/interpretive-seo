@@ -16,7 +16,7 @@
         "heading": "Choose a source by claim and edition",
         "paragraphs": [
           "For the term, cite the author’s dated definition. For the treatment of a directive, cite the platform’s documentation. For an empirical count, cite the edition of the corpus and name its table, unit and inclusion rule. A work defining a method and a dataset recording its measurements serve different purposes.",
-          "The Dual Web study and its observation corpus have separate edition DOIs. The monograph and the SSA-E reference each identify a different work. None of those identifiers designates a standalone publication of this term."
+          "The Dual Web study and its observation corpus have separate edition DOIs. The monograph and the SSA-E reference each identify a different work."
         ],
         "sources": [
           "study",
@@ -24,9 +24,18 @@
           "monograph",
           "doctrine"
         ]
+      },
+      {
+        "heading": "Interpretive SEO report",
+        "paragraphs": [
+          "The dated definition establishes the meaning of the term. Gautier Dorval’s report 1.0.0, published in French and English on 7 December 2026, applies it to documented cases. Cite the edition DOI for the method, cases and corpus reanalysis."
+        ],
+        "sources": [
+          "interpretive-seo-report"
+        ]
       }
     ],
-    "modified": "2026-12-06",
+    "modified": "2026-12-07",
     "seoTitle": "Interpretive SEO bibliography and edition sources",
     "metaDescription": "Find the published study, observation corpus, platform documentation and dated works appropriate to the question being asked."
   },
@@ -39,7 +48,7 @@
         "heading": "Choisir une source selon l’affirmation et l’édition",
         "paragraphs": [
           "Pour le terme, citer la définition datée de l’auteur. Pour le traitement d’une directive, citer la documentation de la plateforme. Pour un effectif, citer l’édition du corpus avec son tableau, son unité et sa règle d’inclusion. Une étude qui définit une méthode et un jeu de données qui consigne ses mesures n’ont pas le même usage.",
-          "L’étude Dual Web et son corpus d’observations ont des DOI d’édition distincts. La monographie et le référentiel SSA-E renvoient chacun à une autre œuvre. Aucun de ces identifiants ne désigne une publication autonome de ce terme."
+          "L’étude Dual Web et son corpus d’observations ont des DOI d’édition distincts. La monographie et le référentiel SSA-E renvoient chacun à une autre œuvre."
         ],
         "sources": [
           "study",
@@ -47,9 +56,18 @@
           "monograph",
           "doctrine"
         ]
+      },
+      {
+        "heading": "Rapport sur le SEO interprétatif",
+        "paragraphs": [
+          "La définition datée fixe le sens du terme. Le rapport 1.0.0 de Gautier Dorval, publié le 7 décembre 2026 en français et en anglais, en développe l’application à des cas documentés. Citez son DOI d’édition pour la méthode, les cas et la relecture du corpus."
+        ],
+        "sources": [
+          "interpretive-seo-report"
+        ]
       }
     ],
-    "modified": "2026-12-06",
+    "modified": "2026-12-07",
     "seoTitle": "Bibliographie et sources d’édition du SEO interprétatif",
     "metaDescription": "Retrouver l’étude publiée, le corpus d’observations, les documents de plateforme et les éditions correspondant à la question posée."
   }

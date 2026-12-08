@@ -16,7 +16,8 @@
         "heading": "Which population does an HTTP count describe?",
         "paragraphs": [
           "Dual Web Reference covers gautierdorval.com, pagup.com and better-robots.com in one author’s ecosystem. M1 r2 and M2 r1 identify successive observation editions with different selection contracts. A retained unit is a request included by that edition’s selection rule. Multiple requests can concern a single site/path resource.",
-          "Both editions report partial coverage. M1 includes automated requests and user-initiated fetches. M2’s selection is automated only, with four dates unavailable. For /llms.txt, each edition retains six HTTP accesses. An access, a successful HTTP response, bot attribution, reading and use in an answer require different evidence. These selections establish neither a growth rate nor adoption."
+          "Both editions report partial coverage. M1 includes automated requests and user-initiated fetches. M2’s selection is automated only, with four dates unavailable. For /llms.txt, each edition retains six HTTP accesses. An access, a successful HTTP response, bot attribution, reading and use in an answer require different evidence. These selections establish neither a growth rate nor adoption.",
+          "The bilingual report recalculates the two populations separately and documents the resources and dates observed in each edition."
         ],
         "table": {
           "caption": "Published observation windows, UTC",
@@ -43,7 +44,8 @@
         },
         "sources": [
           "corpus",
-          "study"
+          "study",
+          "interpretive-seo-report"
         ]
       },
       {
@@ -69,7 +71,7 @@
         ]
       }
     ],
-    "modified": "2026-12-06",
+    "modified": "2026-12-07",
     "seoTitle": "Reading the Dual Web observations and their denominators",
     "metaDescription": "Identify retained HTTP events, archived answers and deterministic cases in their own editions, with inclusion rules and evidence limits."
   },
@@ -82,7 +84,8 @@
         "heading": "Quelle population compte-t-on dans un relevé HTTP ?",
         "paragraphs": [
           "Dual Web Reference couvre gautierdorval.com, pagup.com et better-robots.com, trois sites du même écosystème d’auteur. M1 r2 et M2 r1 désignent des éditions d’observation successives dont les règles de sélection diffèrent. L’unité retenue est une requête incluse selon la règle de son édition. Plusieurs requêtes peuvent viser un même couple site/chemin.",
-          "Les deux éditions déclarent une couverture partielle. M1 inclut des requêtes automatisées et des récupérations déclenchées par un utilisateur. M2 retient uniquement des accès automatisés et quatre dates y sont indisponibles. Chaque édition retient six accès HTTP à /llms.txt. Un accès, une réponse réussie, l’attribution d’un robot, la lecture et l’utilisation dans une réponse exigent des preuves distinctes. Ces sélections ne permettent d’établir ni croissance ni adoption."
+          "Les deux éditions déclarent une couverture partielle. M1 inclut des requêtes automatisées et des récupérations déclenchées par un utilisateur. M2 retient uniquement des accès automatisés et quatre dates y sont indisponibles. Chaque édition retient six accès HTTP à /llms.txt. Un accès, une réponse réussie, l’attribution d’un robot, la lecture et l’utilisation dans une réponse exigent des preuves distinctes. Ces sélections ne permettent d’établir ni croissance ni adoption.",
+          "Le rapport bilingue recalcule séparément les deux populations et documente les ressources et les dates observées dans chaque édition."
         ],
         "table": {
           "caption": "Fenêtres publiées en UTC",
@@ -109,7 +112,8 @@
         },
         "sources": [
           "corpus",
-          "study"
+          "study",
+          "interpretive-seo-report"
         ]
       },
       {
@@ -135,7 +139,7 @@
         ]
       }
     ],
-    "modified": "2026-12-06",
+    "modified": "2026-12-07",
     "seoTitle": "Lire les observations Dual Web et leurs dénominateurs",
     "metaDescription": "Retrouver les événements HTTP retenus, réponses archivées et cas déterministes dans leur édition, avec leurs critères et limites."
   }

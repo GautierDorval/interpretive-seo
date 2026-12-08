@@ -313,5 +313,20 @@
     "edition": "40165f50d4ca",
     "en": "Versioned removal of the shadowing HTML file and generation of localized documents.",
     "fr": "Retrait versionné du fichier HTML concurrent et génération des documents localisés."
+  },
+  "interpretive-seo-report": {
+    "kind": "publication",
+    "title": "Interpretive SEO: Source quality, Dual Web and interpretive governance",
+    "titles": {
+      "fr": "SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative",
+      "en": "Interpretive SEO: Source quality, Dual Web and interpretive governance"
+    },
+    "url": "https://doi.org/10.5281/zenodo.24950980",
+    "doi": "10.5281/zenodo.24950980",
+    "author": "Gautier Dorval",
+    "edition": "1.0.0 · 2026-12-07",
+    "year": 2026,
+    "fr": "Rapport bilingue. Cas documentés, relecture des observations M1 et M2 et exemple construit.",
+    "en": "Bilingual report with documented cases, a reanalysis of M1 and M2 observations and a constructed example."
   }
 }

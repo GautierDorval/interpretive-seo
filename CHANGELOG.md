@@ -1,5 +1,10 @@
 # Changelog — Interpretive SEO (FR: SEO interprétatif)
 
+## Documentation 2026.12.07.2
+
+- Added the bilingual Interpretive SEO report 1.0.0 to both home pages, references, definition reading notes, documented cases and observation notes. The definition remains at 0.6.0.
+- Linked the report as its own bibliographic work and updated the current description of the InferensLab research website.
+
 ## Documentation 2026.12.07.1
 
 - Published the site's AI policy in English and Canadian French. Both pages link to the interpretation rules, reading order and public resource inventory. A localized footer link makes the policy accessible throughout the site.

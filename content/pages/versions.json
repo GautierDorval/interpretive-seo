@@ -66,9 +66,18 @@
         "sources": [
           "v050"
         ]
+      },
+      {
+        "heading": "Publication of report 1.0.0",
+        "paragraphs": [
+          "Documentary edition 2026.12.07.2 adds the report published on 7 December, its citations, links from the cases and the current description of the InferensLab research website. The definition retains its 0.6.0 wording. The report examines documents preserved in edition 2026.12.07.1."
+        ],
+        "sources": [
+          "interpretive-seo-report"
+        ]
       }
     ],
-    "modified": "2026-12-06",
+    "modified": "2026-12-07",
     "seoTitle": "Interpretive SEO edition history and citation",
     "metaDescription": "Trace the wording from archived sources to versions 0.5.0 and 0.6.0, and distinguish concept version, documentation edition and source commit."
   },
@@ -131,9 +140,18 @@
         "sources": [
           "v050"
         ]
+      },
+      {
+        "heading": "Diffusion du rapport 1.0.0",
+        "paragraphs": [
+          "L’édition documentaire 2026.12.07.2 ajoute la référence du rapport publié le 7 décembre, ses citations, les renvois depuis les cas et la désignation du site de recherche InferensLab. La formulation de la définition demeure celle de la version 0.6.0. Le rapport étudie les documents conservés dans l’édition 2026.12.07.1."
+        ],
+        "sources": [
+          "interpretive-seo-report"
+        ]
       }
     ],
-    "modified": "2026-12-06",
+    "modified": "2026-12-07",
     "seoTitle": "Historique des éditions du SEO interprétatif et citation",
     "metaDescription": "Suivre la formulation des archives aux versions 0.5.0 et 0.6.0 et distinguer version du concept, édition documentaire et révision source."
   }
