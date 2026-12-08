@@ -14,6 +14,12 @@ Gautier Dorval (2026). [*Interpretive governance of AI systems: Reconstruction f
 
 Complete English and French monographs, evidence dossiers and reproduction archive. [Book citation / Citation du livre (BibTeX)](docs/publications/zenodo-24422492.bib) · [Author ORCID / ORCID de l’auteur](https://orcid.org/0009-0000-2056-3271).
 
+### Interpretive SEO report / Rapport sur le SEO interprétatif
+
+Gautier Dorval (2026). [*Interpretive SEO: Source quality, Dual Web and interpretive governance*](https://doi.org/10.5281/zenodo.24950980), version 1.0.0. The report applies the definition to documented cases and the two Dual Web Reference observation editions.
+
+[*SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative*](https://doi.org/10.5281/zenodo.24950980). Le rapport présente les cas, leurs pièces et la portée des conclusions. [BibTeX](docs/publications/zenodo-24950980.bib) · [Toutes les versions / All versions](https://doi.org/10.5281/zenodo.24950979).
+
 ## Documentation and citation
 
 Concept version **0.6.0**, documentation edition **2026.12.07.1**. The [English definition](https://interpretive-seo.org/definition/) and [définition française](https://interpretive-seo.org/fr/definition/) describe how SEO foundations, Dual Web and Interpretive Governance apply to source design and reuse. The [concordance](https://interpretive-seo.org/versions/) identifies changes to earlier exclusions.

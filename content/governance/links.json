@@ -110,5 +110,14 @@
     },
     "founder": "https://gautierdorval.com/#person",
     "role": "Biographical context for the author of this non-commercial reference."
-  }
+  },
+  "related_publications": [
+    {
+      "title": "Interpretive SEO: Source quality, Dual Web and interpretive governance",
+      "title_fr": "SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative",
+      "relation": "references",
+      "edition": "1.0.0",
+      "url": "https://doi.org/10.5281/zenodo.24950980"
+    }
+  ]
 }

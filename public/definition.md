@@ -1,4 +1,4 @@
-Interpretive SEO · v0.6.0 (2026-12-06) · Documentation 2026.12.07.1
+Interpretive SEO · v0.6.0 (2026-12-06) · Documentation 2026.12.07.2
 
 # Definition of Interpretive SEO
 
@@ -56,6 +56,8 @@ An author can declare a rule. A site operator can execute a check on its own out
 [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
 [Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md)
+
+[Interpretive SEO: Source quality, Dual Web and interpretive governance](https://doi.org/10.5281/zenodo.24950980)
 
 ## Scope and limits
 
@@ -121,6 +123,8 @@ L’auteur peut déclarer une règle. L’exploitant peut contrôler ses propres
 [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492)
 
 [Interpretive SEO, normative definition at e15a569](https://github.com/GautierDorval/interpretive-seo/blob/e15a569ef00e75c998fb9623ab27b98d40a21eb0/definition.md)
+
+[SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative](https://doi.org/10.5281/zenodo.24950980)
 
 ## Périmètre et limites
 
