@@ -18,9 +18,13 @@ Complete English and French monographs, evidence dossiers and reproduction archi
 
 Gautier Dorval (2026). [*Interpretive SEO: Source quality, Dual Web and interpretive governance*](https://doi.org/10.5281/zenodo.24950980), version 1.0.0. The report applies the definition to documented cases and the two Dual Web Reference observation editions.
 
-Related first-party research on source qualification and dependent repetitions: Gautier Dorval, [The power to admit evidence](https://doi.org/10.5281/zenodo.24907326), preprint 1.0.0 (2026).
-
 [*SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative*](https://doi.org/10.5281/zenodo.24950980). Le rapport présente les cas, leurs pièces et la portée des conclusions. [BibTeX](docs/publications/zenodo-24950980.bib) · [Toutes les versions / All versions](https://doi.org/10.5281/zenodo.24950979).
+
+### Evidence admission / Admission des preuves
+
+In [The power to admit evidence](https://doi.org/10.5281/zenodo.24907326), Gautier Dorval examines how several accounts can repeat the same source and acquire excessive evidential weight. The preprint uses a dated corpus drawn from his own publishing ecosystem.
+
+Dans [Le pouvoir d’admettre les preuves](https://doi.org/10.5281/zenodo.24907326), Gautier Dorval examine comment des reprises issues d’une même source peuvent recevoir un poids probatoire excessif. La prépublication s’appuie sur un corpus daté de son propre écosystème. [BibTeX de l’édition 1.0.0](docs/publications/zenodo-24907326.bib).
 
 ## Documentation and citation
 
