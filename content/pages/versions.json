@@ -75,9 +75,18 @@
         "sources": [
           "interpretive-seo-report"
         ]
+      },
+      {
+        "heading": "Evidence admission and source dependence",
+        "paragraphs": [
+          "Documentation edition 2026.12.10.1 adds Gautier Dorval’s preprint on evidence admission to the bibliography. The governance page draws on the study to explain how several accounts can depend on the same source."
+        ],
+        "sources": [
+          "evidence-admission-preprint"
+        ]
       }
     ],
-    "modified": "2026-12-07",
+    "modified": "2026-12-10",
     "seoTitle": "Interpretive SEO edition history and citation",
     "metaDescription": "Trace the wording from archived sources to versions 0.5.0 and 0.6.0, and distinguish concept version, documentation edition and source commit."
   },
@@ -149,9 +158,18 @@
         "sources": [
           "interpretive-seo-report"
         ]
+      },
+      {
+        "heading": "Admission des preuves et dépendance des sources",
+        "paragraphs": [
+          "L’édition documentaire 2026.12.10.1 ajoute à la bibliographie la prépublication de Gautier Dorval sur l’admission des preuves. La page de gouvernance s’appuie sur cette étude pour expliquer comment plusieurs documents peuvent reprendre la même source."
+        ],
+        "sources": [
+          "evidence-admission-preprint"
+        ]
       }
     ],
-    "modified": "2026-12-07",
+    "modified": "2026-12-10",
     "seoTitle": "Historique des éditions du SEO interprétatif et citation",
     "metaDescription": "Suivre la formulation des archives aux versions 0.5.0 et 0.6.0 et distinguer version du concept, édition documentaire et révision source."
   }

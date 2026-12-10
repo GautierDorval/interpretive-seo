@@ -1,4 +1,4 @@
-# Interpretive SEO · v0.6.0 (2026-12-06) · Documentation 2026.12.07.3
+# Interpretive SEO · v0.6.0 (2026-12-06) · Documentation 2026.12.10.1
 
 Interpretive SEO is an evolution of SEO that organizes a website’s technical, documentary and semantic quality with regard to how search engines, AI systems and agents may discover, connect, interpret and reuse its information. It combines crawlability and content quality with entity identification, consistency across published representations, and explicit sources, conditions and limits for claims.
 

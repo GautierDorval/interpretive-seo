@@ -1,4 +1,4 @@
-# Interpretive SEO · v0.6.0 (2026-12-06) · Documentation 2026.12.07.3
+# Interpretive SEO · v0.6.0 (2026-12-06) · Documentation 2026.12.10.1
 
 Interpretive SEO is an evolution of SEO that organizes a website’s technical, documentary and semantic quality with regard to how search engines, AI systems and agents may discover, connect, interpret and reuse its information. It combines crawlability and content quality with entity identification, consistency across published representations, and explicit sources, conditions and limits for claims.
 
@@ -1576,6 +1576,12 @@ Documentary edition 2026.12.07.2 adds the report published on 7 December, its ci
 
 [Interpretive SEO: Source quality, Dual Web and interpretive governance](https://doi.org/10.5281/zenodo.24950980)
 
+## Evidence admission and source dependence
+
+Documentation edition 2026.12.10.1 adds Gautier Dorval’s preprint on evidence admission to the bibliography. The governance page draws on the study to explain how several accounts can depend on the same source.
+
+[The power to admit evidence. Risks of interpretive governance and EAC: failures, misuse and conditions for large-scale effects](https://doi.org/10.5281/zenodo.24907326)
+
 # Historique de la définition et concordance
 
 Suivre la formulation des sources antérieures jusqu’aux éditions 0.5.0 et 0.6.0. La concordance précise le périmètre de la définition, le statut des applications et les pièces nécessaires pour citer une révision.
@@ -1627,3 +1633,9 @@ Pour citer, indiquer la version, la langue, l’URL et la révision source exact
 L’édition documentaire 2026.12.07.2 ajoute la référence du rapport publié le 7 décembre, ses citations, les renvois depuis les cas et la désignation du site de recherche InferensLab. La formulation de la définition demeure celle de la version 0.6.0. Le rapport étudie les documents conservés dans l’édition 2026.12.07.1.
 
 [SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative](https://doi.org/10.5281/zenodo.24950980)
+
+## Admission des preuves et dépendance des sources
+
+L’édition documentaire 2026.12.10.1 ajoute à la bibliographie la prépublication de Gautier Dorval sur l’admission des preuves. La page de gouvernance s’appuie sur cette étude pour expliquer comment plusieurs documents peuvent reprendre la même source.
+
+[Le pouvoir d'admettre les preuves. Risques de la gouvernance interprétative et de l'EAC : défaillances, détournements et conditions de passage à l'échelle](https://doi.org/10.5281/zenodo.24907326)

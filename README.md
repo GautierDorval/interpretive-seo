@@ -28,7 +28,7 @@ Dans [Le pouvoir d’admettre les preuves](https://doi.org/10.5281/zenodo.249073
 
 ## Documentation and citation
 
-Concept version **0.6.0**, documentation edition **2026.12.07.3**. The [English definition](https://interpretive-seo.org/definition/) and [définition française](https://interpretive-seo.org/fr/definition/) describe how SEO foundations, Dual Web and Interpretive Governance apply to source design and reuse. The [concordance](https://interpretive-seo.org/versions/) identifies changes to earlier exclusions.
+Concept version **0.6.0**, documentation edition **2026.12.10.1**. The [English definition](https://interpretive-seo.org/definition/) and [définition française](https://interpretive-seo.org/fr/definition/) describe how SEO foundations, Dual Web and Interpretive Governance apply to source design and reuse. The [concordance](https://interpretive-seo.org/versions/) identifies changes to earlier exclusions.
 
 The [AI policy](https://interpretive-seo.org/ai-policy/) and [politique IA](https://interpretive-seo.org/fr/politique-ia/) explain how to cite the site and locate its machine-readable rules.
 
