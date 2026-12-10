@@ -328,5 +328,20 @@
     "year": 2026,
     "fr": "Rapport bilingue. Cas documentés, relecture des observations M1 et M2 et exemple construit.",
     "en": "Bilingual report with documented cases, a reanalysis of M1 and M2 observations and a constructed example."
+  },
+  "evidence-admission-preprint": {
+    "kind": "publication",
+    "title": "The power to admit evidence. Risks of interpretive governance and EAC: failures, misuse and conditions for large-scale effects",
+    "titles": {
+      "en": "The power to admit evidence. Risks of interpretive governance and EAC: failures, misuse and conditions for large-scale effects",
+      "fr": "Le pouvoir d'admettre les preuves. Risques de la gouvernance interprétative et de l'EAC : défaillances, détournements et conditions de passage à l'échelle"
+    },
+    "url": "https://doi.org/10.5281/zenodo.24907326",
+    "doi": "10.5281/zenodo.24907326",
+    "author": "Gautier Dorval",
+    "edition": "1.0.0 · 2026-12-07",
+    "year": 2026,
+    "fr": "Prépublication théorique et documentaire sur la qualification des preuves et les dépendances entre sources.",
+    "en": "Theoretical and documentary preprint on evidence qualification and source dependence."
   }
 }

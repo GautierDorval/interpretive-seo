@@ -33,9 +33,18 @@
         "sources": [
           "interpretive-seo-report"
         ]
+      },
+      {
+        "heading": "Evidence admission",
+        "paragraphs": [
+          "Discovery of a document, its admission into an answer and its evidential weight are separate questions. This first-party study examines when repeated accounts might be counted as independent confirmations."
+        ],
+        "sources": [
+          "evidence-admission-preprint"
+        ]
       }
     ],
-    "modified": "2026-12-07",
+    "modified": "2026-12-10",
     "seoTitle": "Interpretive SEO bibliography and edition sources",
     "metaDescription": "Find the published study, observation corpus, platform documentation and dated works appropriate to the question being asked."
   },
@@ -65,9 +74,18 @@
         "sources": [
           "interpretive-seo-report"
         ]
+      },
+      {
+        "heading": "L’admission des preuves",
+        "paragraphs": [
+          "La découverte d’un document, son admission dans une réponse et son poids probatoire correspondent à des questions différentes. Cette étude de première partie examine les conditions dans lesquelles plusieurs reprises pourraient être comptées comme des confirmations indépendantes."
+        ],
+        "sources": [
+          "evidence-admission-preprint"
+        ]
       }
     ],
-    "modified": "2026-12-07",
+    "modified": "2026-12-10",
     "seoTitle": "Bibliographie et sources d’édition du SEO interprétatif",
     "metaDescription": "Retrouver l’étude publiée, le corpus d’observations, les documents de plateforme et les éditions correspondant à la question posée."
   }

@@ -38,6 +38,15 @@
         ]
       },
       {
+        "heading": "When do accounts share a source?",
+        "paragraphs": [
+          "In his preprint, Gautier Dorval studies External Authority Control (EAC) using documents from his own publishing ecosystem. He examines how accounts that repeat one source might be taken as independent confirmations. To assess those confirmations, trace the accounts to their authors and any common source."
+        ],
+        "sources": [
+          "evidence-admission-preprint"
+        ]
+      },
+      {
         "heading": "Who can establish this claim?",
         "paragraphs": [
           "For a term’s meaning, trace the author’s edition. For a search platform’s treatment of directives, consult that platform’s documentation. For a measured outcome, identify the dataset and protocol. A single source can be competent for one of these questions and silent on the others.",
@@ -51,7 +60,7 @@
         ]
       }
     ],
-    "modified": "2026-12-06",
+    "modified": "2026-12-10",
     "seoTitle": "Source authority in Interpretive SEO",
     "metaDescription": "Match each claim to an author, platform or empirical record and distinguish publication, executed checks and external observations."
   },
@@ -86,6 +95,15 @@
         ]
       },
       {
+        "heading": "Quand plusieurs documents reprennent-ils la même source ?",
+        "paragraphs": [
+          "Dans sa prépublication, Gautier Dorval étudie l’External Authority Control (EAC) à partir de documents de son propre écosystème. Il examine comment plusieurs reprises d’une même source pourraient passer pour des confirmations indépendantes. Pour qualifier ces confirmations, retracez les documents jusqu’à leurs auteurs et à leur source commune éventuelle."
+        ],
+        "sources": [
+          "evidence-admission-preprint"
+        ]
+      },
+      {
         "heading": "Qui peut établir cette affirmation ?",
         "paragraphs": [
           "Pour le sens d’un terme, remonter à l’édition de l’auteur. Pour le traitement d’une directive par un moteur, consulter sa documentation. Pour un résultat mesuré, identifier le jeu de données et le protocole. Une source peut être compétente sur la première question et silencieuse sur les deux autres.",
@@ -99,7 +117,7 @@
         ]
       }
     ],
-    "modified": "2026-12-06",
+    "modified": "2026-12-10",
     "seoTitle": "Sources compétentes en SEO interprétatif",
     "metaDescription": "Associer chaque affirmation à son auteur, à la plateforme ou au relevé empirique et distinguer déclaration, exécution et observation."
   }
