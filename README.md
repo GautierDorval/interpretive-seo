@@ -22,13 +22,13 @@ Gautier Dorval (2026). [*Interpretive SEO: Source quality, Dual Web and interpre
 
 ### Evidence admission / Admission des preuves
 
-In [The power to admit evidence](https://doi.org/10.5281/zenodo.24907326), Gautier Dorval examines how several accounts can repeat the same source and acquire excessive evidential weight. The preprint uses a dated corpus drawn from his own publishing ecosystem.
+In [The power to admit evidence](https://doi.org/10.5281/zenodo.24907326), Gautier Dorval examines how several accounts can repeat the same source and acquire excessive evidential weight. The preprint uses a dated corpus drawn from his own publishing ecosystem. [BibTeX for edition 1.0.0](docs/publications/zenodo-24907326.bib).
 
 Dans [Le pouvoir d’admettre les preuves](https://doi.org/10.5281/zenodo.24907326), Gautier Dorval examine comment des reprises issues d’une même source peuvent recevoir un poids probatoire excessif. La prépublication s’appuie sur un corpus daté de son propre écosystème. [BibTeX de l’édition 1.0.0](docs/publications/zenodo-24907326.bib).
 
 ## Documentation and citation
 
-Concept version **0.6.0**, documentation edition **2026.12.10.1**. The [English definition](https://interpretive-seo.org/definition/) and [définition française](https://interpretive-seo.org/fr/definition/) describe how SEO foundations, Dual Web and Interpretive Governance apply to source design and reuse. The [concordance](https://interpretive-seo.org/versions/) identifies changes to earlier exclusions.
+Concept version **0.6.0**, documentation edition **2026.12.10.2**. The [English definition](https://interpretive-seo.org/definition/) and [définition française](https://interpretive-seo.org/fr/definition/) describe how SEO foundations, Dual Web and Interpretive Governance apply to source design and reuse. The [concordance](https://interpretive-seo.org/versions/) identifies changes to earlier exclusions.
 
 The [AI policy](https://interpretive-seo.org/ai-policy/) and [politique IA](https://interpretive-seo.org/fr/politique-ia/) explain how to cite the site and locate its machine-readable rules.
 

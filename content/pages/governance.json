@@ -30,12 +30,19 @@
       {
         "heading": "External Authority Control",
         "paragraphs": [
-          "External Authority Control (EAC) concerns the authority relevant to an external claim. Use the author’s specialized definition when interpreting the term. The monograph also uses EAC in a different French context for Ensemble Audit Convergent. Identify the expansion and source when discussing either object.",
-          "Before treating confirmations as independent, trace the documents to their authors and any shared origin. Gautier Dorval’s preprint examines this question in his own publishing ecosystem."
+          "External Authority Control (EAC) concerns the authority relevant to an external claim. Use the author’s specialized definition when interpreting the term. The monograph also uses EAC in a different French context for Ensemble Audit Convergent. Identify the expansion and source when discussing either object."
         ],
         "sources": [
           "eac-en",
-          "monograph",
+          "monograph"
+        ]
+      },
+      {
+        "heading": "When do accounts share a source?",
+        "paragraphs": [
+          "In his preprint, Gautier Dorval studies External Authority Control (EAC) using documents from his own publishing ecosystem. He examines how accounts that repeat one source might be taken as independent confirmations. To assess those confirmations, trace the accounts to their authors and any common source."
+        ],
+        "sources": [
           "evidence-admission-preprint"
         ]
       },
@@ -80,12 +87,19 @@
       {
         "heading": "External Authority Control",
         "paragraphs": [
-          "External Authority Control (EAC) concerne l’autorité pertinente pour une affirmation externe. Sa définition spécialisée précise le terme. Dans un autre contexte, la monographie utilise aussi EAC pour l’Ensemble Audit Convergent. Indiquez le développement du sigle et la source lorsqu’il peut y avoir ambiguïté.",
-          "Avant de qualifier des confirmations comme indépendantes, retracer les documents jusqu’à leur auteur et à leur source commune éventuelle. La prépublication de Gautier Dorval examine ce cas dans son propre écosystème."
+          "External Authority Control (EAC) concerne l’autorité pertinente pour une affirmation externe. Sa définition spécialisée précise le terme. Dans un autre contexte, la monographie utilise aussi EAC pour l’Ensemble Audit Convergent. Indiquez le développement du sigle et la source lorsqu’il peut y avoir ambiguïté."
         ],
         "sources": [
           "eac-fr",
-          "monograph",
+          "monograph"
+        ]
+      },
+      {
+        "heading": "Quand plusieurs documents reprennent-ils la même source ?",
+        "paragraphs": [
+          "Dans sa prépublication, Gautier Dorval étudie l’External Authority Control (EAC) à partir de documents de son propre écosystème. Il examine comment plusieurs reprises d’une même source pourraient passer pour des confirmations indépendantes. Pour qualifier ces confirmations, retracez les documents jusqu’à leurs auteurs et à leur source commune éventuelle."
+        ],
+        "sources": [
           "evidence-admission-preprint"
         ]
       },

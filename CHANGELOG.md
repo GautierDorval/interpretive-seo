@@ -1,8 +1,8 @@
 # Changelog — Interpretive SEO (FR: SEO interprétatif)
 
-## Documentation 2026.12.10.1
+## Documentation 2026.12.10.2
 
-- Added the bilingual evidence-admission preprint to the bibliography and governance guide, with a note on common sources. The concept definition retains version 0.6.0.
+- Added the bilingual evidence-admission preprint to the bibliography and governance guide, with a separate discussion of source dependence in the author’s study of External Authority Control. The concept definition retains version 0.6.0.
 
 ## Documentation 2026.12.07.3
 
